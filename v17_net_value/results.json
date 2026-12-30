@@ -1,0 +1,109 @@
+{
+  "train": 35956,
+  "calibration": 12146,
+  "candidates": 13824,
+  "scored": 13819,
+  "dates": 21,
+  "directional": 0.5015558289311817,
+  "balanced": 0.5006624071024519,
+  "non_up": 0.5009045517041754,
+  "brier": {
+    "train_rate": 0.2435282096432609,
+    "raw": 0.24387293453401082,
+    "calibrated": 0.24062685562321467
+  },
+  "q10_breach": 0.06093060279325566,
+  "pinball": 40.862625498008875,
+  "baseline_pinball": 43.081754119979756,
+  "max_calibrated": 0.5603123413473596,
+  "paper": {
+    "turnover": [
+      {
+        "picks": 21,
+        "trades": 21,
+        "wins": 6,
+        "win_rate": 0.2857142857142857,
+        "net": -1846.29,
+        "drawdown": 0.12589779074498542,
+        "expectancy": -87.91861047619058,
+        "profit_factor": 0.3668669075334612
+      },
+      {
+        "picks": 21,
+        "trades": 21,
+        "wins": 3,
+        "win_rate": 0.14285714285714285,
+        "net": -2661.5,
+        "drawdown": 0.17743344266666683,
+        "expectancy": -126.73817333333344,
+        "profit_factor": 0.24835923827803458
+      }
+    ],
+    "probability": [
+      {
+        "picks": 21,
+        "trades": 21,
+        "wins": 7,
+        "win_rate": 0.3333333333333333,
+        "net": -1220.41,
+        "drawdown": 0.13022988075470665,
+        "expectancy": -58.11482523809543,
+        "profit_factor": 0.5237496347912809
+      },
+      {
+        "picks": 21,
+        "trades": 21,
+        "wins": 6,
+        "win_rate": 0.2857142857142857,
+        "net": -2049.83,
+        "drawdown": 0.15721429261434794,
+        "expectancy": -97.61107904761923,
+        "profit_factor": 0.3430602601177116
+      }
+    ],
+    "expected_net": [
+      {
+        "picks": 21,
+        "trades": 21,
+        "wins": 9,
+        "win_rate": 0.42857142857142855,
+        "net": -1515.49,
+        "drawdown": 0.11802589640581251,
+        "expectancy": -72.166062857143,
+        "profit_factor": 0.5160092853157976
+      },
+      {
+        "picks": 21,
+        "trades": 21,
+        "wins": 7,
+        "win_rate": 0.3333333333333333,
+        "net": -2342.15,
+        "drawdown": 0.16931786263780524,
+        "expectancy": -111.5311733333335,
+        "profit_factor": 0.3520478048480464
+      }
+    ],
+    "screen": [
+      {
+        "picks": 0,
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "drawdown": 0.0,
+        "expectancy": null,
+        "profit_factor": null
+      },
+      {
+        "picks": 0,
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "drawdown": 0.0,
+        "expectancy": null,
+        "profit_factor": null
+      }
+    ]
+  }
+}
