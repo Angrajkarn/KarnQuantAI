@@ -1,0 +1,13 @@
+pandas==2.2.3
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+pyarrow==27.0.0
+catboost==1.2.10
+xgboost-cpu==3.5.0; sys_platform == "linux" and platform_machine == "x86_64"
+xgboost==3.5.0; sys_platform != "linux" or platform_machine != "x86_64"
+lightgbm==4.7.0
+joblib==1.5.3
+fastapi==0.141.1
+uvicorn[standard]==0.52.1
+httpx==0.28.1

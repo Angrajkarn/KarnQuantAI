@@ -1,0 +1,17 @@
+1553 20200901 20261221 19554723 73430749
+direct days 20
+  group      block    model  train  evaluated  unscored  accuracy  balanced     auc  confident  confident_accuracy
+futures 2026-08-01 majority 278728      19976       222   0.54661   0.50000 0.50000          0                 NaN
+futures 2026-08-01   linear 278728      19976       222   0.52002   0.51242 0.52314          0                 NaN
+futures 2026-08-01    trees 278728      19976       222   0.47822   0.47155 0.48827          0                 NaN
+futures 2026-08-01 ensemble 278728      19976       222   0.49655   0.48865 0.50510          0                 NaN
+options 2026-08-01 majority 513240      39484       475   0.60792   0.50000 0.50000          0                 NaN
+options 2026-08-01   linear 513240      39484       475   0.60731   0.49968 0.55121         93             0.76344
+options 2026-08-01    trees 513240      39484       475   0.60792   0.50001 0.54631          0                 NaN
+options 2026-08-01 ensemble 513240      39484       475   0.60771   0.49983 0.55183         34             0.76471
+missing outcomes 1561
+Diagnostic only, threshold 0.8 signals 0 within full premium risk 0
+Diagnostic only, threshold 0.55 signals 2 within full premium risk 0
+Diagnostic only, threshold 0.5 signals 8 within full premium risk 0
+futures test days 92 95pct day bootstrap [0.46476702 0.53014278]
+options test days 92 95pct day bootstrap [0.59520761 0.6202976 ]

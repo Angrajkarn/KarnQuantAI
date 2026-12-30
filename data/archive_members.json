@@ -1,0 +1,2994 @@
+[
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/4-CatBoost.joblib",
+    "repository_path": "05_Trained_Models/models/4-CatBoost.joblib",
+    "status": "imported",
+    "size_bytes": 65121,
+    "sha256": "92ce53b19608c9eb0e6632f7aa4163993568c1d416231514fa9d7778e9ca5d6b"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/3-Forest.joblib",
+    "repository_path": "05_Trained_Models/models/3-Forest.joblib",
+    "status": "imported",
+    "size_bytes": 426377,
+    "sha256": "8f884b5086aa78a41479210380c29d5808b689289d00343a1325ecb675ef1d22"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/2-XGBoost.joblib",
+    "repository_path": "05_Trained_Models/models/2-XGBoost.joblib",
+    "status": "imported",
+    "size_bytes": 148400,
+    "sha256": "cde488758b687a0d98fae4aee2b002df7ee33dab2b54d9bfe5368b71e58582bd"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/2-Logistic.joblib",
+    "repository_path": "05_Trained_Models/models/2-Logistic.joblib",
+    "status": "imported",
+    "size_bytes": 8065,
+    "sha256": "5a1a6607ecdcd4dcd7a50498236597fd8154329972898ebad4eab16ee4e6ba05"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/1-XGBoost.joblib",
+    "repository_path": "05_Trained_Models/models/1-XGBoost.joblib",
+    "status": "imported",
+    "size_bytes": 149422,
+    "sha256": "3516d6eeb8899da7e4987c4f978179b66385f8dac26c04f19d24b0298e7d7cd0"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/1-Forest.joblib",
+    "repository_path": "05_Trained_Models/models/1-Forest.joblib",
+    "status": "imported",
+    "size_bytes": 401897,
+    "sha256": "5b568ca6a7b278442111f1e920df4ea0e97b0d4cba7554aa8894fdebafb44d2c"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/4-Logistic.joblib",
+    "repository_path": "05_Trained_Models/models/4-Logistic.joblib",
+    "status": "imported",
+    "size_bytes": 8065,
+    "sha256": "18aee5c634246163951101c8ec0097a7244bfe94eff987ee5b74f2bb1960478c"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/4-LightGBM.joblib",
+    "repository_path": "05_Trained_Models/models/4-LightGBM.joblib",
+    "status": "imported",
+    "size_bytes": 155668,
+    "sha256": "c0a443e238bd14ffbd6089aacda3717d0c7cfdbac96ebf5187258f8979482055"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/2-CatBoost.joblib",
+    "repository_path": "05_Trained_Models/models/2-CatBoost.joblib",
+    "status": "imported",
+    "size_bytes": 65185,
+    "sha256": "3bd1e69c23dd5cad5e366e23abbc3d830009200c8f6ff3e5ee7a6194d33ba20e"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/3-CatBoost.joblib",
+    "repository_path": "05_Trained_Models/models/3-CatBoost.joblib",
+    "status": "imported",
+    "size_bytes": 65153,
+    "sha256": "16e1d6a09faefe798a3ca0f749e9e7c18740c6fe9037e1fe0cdcab89e96e6d7f"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/1-CatBoost.joblib",
+    "repository_path": "05_Trained_Models/models/1-CatBoost.joblib",
+    "status": "imported",
+    "size_bytes": 65145,
+    "sha256": "d6e97b03cc870a9c21b0b57d798b70426edd9f25e9d996c137d22bb857473a04"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/4-Forest.joblib",
+    "repository_path": "05_Trained_Models/models/4-Forest.joblib",
+    "status": "imported",
+    "size_bytes": 441097,
+    "sha256": "6ef5218eeb67e797dca650c6dfeeae37ec33b02f309c2f7d053b41f02b96dbfe"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/3-LightGBM.joblib",
+    "repository_path": "05_Trained_Models/models/3-LightGBM.joblib",
+    "status": "imported",
+    "size_bytes": 155460,
+    "sha256": "87eff993046f575fc46dcc9132765d4b899135ea73f6b49fae2d4c0ef64be288"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/3-Logistic.joblib",
+    "repository_path": "05_Trained_Models/models/3-Logistic.joblib",
+    "status": "imported",
+    "size_bytes": 8065,
+    "sha256": "7404385be02f1ced6d303d30a3d18e114cedd577c4cbcf8b6b115c013c453e9c"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/1-LightGBM.joblib",
+    "repository_path": "05_Trained_Models/models/1-LightGBM.joblib",
+    "status": "imported",
+    "size_bytes": 155316,
+    "sha256": "0527a4d41cd624e31629f66ecc2e8bf6166ed6290a2b81fd54f4b5b025663a9f"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/2-LightGBM.joblib",
+    "repository_path": "05_Trained_Models/models/2-LightGBM.joblib",
+    "status": "imported",
+    "size_bytes": 155348,
+    "sha256": "e6e67ce6d68e0659056a769dc60ab970aaf316acb99aa7359d0aad4c5df5d554"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/2-Forest.joblib",
+    "repository_path": "05_Trained_Models/models/2-Forest.joblib",
+    "status": "imported",
+    "size_bytes": 413897,
+    "sha256": "c264c09247a90ee03f9906a49168211a03d591dc0efe4ce5da331ac363d59966"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/1-Logistic.joblib",
+    "repository_path": "05_Trained_Models/models/1-Logistic.joblib",
+    "status": "imported",
+    "size_bytes": 8065,
+    "sha256": "e25c81d739a215a06635566fd804793938ff38c67942a49d344000bfc43a7440"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/3-XGBoost.joblib",
+    "repository_path": "05_Trained_Models/models/3-XGBoost.joblib",
+    "status": "imported",
+    "size_bytes": 149830,
+    "sha256": "ab91d2ff562e604f2ab40dbbd2eb6654251bb44dd68987f95c571b98c2c269d8"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "models/4-XGBoost.joblib",
+    "repository_path": "05_Trained_Models/models/4-XGBoost.joblib",
+    "status": "imported",
+    "size_bytes": 148062,
+    "sha256": "fe9812cd382d3af1259c53080bb7e109b01da0c099e1424d1124329349e626e3"
+  },
+  {
+    "archive": "05_Trained_Models/Model-checkpoints.zip",
+    "member": "verification.log",
+    "repository_path": "05_Trained_Models/verification.log",
+    "status": "imported",
+    "size_bytes": 1508,
+    "sha256": "c9789f170a7204255a469ffd0cd398f6290484d51309c7c135b430e357daf8f9"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "README.md",
+    "repository_path": "README-v1.md",
+    "status": "imported",
+    "size_bytes": 5251,
+    "sha256": "fec910957378f376ef463c0be50b686248c2a616510a66025afccf03eda26407"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "RESULTS.md",
+    "repository_path": "RESULTS.md",
+    "status": "already imported",
+    "size_bytes": 2064,
+    "sha256": "3fe729c0c7966887b52cc03ebc6cd401416fcf9172d4ae081ecef90fcd31f549"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "market.py",
+    "repository_path": "market.py",
+    "status": "imported",
+    "size_bytes": 3700,
+    "sha256": "052eaf3eea8e04a97ad5d08089cadee84abd9a3de62dde18cb389660cd54f662"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "train.py",
+    "repository_path": "train.py",
+    "status": "imported",
+    "size_bytes": 3190,
+    "sha256": "d894a4707ec1fc3ee023d16496ce6d55618fac874b45da083b2fb77fb2888ce0"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "replay.py",
+    "repository_path": "replay.py",
+    "status": "imported",
+    "size_bytes": 3417,
+    "sha256": "c509133e6edc68ffc8725584b0c16b023961ee8e97deb346c0b3e83579ed5c2a"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "research.py",
+    "repository_path": "research.py",
+    "status": "imported",
+    "size_bytes": 2395,
+    "sha256": "483b2afdd887fe834b1aca36d8d870d5ec5567e58369af16b7db840dbaeee513"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "dashboard.py",
+    "repository_path": "dashboard.py",
+    "status": "imported",
+    "size_bytes": 700,
+    "sha256": "2c09aa1e5083247ff2b549dde4370a1b8282c655f1326a81eaa889556f4c86e5"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "options.py",
+    "repository_path": "options.py",
+    "status": "imported",
+    "size_bytes": 1187,
+    "sha256": "482b3623de8c3af9f4fbd4859ecda027fdec31fde3ccf6476b6b40cb97185d1c"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "run.py",
+    "repository_path": "run.py",
+    "status": "imported",
+    "size_bytes": 545,
+    "sha256": "dd705838bd6a974e0d6e523c952a768d83f0170b852d73415de7291a99a03559"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "horizons.py",
+    "repository_path": "horizons.py",
+    "status": "imported",
+    "size_bytes": 2035,
+    "sha256": "db8f6cc267fff7526f69f0b9b65b0d4e5459b21c46695a2f9b07b5c57bcaee8d"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "Dockerfile",
+    "repository_path": "Dockerfile",
+    "status": "imported",
+    "size_bytes": 347,
+    "sha256": "5c4be01abd9aed3dbaf03008fccb47aaf5809f38df049b6e19ee175cd3d852e2"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": ".dockerignore",
+    "repository_path": ".dockerignore",
+    "status": "imported",
+    "size_bytes": 125,
+    "sha256": "c753ae53b4ad2a48053341de96a2107b1ad1f88353f773e7b2145f0ece161c9a"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": ".gitignore",
+    "repository_path": ".gitignore",
+    "status": "imported",
+    "size_bytes": 123,
+    "sha256": "e4d0fb81d3a0bfc3f9bea81879d349052ec3295d23c8f5aab5a4f858fa4dc96e"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "requirements.txt",
+    "repository_path": "requirements.txt",
+    "status": "imported",
+    "size_bytes": 330,
+    "sha256": "36384426a6d428ec3381b8e4ee5f958cebb4bbb02d237e9754335c3cc98a9ffc"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "frontend/package.json",
+    "repository_path": "frontend/package.json",
+    "status": "imported",
+    "size_bytes": 526,
+    "sha256": "81158c9a4286a543558f48aa1f571152906033d960f4dd52e8f34e8284961de3"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "frontend/package-lock.json",
+    "repository_path": "frontend/package-lock.json",
+    "status": "imported",
+    "size_bytes": 40910,
+    "sha256": "8999f1a8fd998480ea6c900c17cf680329e0bff14550ae38904cfc90ba7fa9f2"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "frontend/tsconfig.json",
+    "repository_path": "frontend/tsconfig.json",
+    "status": "imported",
+    "size_bytes": 656,
+    "sha256": "3c8923763b8a4ddd6e599b931edb0f49744cfcb4dd5f10bfc34b7d362837a389"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "frontend/next.config.mjs",
+    "repository_path": "frontend/next.config.mjs",
+    "status": "imported",
+    "size_bytes": 54,
+    "sha256": "81d9803a5951ddd340c965589ad42384eecf8b9950e0bd27d27e93a24af3e563"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "frontend/view.html",
+    "repository_path": "frontend/view.html",
+    "status": "imported",
+    "size_bytes": 5440,
+    "sha256": "427de3f1e93ebb901bda2b1a0d85d4243116e9b92f82b6cc83964378af151d45"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "frontend/app/page.tsx",
+    "repository_path": "frontend/app/page.tsx",
+    "status": "imported",
+    "size_bytes": 292,
+    "sha256": "f58ff8dd75c043e16547162b72bfc8e184aed1d099b604d951aa0e4ee02ab79c"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "frontend/app/layout.tsx",
+    "repository_path": "frontend/app/layout.tsx",
+    "status": "imported",
+    "size_bytes": 196,
+    "sha256": "12a0360440fb2fa2782f10d0784b917dab8a9184ebb3dcc19b2d494d99299498"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "backend/api.py",
+    "repository_path": "backend/api.py",
+    "status": "imported",
+    "size_bytes": 926,
+    "sha256": "186bdf397436e56519550dd515a1520d04dd78b83742c8219efffa3a13d21f1b"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "scripts/verify.py",
+    "repository_path": "scripts/verify.py",
+    "status": "imported",
+    "size_bytes": 425,
+    "sha256": "c44e367c5affcbae10926765c0b06171d35de6f67caf49ff944bb5796c89368c"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "scripts/browser_check.py",
+    "repository_path": "scripts/browser_check.py",
+    "status": "imported",
+    "size_bytes": 680,
+    "sha256": "5d6fb9f4fc68d883168e6bfe03688078858c7284b1e053e7e764f69c46e60980"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "tests/test_pipeline.py",
+    "repository_path": "tests/test_pipeline.py",
+    "status": "imported",
+    "size_bytes": 1720,
+    "sha256": "66d9ad04e1164173a34dce96c38ff1ff3e47276d16bb8d0cf1311192be833982"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "tests/test_api.py",
+    "repository_path": "tests/test_api.py",
+    "status": "imported",
+    "size_bytes": 483,
+    "sha256": "f471c5108ab48f83637852510747848a40f61138761067024f054bffdd7bd151"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "tests/test_options.py",
+    "repository_path": "tests/test_options.py",
+    "status": "imported",
+    "size_bytes": 573,
+    "sha256": "48a893f0ca0c44d27482a3fb54925f632ff8aa004ca38397e98ad69b50261faf"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/scores.csv",
+    "repository_path": "reports/scores.csv",
+    "status": "bulk report held in Drive",
+    "size_bytes": 3509467,
+    "sha256": "70690ebf5a87fd5519fa2d4f59b5d358fb0921abcb5932e7de43aa50740ca891"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/folds.csv",
+    "repository_path": "reports/folds.csv",
+    "status": "imported",
+    "size_bytes": 4289,
+    "sha256": "8f11ab57890cf5e8329b66d6c4646b4dda74beaeea8ccc415affdebc05caa8ba"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/journal.csv",
+    "repository_path": "reports/journal.csv",
+    "status": "imported",
+    "size_bytes": 680378,
+    "sha256": "a471a2a7368dd6fad29eda8b8fcacea2de9bf4a7e9bb2cded8cf8ab3fb6f5ceb"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/metrics.csv",
+    "repository_path": "reports/metrics.csv",
+    "status": "imported",
+    "size_bytes": 1216,
+    "sha256": "16ba9946830bfdd4a19888bfd5cef4803de0434d375f3234e17e226baa01641a"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/horizons.csv",
+    "repository_path": "reports/horizons.csv",
+    "status": "imported",
+    "size_bytes": 1435,
+    "sha256": "1d9e4365adfcd75d4fc4dab506119eff7d185f4a724f3caf749a34c1e1d8b9e0"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/drift.csv",
+    "repository_path": "reports/drift.csv",
+    "status": "imported",
+    "size_bytes": 577,
+    "sha256": "e729f9b820ccd9682f06ddb8b610f2268afb7addd1db109b2c34c79c81cbcfec"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/audit.json",
+    "repository_path": "reports/audit.json",
+    "status": "imported",
+    "size_bytes": 1560,
+    "sha256": "5bf8079131359da21200a52b0f70050d6a483080f0ad15804d07352d3f406361"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/bootstrap.csv",
+    "repository_path": "reports/bootstrap.csv",
+    "status": "imported",
+    "size_bytes": 294,
+    "sha256": "4b2dabcad5ed67f95230436954b3e9c690725ff7ff198ccdf8122276668a6054"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/KarnQuantAI.html",
+    "repository_path": "reports/KarnQuantAI.html",
+    "status": "imported",
+    "size_bytes": 242633,
+    "sha256": "005c999eec7282075b95022ca64dc96d6d3ed89371a8f29229b9e65ce1cc3f9e"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/rules.csv",
+    "repository_path": "reports/rules.csv",
+    "status": "imported",
+    "size_bytes": 2821,
+    "sha256": "9d64733c9810fd657b532ad88a890d62368b0cfb5f77f3e866fe3e0998ef6bf0"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/skill.csv",
+    "repository_path": "reports/skill.csv",
+    "status": "imported",
+    "size_bytes": 683,
+    "sha256": "913ae31f55e7bbafca9d34e07379e5225ad584fc7d7ed88338baf430319bcc54"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/summary.json",
+    "repository_path": "reports/summary.json",
+    "status": "imported",
+    "size_bytes": 237201,
+    "sha256": "24d542c36c3bd9198db5668115bcc751eb98c708cd8fc5ab08e7438a4fc7c3df"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/monthly.csv",
+    "repository_path": "reports/monthly.csv",
+    "status": "imported",
+    "size_bytes": 6178,
+    "sha256": "deb5864ef308c01579a6132a09b45e64984fa30c327b5a6f698ca272e019c7fe"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "reports/regime.csv",
+    "repository_path": "reports/regime.csv",
+    "status": "imported",
+    "size_bytes": 775,
+    "sha256": "69ef8395330d1f57f8dc97d5d2fb79591a0b1b1095c040819e666bc6578c2acf"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "evidence/tests.log",
+    "repository_path": "evidence/tests.log",
+    "status": "imported",
+    "size_bytes": 832,
+    "sha256": "721ab6c54414702f16fd72eae609f9ac0f65e86a410b4f2e92780c090169e9b9"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "evidence/verification.log",
+    "repository_path": "evidence/verification.log",
+    "status": "imported",
+    "size_bytes": 1508,
+    "sha256": "c9789f170a7204255a469ffd0cd398f6290484d51309c7c135b430e357daf8f9"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "evidence/browser.log",
+    "repository_path": "evidence/browser.log",
+    "status": "imported",
+    "size_bytes": 59,
+    "sha256": "be783719257374d493ae5b95a31b1e4352902c667c574a5f86814f06148cab02"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "evidence/build.log",
+    "repository_path": "evidence/build.log",
+    "status": "imported",
+    "size_bytes": 798,
+    "sha256": "72e053bfcad1d7eeb27ad2a75701ba531442693392fa4649513f47f5adbe7f60"
+  },
+  {
+    "archive": "KarnQuantAI.zip",
+    "member": "evidence/train.log",
+    "repository_path": "evidence/train.log",
+    "status": "imported",
+    "size_bytes": 364,
+    "sha256": "598d268165e9489f3b5258fa3638346ea0915d440b9802409c11b6cf94495101"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "today.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/today.py",
+    "status": "imported",
+    "size_bytes": 4098,
+    "sha256": "ceb77f991aa20d5b6fda2e3dc6f88f2c8cb91f01bac6d54cb8d8f0e20b510b5b"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "series.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/series.py",
+    "status": "imported",
+    "size_bytes": 1008,
+    "sha256": "da4781a167c4ae1ce4d912a09955a7e81b91530c1a8ec67b4d90c811fac636f2"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "study.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/study.py",
+    "status": "imported",
+    "size_bytes": 2871,
+    "sha256": "005294d44c694cf0889c5dec04c5aee988a27978833c5784a554548d3ae04104"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "fetch.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/fetch.py",
+    "status": "imported",
+    "size_bytes": 778,
+    "sha256": "2ccc3528beedcffea4912103d294e2b2788d576be559b80c119f0777af4117b0"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "extract.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/extract.py",
+    "status": "imported",
+    "size_bytes": 2249,
+    "sha256": "87c172d5c2a3990963b099969251774d12f3cfda6bb94a944cf9b2378a7c65e4"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "pack.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/pack.py",
+    "status": "imported",
+    "size_bytes": 1009,
+    "sha256": "3fc5b63d1860ed243af892523b47f11c270676f7aca5e93cc6db9fc4debfd546"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "check.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/check.py",
+    "status": "imported",
+    "size_bytes": 722,
+    "sha256": "3008ea742337ac1e74731b55812f9de4f14f5245f8ec51cc101c985752e0cde8"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "audit.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/audit.py",
+    "status": "imported",
+    "size_bytes": 1023,
+    "sha256": "013cc2667ad55e72f49cdb1671b5be02633a8d178b2db4a812d567a8f54769a5"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "coverage.py",
+    "repository_path": "v10_2026-12-23_Close_and_history/coverage.py",
+    "status": "imported",
+    "size_bytes": 922,
+    "sha256": "e0a5997078534ae6a5333c6a79415041bbfcb1d539dc1e8e6a0487c8206edb98"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "requirements.txt",
+    "repository_path": "v10_2026-12-23_Close_and_history/requirements.txt",
+    "status": "imported",
+    "size_bytes": 124,
+    "sha256": "bdc726cd3a8547b6c1bf310b88dfb10adbe0101ce918184dbf7b5129b603add2"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "tree9.json",
+    "repository_path": "v10_2026-12-23_Close_and_history/tree9.json",
+    "status": "imported",
+    "size_bytes": 3129,
+    "sha256": "7fb9d475007448039f364c297927ad982f17c0361f4319d6a1b0d2da0c20e1f0"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "read9.md",
+    "repository_path": "v10_2026-12-23_Close_and_history/read9.md",
+    "status": "imported",
+    "size_bytes": 4318,
+    "sha256": "f1be33c89931c53dd4e3dbe2505458d548dd98f3b435fc8aee83522511bbf2a9"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "today.log",
+    "repository_path": "v10_2026-12-23_Close_and_history/today.log",
+    "status": "imported",
+    "size_bytes": 570,
+    "sha256": "e5cba7eb6975b7e213a2c0b6faaa1d00e6ed1025a336c9be5fcc7bdf9e0e1910"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "study.log",
+    "repository_path": "v10_2026-12-23_Close_and_history/study.log",
+    "status": "imported",
+    "size_bytes": 728,
+    "sha256": "052229bdca963546e9308e4378e672d3c0039b733ff07681d969c4c745dc682d"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "audit.log",
+    "repository_path": "v10_2026-12-23_Close_and_history/audit.log",
+    "status": "imported",
+    "size_bytes": 274,
+    "sha256": "d957f7a2c8b5b015707b46b7aeff662e81c5675790a5250ed0b02ac3f2156a22"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "checked.log",
+    "repository_path": "v10_2026-12-23_Close_and_history/checked.log",
+    "status": "imported",
+    "size_bytes": 53,
+    "sha256": "de5a5f8afaddd32b4cd50ce3f1f241eb610c0a694912b233e5d991f5e378b2d6"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "coverage.log",
+    "repository_path": "v10_2026-12-23_Close_and_history/coverage.log",
+    "status": "imported",
+    "size_bytes": 93,
+    "sha256": "d9a23f35f8ede18e486efe6a3cbdedf1baaa491232525471811290b38e4fbb77"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "coverage.parquet",
+    "repository_path": "v10_2026-12-23_Close_and_history/coverage.parquet",
+    "status": "market data / training data held in Drive",
+    "size_bytes": 343149,
+    "sha256": "ecd38c8aa28c76b2b4fa8d341e5cef1114ffadf6eba83a1fb94a09f934029765"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "missing.csv",
+    "repository_path": "v10_2026-12-23_Close_and_history/missing.csv",
+    "status": "imported",
+    "size_bytes": 26443,
+    "sha256": "b3d5952f3261ecbf95a36e3da3fb71662311f63dbe8bc090363329500718cac3"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "source_hashes.txt",
+    "repository_path": "v10_2026-12-23_Close_and_history/source_hashes.txt",
+    "status": "imported",
+    "size_bytes": 465,
+    "sha256": "12b4f26a59700edbeb8500eed2b14b206d131672cc9b3b6daaac2182d3861dc0"
+  },
+  {
+    "archive": "v10_2026-12-23_Close_and_history/Research.zip",
+    "member": "net10.txt",
+    "repository_path": "v10_2026-12-23_Close_and_history/net10.txt",
+    "status": "imported",
+    "size_bytes": 64698,
+    "sha256": "c9c4232a8047266a8627636902041bd7b22f70dcedc3cf360fe41f9c29641c7e"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "close23.py",
+    "repository_path": "v11_2026-12-24_FO_and_history/close23.py",
+    "status": "imported",
+    "size_bytes": 3419,
+    "sha256": "5e0b734768730df05d52fc53d8aea2587ae8988b182281753f1751871c2ee8ef"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "fetch2.py",
+    "repository_path": "v11_2026-12-24_FO_and_history/fetch2.py",
+    "status": "imported",
+    "size_bytes": 779,
+    "sha256": "33250f939bac47daab6797196ff2793fe8b7fb9c45ebaa4381e83e67450d7799"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "extract.py",
+    "repository_path": "v11_2026-12-24_FO_and_history/extract.py",
+    "status": "imported",
+    "size_bytes": 2291,
+    "sha256": "926f81207a733ea0f872a1e42813dbe9890d42da0e99ddad69e0e464e54f45f4"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "pack.py",
+    "repository_path": "v11_2026-12-24_FO_and_history/pack.py",
+    "status": "imported",
+    "size_bytes": 1007,
+    "sha256": "0aec5b6057d9db653a527ca8e76e0e8b13ff00ba1918cb2190095aba13706b8e"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "check.py",
+    "repository_path": "v11_2026-12-24_FO_and_history/check.py",
+    "status": "imported",
+    "size_bytes": 790,
+    "sha256": "9dd0bae9dae0db33a477893b65f467c82854d101acbc209bba94409468f3e717"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "coverage.py",
+    "repository_path": "v11_2026-12-24_FO_and_history/coverage.py",
+    "status": "imported",
+    "size_bytes": 919,
+    "sha256": "ab419a401ec76890c8d9b83297e5df29e044af4087f234149b96f8fc65e81ae8"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "model11.py",
+    "repository_path": "v11_2026-12-24_FO_and_history/model11.py",
+    "status": "imported",
+    "size_bytes": 3013,
+    "sha256": "45ef9109e3151488cd0d4a813713e0d0baee49a18e779e5e781c21197b9effe5"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "totals.py",
+    "repository_path": "v11_2026-12-24_FO_and_history/totals.py",
+    "status": "imported",
+    "size_bytes": 850,
+    "sha256": "7a936a67f212c805ceeb4150faa148a3dd8b96ed0f005d0bfdd9534e609dcb8a"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "tree9.json",
+    "repository_path": "v11_2026-12-24_FO_and_history/tree9.json",
+    "status": "imported",
+    "size_bytes": 3129,
+    "sha256": "7fb9d475007448039f364c297927ad982f17c0361f4319d6a1b0d2da0c20e1f0"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "requirements.txt",
+    "repository_path": "v11_2026-12-24_FO_and_history/requirements.txt",
+    "status": "imported",
+    "size_bytes": 124,
+    "sha256": "bdc726cd3a8547b6c1bf310b88dfb10adbe0101ce918184dbf7b5129b603add2"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "read9.md",
+    "repository_path": "v11_2026-12-24_FO_and_history/read9.md",
+    "status": "imported",
+    "size_bytes": 4318,
+    "sha256": "f1be33c89931c53dd4e3dbe2505458d548dd98f3b435fc8aee83522511bbf2a9"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "hashes.txt",
+    "repository_path": "v11_2026-12-24_FO_and_history/hashes.txt",
+    "status": "imported",
+    "size_bytes": 720,
+    "sha256": "8448c796dfac76adf82d2c5a824e3be5e1af36912caad85e0d34f66453a19833"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "adjustment.csv",
+    "repository_path": "v11_2026-12-24_FO_and_history/adjustment.csv",
+    "status": "imported",
+    "size_bytes": 137,
+    "sha256": "3a381904782833ef387c765466e8839bda9bae82d9fe72a0db1afd03abde5065"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "coverage.parquet",
+    "repository_path": "v11_2026-12-24_FO_and_history/coverage.parquet",
+    "status": "market data / training data held in Drive",
+    "size_bytes": 371003,
+    "sha256": "fb286d6b439b45044fc35f13ca20fb19635708e92040f35b845dcd1f9dcb968a"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "missing.csv",
+    "repository_path": "v11_2026-12-24_FO_and_history/missing.csv",
+    "status": "imported",
+    "size_bytes": 51232,
+    "sha256": "f323f90c512dd1761eec58a1e014bc99acb82593ca4409764b684709c37e9851"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "checked.log",
+    "repository_path": "v11_2026-12-24_FO_and_history/checked.log",
+    "status": "imported",
+    "size_bytes": 53,
+    "sha256": "3feaf1722a97989eb373ad433335b093f739acad88b56c8bf8f5dab3be61cf56"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "coverage.log",
+    "repository_path": "v11_2026-12-24_FO_and_history/coverage.log",
+    "status": "imported",
+    "size_bytes": 93,
+    "sha256": "2c0c6dabe03b52c4e598d281719390091ca3cb0e910f7f3364b638e10721e444"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "model.log",
+    "repository_path": "v11_2026-12-24_FO_and_history/model.log",
+    "status": "imported",
+    "size_bytes": 985,
+    "sha256": "3e3045048d01bca8bc7a0d700f11e8ca8ec5efa08a5e0655b9ac3705b0c71ed1"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "net11.txt",
+    "repository_path": "v11_2026-12-24_FO_and_history/net11.txt",
+    "status": "imported",
+    "size_bytes": 64667,
+    "sha256": "a1d473f9cec9ffb4557573f36260e4d2154bb1b026f1edac1acb7b83f01bed14"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "close.log",
+    "repository_path": "v11_2026-12-24_FO_and_history/close.log",
+    "status": "imported",
+    "size_bytes": 471,
+    "sha256": "db2f6f39ca552d1d15e2dff10b2335ce2bd87800079ca5cec80861e40f20edd8"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "totals.log",
+    "repository_path": "v11_2026-12-24_FO_and_history/totals.log",
+    "status": "imported",
+    "size_bytes": 357,
+    "sha256": "51c87803246f7c891ff0ad4bd2c8cce1890a3628afc6727600db78c07bd79934"
+  },
+  {
+    "archive": "v11_2026-12-24_FO_and_history/Research.zip",
+    "member": "reproduce.md",
+    "repository_path": "v11_2026-12-24_FO_and_history/reproduce.md",
+    "status": "imported",
+    "size_bytes": 746,
+    "sha256": "3a6fb960ed17ce1299a0d058fb4fb8ea530517a2bb61cb08f5a5bfb3ca25e703"
+  },
+  {
+    "archive": "v12_2026-12-26_Close_and_positioning/Research.zip",
+    "member": "grab.py",
+    "repository_path": "v12_2026-12-26_Close_and_positioning/grab.py",
+    "status": "imported",
+    "size_bytes": 865,
+    "sha256": "94aaf3f2ff39fd90b5905bc42cf0f514048ac188431df78c0d8ae7deb8209fb8"
+  },
+  {
+    "archive": "v12_2026-12-26_Close_and_positioning/Research.zip",
+    "member": "history.py",
+    "repository_path": "v12_2026-12-26_Close_and_positioning/history.py",
+    "status": "imported",
+    "size_bytes": 2797,
+    "sha256": "820a625e209aecf8956fa3110e8e3c8a976ffd72992ce8746b74d5cbfdf4931d"
+  },
+  {
+    "archive": "v12_2026-12-26_Close_and_positioning/Research.zip",
+    "member": "close.py",
+    "repository_path": "v12_2026-12-26_Close_and_positioning/close.py",
+    "status": "imported",
+    "size_bytes": 3914,
+    "sha256": "f69410a75a80e7eaa75930b65ac49c85a5df43c9338b222cc58df5dfa81c9aeb"
+  },
+  {
+    "archive": "v12_2026-12-26_Close_and_positioning/Research.zip",
+    "member": "study.py",
+    "repository_path": "v12_2026-12-26_Close_and_positioning/study.py",
+    "status": "imported",
+    "size_bytes": 1987,
+    "sha256": "6fb6f04718be515aceaee181ff8491e7640f49f5a0c07f764454d3511fe3bd97"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "fetch13.py",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/fetch13.py",
+    "status": "imported",
+    "size_bytes": 667,
+    "sha256": "d3f8f0acb9007ed5a161b84b51071bfd4ba1e3c95c5dafcb8f3cf274b2eb24a8"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "gaps.py",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/gaps.py",
+    "status": "imported",
+    "size_bytes": 705,
+    "sha256": "95da75d7c8a7ffd8f3a49899953a373e5b7b91087839fbd3a99a59c5dd5286a8"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "parts.py",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/parts.py",
+    "status": "imported",
+    "size_bytes": 1962,
+    "sha256": "df91b915420d153596842c3af0c6ce95546aa29fc777150a32b22d0da06ceb68"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "special.py",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/special.py",
+    "status": "imported",
+    "size_bytes": 3077,
+    "sha256": "88b97184ee10ec1458cfe41a0933e2f6943b1930c89e5e50020718238dcd6ab3"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "research13.py",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/research13.py",
+    "status": "imported",
+    "size_bytes": 4651,
+    "sha256": "5403f6dd7d2663b0431b63d9dc9d1fc70607c903994554f0b6b666033589577e"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "validate13.py",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/validate13.py",
+    "status": "imported",
+    "size_bytes": 640,
+    "sha256": "429f18de0f64f9e8d398af252feb4687146013f6f06750f37e801c4de59cda8b"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "crosscheck.csv",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/crosscheck.csv",
+    "status": "imported",
+    "size_bytes": 337,
+    "sha256": "3d641f1441bec46ae448fc652999ed462b2738d537570ff631130872b102f5c0"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "manifest.csv",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/manifest.csv",
+    "status": "imported",
+    "size_bytes": 12430,
+    "sha256": "57e74ecf6c105c41a201917c87957d001b7ef14fbf8509489b3cb999650fe16a"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "participant_audit.csv",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/participant_audit.csv",
+    "status": "imported",
+    "size_bytes": 1474,
+    "sha256": "cc21d1fe340009c3cd8e4faf3596da3b302704d0ff71d761e048f34e0b2680cf"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "results.csv",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/results.csv",
+    "status": "imported",
+    "size_bytes": 1610,
+    "sha256": "989a8f5ab44c4ad582100cddab0a9cbe629c3efe045f09fe4ce70c7ea9f9fdae"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "scores.csv",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/scores.csv",
+    "status": "imported",
+    "size_bytes": 17411,
+    "sha256": "bf540c2376d39c76d5be12348c4b1497c031f65e0c976bf0c403a1fa56fa2a38"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "special_sources.csv",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/special_sources.csv",
+    "status": "imported",
+    "size_bytes": 342,
+    "sha256": "e29d9820fac972652e57e3e5893edf092e3f12a4a8acc11dd5b067c22808319b"
+  },
+  {
+    "archive": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "member": "refit.json",
+    "repository_path": "v13_2026-12-27_Muhurat_and_ETF/refit.json",
+    "status": "imported",
+    "size_bytes": 621,
+    "sha256": "5c4f43f947e1a93c9629de59bbc2b1d22953805a850cd6275b523e6ebf059a1e"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "fetch.sh",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/fetch.sh",
+    "status": "imported",
+    "size_bytes": 345,
+    "sha256": "2945acf0cf31379676284a91932f687ba7b360eee71925e5ef6474bf2a6f3a43"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "audit14.py",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/audit14.py",
+    "status": "imported",
+    "size_bytes": 2086,
+    "sha256": "667274dc0e355a2e4adf34b127263867f6a036103e9d5f4e0c27873e667502aa"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "close14.py",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/close14.py",
+    "status": "imported",
+    "size_bytes": 3077,
+    "sha256": "1de30a46d23c649719f077c81d1b2d33e9eadac6e775d7aeaa1a3ab99bbfcf49"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "parts14.py",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/parts14.py",
+    "status": "imported",
+    "size_bytes": 1722,
+    "sha256": "1c2b9fb9bf5577aef14fa12cf7c6c5e5beb410cb50e5bb30536b428ffc064bda"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "test14.py",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/test14.py",
+    "status": "imported",
+    "size_bytes": 2292,
+    "sha256": "a76295b4d408951714de9cff0e4e18e9c95385abce6166098631f5a59cae6fb5"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "manifest.csv",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/manifest.csv",
+    "status": "imported",
+    "size_bytes": 832,
+    "sha256": "a30a6a3f227c2c51a87e5d0a46ef6e77d01b5f692ab41b1a4de928e88ecd5ddb"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "participant_audit.csv",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/participant_audit.csv",
+    "status": "imported",
+    "size_bytes": 412,
+    "sha256": "732b6f1519767cb7ceaa075dbe1a3c9baa35f69200effdf1fb93476d2319d404"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "crosscheck.csv",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/crosscheck.csv",
+    "status": "imported",
+    "size_bytes": 343,
+    "sha256": "e36865aa11f98432a8ba51477dcb68e4d040c3159a01e59ee8beba41915413c9"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "fit.json",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/fit.json",
+    "status": "imported",
+    "size_bytes": 896,
+    "sha256": "853dfb1d0b6a831b1b25e488413574c8495c248c62eba30a1cc8f33017615f39"
+  },
+  {
+    "archive": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "member": "evaluation.csv",
+    "repository_path": "v14_2026-12-28_NSE_close_and_breadth/evaluation.csv",
+    "status": "imported",
+    "size_bytes": 95578,
+    "sha256": "ec002adfc76068e1f365900371db0350c9e12ff20cd8cf791b2b816109e27bb5"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "audit15.py",
+    "repository_path": "v15_2026-12-29_Forward_review/audit15.py",
+    "status": "imported",
+    "size_bytes": 1932,
+    "sha256": "a62115496c8807dd1a8dde8939e7a47c4deb1218158fcd495caf5286c6b864f1"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "cash15.py",
+    "repository_path": "v15_2026-12-29_Forward_review/cash15.py",
+    "status": "imported",
+    "size_bytes": 1106,
+    "sha256": "2d55e53012a641a1e4f172db8fe9c47979e9183bac5360ff3765ce9a5e754abe"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "study15.py",
+    "repository_path": "v15_2026-12-29_Forward_review/study15.py",
+    "status": "imported",
+    "size_bytes": 4184,
+    "sha256": "f9d72f4fc83089dc32c94170857df19df9492d859f5c65efa5d61cb40811ff4e"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "fetch15.sh",
+    "repository_path": "v15_2026-12-29_Forward_review/fetch15.sh",
+    "status": "imported",
+    "size_bytes": 347,
+    "sha256": "769a1c60b9316bb854444f4494bbdd93eff2cdc49c476fae709a5babdb81ea0e"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "alt.sh",
+    "repository_path": "v15_2026-12-29_Forward_review/alt.sh",
+    "status": "imported",
+    "size_bytes": 348,
+    "sha256": "0f86de8e544ffbea1cab71afe607f5ec1ec294de2d8b6bab357404ed31fa94d5"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "manifest.csv",
+    "repository_path": "v15_2026-12-29_Forward_review/manifest.csv",
+    "status": "imported",
+    "size_bytes": 347,
+    "sha256": "71d34da42a0f10b83cbcc45eb68b78ff2216748d7978e78446c151b25b59f7e6"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "outcomes.csv",
+    "repository_path": "v15_2026-12-29_Forward_review/outcomes.csv",
+    "status": "imported",
+    "size_bytes": 120338,
+    "sha256": "3a27eb589f82ab3c5c691cb270153afca9f51bc9f7135c1f6a45979caedbebde"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "shadow.csv",
+    "repository_path": "v15_2026-12-29_Forward_review/shadow.csv",
+    "status": "imported",
+    "size_bytes": 39187,
+    "sha256": "1f265da4dfa6c5b1bd49a3e05e95c4eff8818071876ed911d9ab133884f8e0c9"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "shadow.json",
+    "repository_path": "v15_2026-12-29_Forward_review/shadow.json",
+    "status": "imported",
+    "size_bytes": 239,
+    "sha256": "09eb1ac57a6c0781fc4282732e8303c49b465360181a003332bbc53279e7ef34"
+  },
+  {
+    "archive": "v15_2026-12-29_Forward_review/Research.zip",
+    "member": "run15.log",
+    "repository_path": "v15_2026-12-29_Forward_review/run15.log",
+    "status": "imported",
+    "size_bytes": 295,
+    "sha256": "a23b20b25abd29b7d8900d16a41b855b9975f212bd195178ae2f3e54d92335a5"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "learn.py",
+    "repository_path": "v2_MultiMarket/learn.py",
+    "status": "imported",
+    "size_bytes": 4099,
+    "sha256": "212bb87d513b64deb341e8eebc9f34dee5d209db8df94b7dbd651ae6fa0f7439"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "smoke.py",
+    "repository_path": "v2_MultiMarket/smoke.py",
+    "status": "imported",
+    "size_bytes": 1008,
+    "sha256": "8e84657e4ac822e8760dcc6bd64c8b37a62fa613d47c799054f58a8ffbdc89eb"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "forward.py",
+    "repository_path": "v2_MultiMarket/forward.py",
+    "status": "imported",
+    "size_bytes": 2932,
+    "sha256": "d7a3e6a778402baa962be6b766ba451da881cb763d4ba01134634e2946ab49ad"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "sample.py",
+    "repository_path": "v2_MultiMarket/sample.py",
+    "status": "imported",
+    "size_bytes": 1936,
+    "sha256": "1ccd7eab234415c209d5c142eb6c668f0e6fcd18b1c912fe27659024e385cec9"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "restore.py",
+    "repository_path": "v2_MultiMarket/restore.py",
+    "status": "imported",
+    "size_bytes": 1032,
+    "sha256": "b7a7ad7e3b991bae80b4e84746d3fa8c08b2167a8e3d70a36a720d7800cd0f18"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "future_model.py",
+    "repository_path": "v2_MultiMarket/future_model.py",
+    "status": "imported",
+    "size_bytes": 1826,
+    "sha256": "eed7ddf490c12ebdaa25fbbe5ebcf0d6b6436bc28bcd86a4101690142f8392b4"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "collect.py",
+    "repository_path": "v2_MultiMarket/collect.py",
+    "status": "imported",
+    "size_bytes": 1492,
+    "sha256": "611a7c2744f9342706704e1dd182f390fde0dbbfdc9f47efdb056e51b8aab0a4"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "shards.py",
+    "repository_path": "v2_MultiMarket/shards.py",
+    "status": "imported",
+    "size_bytes": 971,
+    "sha256": "ab2bfe806c6e673bde5cf262de8bf4daf276e43640d6b5ee5fe7aa4225df33be"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "validate.py",
+    "repository_path": "v2_MultiMarket/validate.py",
+    "status": "imported",
+    "size_bytes": 2929,
+    "sha256": "12fbe342e79809203fe722daa3a6025f8b83728033917c503aa40a22130633ac"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "candles.py",
+    "repository_path": "v2_MultiMarket/candles.py",
+    "status": "imported",
+    "size_bytes": 952,
+    "sha256": "d8e4b1a38d4cc643cfce5406156cfa06378fdec62464b740f83f5d9a6c4cbd21"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "futures.py",
+    "repository_path": "v2_MultiMarket/futures.py",
+    "status": "imported",
+    "size_bytes": 954,
+    "sha256": "9704329c8cde8008f04baaa05e4f643e59ec6a8efd8f213c577548cfcb13d253"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "stream.py",
+    "repository_path": "v2_MultiMarket/stream.py",
+    "status": "imported",
+    "size_bytes": 3917,
+    "sha256": "e5c0a28c03d64397a5af40cc44236da7522e807ac58ba9d96ab201a4eac44ce1"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "Research-v2.md",
+    "repository_path": "v2_MultiMarket/Research-v2.md",
+    "status": "already imported",
+    "size_bytes": 5709,
+    "sha256": "4a3a5c142ecb66cc3ff58f39f23e61aad893033bdd3ba6f6c9a94ba8f5fb41ce"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "README.md",
+    "repository_path": "v2_MultiMarket/README.md",
+    "status": "imported",
+    "size_bytes": 3797,
+    "sha256": "3d377f148e0ee37718c7ed96ca42d7260b8a2e8048a3c3c84c173c1e9a6ee652"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "requirements.txt",
+    "repository_path": "v2_MultiMarket/requirements.txt",
+    "status": "imported",
+    "size_bytes": 193,
+    "sha256": "e50b71d2b364509c0f10b7bc5a722baa252a3107ae8a36c50299e147c9e83346"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "manifest.json",
+    "repository_path": "v2_MultiMarket/manifest.json",
+    "status": "already imported",
+    "size_bytes": 5886,
+    "sha256": "e50bf4d81eef16c69cde64000c43eea71ca898adb58f2144c7d03ef5478215ea"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "drive_sizes.json",
+    "repository_path": "v2_MultiMarket/drive_sizes.json",
+    "status": "imported",
+    "size_bytes": 1177,
+    "sha256": "d570dfcca0c6e9e2040ffdeb1100a1232205ea7ac5f3cfdb835f98f023d8d8be"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/futures.json",
+    "repository_path": "v2_MultiMarket/results/futures.json",
+    "status": "imported",
+    "size_bytes": 263,
+    "sha256": "649f0a6e9dffe3910ff903c6f7470321930998b9fcfdc78aa9dc4f210354847d"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/equity.joblib",
+    "repository_path": "v2_MultiMarket/results/equity.joblib",
+    "status": "imported",
+    "size_bytes": 114348,
+    "sha256": "3ecc627801b6cbe1fb7bbf6c7d6852dfd74925c3fcf384395124b9775d4b099c"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/options.csv",
+    "repository_path": "v2_MultiMarket/results/options.csv",
+    "status": "bulk report held in Drive",
+    "size_bytes": 1808311,
+    "sha256": "426e57a15bfe98b14f8b815c0f15d2db058f92a5acf5bf2ba3a890bad8a61c80"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/options.json",
+    "repository_path": "v2_MultiMarket/results/options.json",
+    "status": "imported",
+    "size_bytes": 938,
+    "sha256": "8bc3fa257e71730ddb56179854b0ccf8075664b5086ee02f515fe6033ceeb9e1"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/options.pt",
+    "repository_path": "v2_MultiMarket/results/options.pt",
+    "status": "imported",
+    "size_bytes": 83526,
+    "sha256": "7a639c0273223bbe12eb31debde267c5aa7f4e722b2d8176629b17c12cc44234"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/virtual_0.5.csv",
+    "repository_path": "v2_MultiMarket/results/virtual_0.5.csv",
+    "status": "imported",
+    "size_bytes": 25054,
+    "sha256": "9aaf1d3c3f7b936b57aedb32d0ce09c676eb092dfbb0f9db6c6bccf108ef6dbe"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/options.joblib",
+    "repository_path": "v2_MultiMarket/results/options.joblib",
+    "status": "imported",
+    "size_bytes": 113756,
+    "sha256": "e695163ead66d737fd79cbd9ee6ab314fd392d75db143895c125d0152613c524"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/equity.pt",
+    "repository_path": "v2_MultiMarket/results/equity.pt",
+    "status": "imported",
+    "size_bytes": 82273,
+    "sha256": "b3e1ae27157c92fed1a091c03d7ec32dfb782a4a016a4ba3649b18f8a544e257"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/equity.csv",
+    "repository_path": "v2_MultiMarket/results/equity.csv",
+    "status": "bulk report held in Drive",
+    "size_bytes": 1829258,
+    "sha256": "e9fab3ab8702ee7f67e55896a25246dca7b1b3d5dbb71c6017a65d4bf72f1bd2"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/equity.json",
+    "repository_path": "v2_MultiMarket/results/equity.json",
+    "status": "imported",
+    "size_bytes": 1086,
+    "sha256": "465e53e2eb00d1174c3716551426fe55912a42258830dc852abf702828850f80"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/futures.joblib",
+    "repository_path": "v2_MultiMarket/results/futures.joblib",
+    "status": "imported",
+    "size_bytes": 55270,
+    "sha256": "84c239c4ae4b50389494e8e74eb42313d5210b8d8ce83abec43f15f6ea7d7ad7"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/futures.csv",
+    "repository_path": "v2_MultiMarket/results/futures.csv",
+    "status": "imported",
+    "size_bytes": 370462,
+    "sha256": "96e8cbb101e2517fb89eec650c7c135508e2b9f236e856b1ab676409ebcc9651"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "results/virtual_0.55.csv",
+    "repository_path": "v2_MultiMarket/results/virtual_0.55.csv",
+    "status": "imported",
+    "size_bytes": 4073,
+    "sha256": "83485672dcca43632d4ab709203b320db2950744d13c997fd3f3fd18a9ffc2b5"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "smoke.log",
+    "repository_path": "v2_MultiMarket/smoke.log",
+    "status": "imported",
+    "size_bytes": 194,
+    "sha256": "be2532325b7e251d8aeb9c89ba9e8c54fb3a1a8039dd2d33f6e14d2f93b99d7a"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "validate.log",
+    "repository_path": "v2_MultiMarket/validate.log",
+    "status": "imported",
+    "size_bytes": 243,
+    "sha256": "f858b63899b5127f48502055be8266eb1f5c4e38799a807208d85e4795efebc0"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "finalcheck.log",
+    "repository_path": "v2_MultiMarket/finalcheck.log",
+    "status": "imported",
+    "size_bytes": 609,
+    "sha256": "88803006a087f22e42df797dcdcf9f38d432e68bf0174ca5ad9be543ade327f9"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "eq.log",
+    "repository_path": "v2_MultiMarket/eq.log",
+    "status": "imported",
+    "size_bytes": 936,
+    "sha256": "5bdbb3c41bd572223d1c5c022ac6c5edff392d2d1e3dc641472168c60274d858"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "opt.log",
+    "repository_path": "v2_MultiMarket/opt.log",
+    "status": "imported",
+    "size_bytes": 832,
+    "sha256": "9c1fed2c04abbebb729cd039c8010c7ce19afc33d6538f531a659d42f0574192"
+  },
+  {
+    "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "member": "future_model.log",
+    "repository_path": "v2_MultiMarket/future_model.log",
+    "status": "imported",
+    "size_bytes": 232,
+    "sha256": "6a0e82f5e8dd1526bf0f2081da551a921db5b53bc01d902ffc57f8a0daaf89b3"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "pack.py",
+    "repository_path": "v3_NSE_Daily/pack.py",
+    "status": "imported",
+    "size_bytes": 665,
+    "sha256": "fb7933f6e61b2fe5356108f0c11f1a750e579c5ebdc48444e752f28fff0625ba"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "daily.py",
+    "repository_path": "v3_NSE_Daily/daily.py",
+    "status": "imported",
+    "size_bytes": 697,
+    "sha256": "e27b0b5157cb33bda30dd7cabf99dfbceb6b4dbee0ed2d5aa1c3b6bfbb5a8a1b"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "refresh.py",
+    "repository_path": "v3_NSE_Daily/refresh.py",
+    "status": "imported",
+    "size_bytes": 2654,
+    "sha256": "0b56f2279998fd98579cff6e2b07b4c83e591823221128a23303752deaf15e8c"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "audit_signals.py",
+    "repository_path": "v3_NSE_Daily/audit_signals.py",
+    "status": "imported",
+    "size_bytes": 775,
+    "sha256": "9d347602cc22a6b68db0d169746d6f028f41be24625bb2cf541b7fffacf74241"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "fit.py",
+    "repository_path": "v3_NSE_Daily/fit.py",
+    "status": "imported",
+    "size_bytes": 4948,
+    "sha256": "73dea90482df106f8073759abbe94baecf70df6c48af363415b53dc26367191d"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "check.py",
+    "repository_path": "v3_NSE_Daily/check.py",
+    "status": "imported",
+    "size_bytes": 625,
+    "sha256": "dc2c84483d6a24b5ca200a5f216390e61ed31bac0d268da7cfa30ef0e805f40d"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "ingest.py",
+    "repository_path": "v3_NSE_Daily/ingest.py",
+    "status": "imported",
+    "size_bytes": 3696,
+    "sha256": "7c7eceb4c8723a49385737f07c6c3da4e84a6e8276610eb1de4ef5f753f3a955"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "verify.py",
+    "repository_path": "v3_NSE_Daily/verify.py",
+    "status": "imported",
+    "size_bytes": 524,
+    "sha256": "954cdf0d63e3b368c746b00d1d8ebb2a6f7222e2aaed51e6ebdba30ea5a5963f"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "recent.py",
+    "repository_path": "v3_NSE_Daily/recent.py",
+    "status": "imported",
+    "size_bytes": 873,
+    "sha256": "5db832e1b2db6eb59665ec10afd0844f87d3a71765fa00b8b18da4a340a27614"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "evaluate.py",
+    "repository_path": "v3_NSE_Daily/evaluate.py",
+    "status": "imported",
+    "size_bytes": 1694,
+    "sha256": "7f013f117012daabbf021541ad97b7857ed9ba1c0ced8fe857ecf9191eb1aa7a"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "net.py",
+    "repository_path": "v3_NSE_Daily/net.py",
+    "status": "imported",
+    "size_bytes": 1978,
+    "sha256": "9f118fc9efb3b8e8019537fa8b92c6e38df6351ec49a68208a070cf1c005de34"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "README.md",
+    "repository_path": "v3_NSE_Daily/README.md",
+    "status": "imported",
+    "size_bytes": 2132,
+    "sha256": "6748dbd8b0fef9a4b8ae07526dd15f869c70aa312860a717356f35c395f8e5c7"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "Findings.md",
+    "repository_path": "v3_NSE_Daily/Findings.md",
+    "status": "already imported",
+    "size_bytes": 4600,
+    "sha256": "62adba70e637143202a73e5001f83068c2eb73bb9dcd88ae9dd829a2292da479"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "diagnostics.txt",
+    "repository_path": "v3_NSE_Daily/diagnostics.txt",
+    "status": "imported",
+    "size_bytes": 1448,
+    "sha256": "a17b259d3f95226aa7b739bfb0f1c3068b6e3bb4281357c3ec9c90e0d18ae496"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "signals.txt",
+    "repository_path": "v3_NSE_Daily/signals.txt",
+    "status": "imported",
+    "size_bytes": 312,
+    "sha256": "f797330c03ec000e57d69caf4a374f92a148b134f12db9bf5d9eead4c01b1369"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "requirements.txt",
+    "repository_path": "v3_NSE_Daily/requirements.txt",
+    "status": "imported",
+    "size_bytes": 107,
+    "sha256": "8746eb87ed339dd9bc8f4a010229a11d75d15d3b74d2e85c510d655bfec9c248"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "audit.csv",
+    "repository_path": "v3_NSE_Daily/audit.csv",
+    "status": "already imported",
+    "size_bytes": 293619,
+    "sha256": "fa6332b817a57d4a51711145c5a3d89bb37a24dbdcece3203cd1c5e6bfe208b6"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "inventory.json",
+    "repository_path": "v3_NSE_Daily/inventory.json",
+    "status": "imported",
+    "size_bytes": 13074,
+    "sha256": "9203205736f58bf7f2c78e95c318f146c73817efd0839a8b1a9271d712234b0c"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/net-test.parquet",
+    "repository_path": "v3_NSE_Daily/results/net-test.parquet",
+    "status": "market data / training data held in Drive",
+    "size_bytes": 710095,
+    "sha256": "eb569db2cb50df720f7f31e06c554c2bd0d74e20cdd0bc98f53303581fb796c5"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/options-trees.joblib",
+    "repository_path": "v3_NSE_Daily/results/options-trees.joblib",
+    "status": "imported",
+    "size_bytes": 108492,
+    "sha256": "19a5e900888ba3bdad24ba4ad76241bf2d0da0a7e8434f29093275db226f810e"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/heldout.parquet",
+    "repository_path": "v3_NSE_Daily/results/heldout.parquet",
+    "status": "market data / training data held in Drive",
+    "size_bytes": 7248162,
+    "sha256": "4c6916816734a212ee0a7a8512a840acfed9279957b093a38103e00ba21b5ebe"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/net.joblib",
+    "repository_path": "v3_NSE_Daily/results/net.joblib",
+    "status": "imported",
+    "size_bytes": 107634,
+    "sha256": "51595cd0dbfcc682683131fbfd47e4b00fe600b7e93c090cf990048281eca56b"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/metrics.csv",
+    "repository_path": "v3_NSE_Daily/results/metrics.csv",
+    "status": "imported",
+    "size_bytes": 3311,
+    "sha256": "5f30660c467d3c1435e25192e9add69e87b05868a7099fccd62b1fa7ca33dc87"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/high_confidence_audit.csv",
+    "repository_path": "v3_NSE_Daily/results/high_confidence_audit.csv",
+    "status": "imported",
+    "size_bytes": 15076,
+    "sha256": "1ff7fbb11a48ec8bc21b4eaa45be253602b723b3f970409f2e58e7910cbea47a"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/options-linear.joblib",
+    "repository_path": "v3_NSE_Daily/results/options-linear.joblib",
+    "status": "imported",
+    "size_bytes": 2167,
+    "sha256": "91bae079dad4740bff8292356f55ffaf7ada22846b242b86d0064b5b4640fb71"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/retrospective_unscored.csv",
+    "repository_path": "v3_NSE_Daily/results/retrospective_unscored.csv",
+    "status": "imported",
+    "size_bytes": 40624,
+    "sha256": "7f41ee6d87b9858b0d7034b7ad6c49fa9c32fd883a645e83b5998fd69cb15df4"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/futures-trees.joblib",
+    "repository_path": "v3_NSE_Daily/results/futures-trees.joblib",
+    "status": "imported",
+    "size_bytes": 108844,
+    "sha256": "212f3f7623cfe819ec45c64d679cc14af01882fd99d5f41c411329b2687bd411"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "results/futures-linear.joblib",
+    "repository_path": "v3_NSE_Daily/results/futures-linear.joblib",
+    "status": "imported",
+    "size_bytes": 2167,
+    "sha256": "0c6e05e3efd582836f40b5593bf03c950913d5289477cff0897dfcd2da728bb9"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "net.log",
+    "repository_path": "v3_NSE_Daily/net.log",
+    "status": "imported",
+    "size_bytes": 373,
+    "sha256": "2e4af7c49738b492452544c5cbbb4fa43ddbaec0a740d65da2c46b962659717e"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "ingest.log",
+    "repository_path": "v3_NSE_Daily/ingest.log",
+    "status": "imported",
+    "size_bytes": 1292,
+    "sha256": "90ae6a14dcde38ac6c3b066d0aac867b78de2d6f62b8479f714d34321ef0903e"
+  },
+  {
+    "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "member": "recent.log",
+    "repository_path": "v3_NSE_Daily/recent.log",
+    "status": "imported",
+    "size_bytes": 347,
+    "sha256": "ef1cc811616d6f3455ed5405e0b8ca38631d9369ca4c2bb029bbd3148458c0e0"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "fill.py",
+    "repository_path": "v4_Cash_and_Derivatives/fill.py",
+    "status": "imported",
+    "size_bytes": 194,
+    "sha256": "4b400278356b8437c1b86c5bff85a83cd53786eb14a890994aeefee8e7cee137"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "baseline.py",
+    "repository_path": "v4_Cash_and_Derivatives/baseline.py",
+    "status": "imported",
+    "size_bytes": 322,
+    "sha256": "78777de17a248fccb86d6300184ba93db55ecda626a18f8b853cb12d04808ac2"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "test_v4.py",
+    "repository_path": "v4_Cash_and_Derivatives/test_v4.py",
+    "status": "imported",
+    "size_bytes": 1493,
+    "sha256": "467ad475c7e5024c0828a16d31b32e941a04eaa4bb3d4c4b82a0e523625a06cf"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "features.py",
+    "repository_path": "v4_Cash_and_Derivatives/features.py",
+    "status": "imported",
+    "size_bytes": 3020,
+    "sha256": "d1b7d96bf8f17dc9e79c938f0036a2ca70055245e0d3a8eab5d3638c7561d4fd"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "collect.py",
+    "repository_path": "v4_Cash_and_Derivatives/collect.py",
+    "status": "imported",
+    "size_bytes": 625,
+    "sha256": "51109ee07be1e61219738aa7be8ca49f2a13c72f392431479c6e077c2ac79f80"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "reference.py",
+    "repository_path": "v4_Cash_and_Derivatives/reference.py",
+    "status": "imported",
+    "size_bytes": 336,
+    "sha256": "b61dd2df967350f3dd800ea7de20a0ccc1e4a4d7708ea6a192defc7ed69274c2"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "run.py",
+    "repository_path": "v4_Cash_and_Derivatives/run.py",
+    "status": "imported",
+    "size_bytes": 671,
+    "sha256": "431addd97ae38be1a50a795d85cc618cefe8aedfc7713e9ba1266fb54db129f0"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "train.py",
+    "repository_path": "v4_Cash_and_Derivatives/train.py",
+    "status": "imported",
+    "size_bytes": 2577,
+    "sha256": "da34b5eba4165c3b3df9c65efaf4bc1f0dc188e2adbae90a47a9f73e733476c3"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "costs.py",
+    "repository_path": "v4_Cash_and_Derivatives/costs.py",
+    "status": "imported",
+    "size_bytes": 1392,
+    "sha256": "8160ea2247250495905e0c7b4e8594600cb84083d59c5e092f37b3bd3ec5abfb"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "assess.py",
+    "repository_path": "v4_Cash_and_Derivatives/assess.py",
+    "status": "imported",
+    "size_bytes": 3132,
+    "sha256": "0804a12d818a075985161325dd3ceceb4dac07b88c2c623c69b6185c472abacb"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "challenger.py",
+    "repository_path": "v4_Cash_and_Derivatives/challenger.py",
+    "status": "imported",
+    "size_bytes": 1580,
+    "sha256": "ed17873ee253c6d9815c9285e10fc2f940a8bb7861beb6363ac788ca41041ea1"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "cash.py",
+    "repository_path": "v4_Cash_and_Derivatives/cash.py",
+    "status": "imported",
+    "size_bytes": 1986,
+    "sha256": "e297c30b2ccfc405957e3aa7f96d2d5733b16af5cb19dffd461b1ce923d55995"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "README.md",
+    "repository_path": "v4_Cash_and_Derivatives/README.md",
+    "status": "imported",
+    "size_bytes": 3333,
+    "sha256": "cd19db3dff09c6c09b46c9f10cd90bfab4854e8f14ee03096397e53a9d6de2eb"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "Findings.md",
+    "repository_path": "v4_Cash_and_Derivatives/Findings.md",
+    "status": "already imported",
+    "size_bytes": 4286,
+    "sha256": "24caef61e26bd4fff4c68fe9d55f214efcbc84c70249d6a80e90897cc9fa22e7"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "hashes.txt",
+    "repository_path": "v4_Cash_and_Derivatives/hashes.txt",
+    "status": "imported",
+    "size_bytes": 175,
+    "sha256": "5dbb0b9f2e9b214405faa82944af477ecc5e17a7d9a61fa007ba8ca03d50f292"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "requirements.txt",
+    "repository_path": "v4_Cash_and_Derivatives/requirements.txt",
+    "status": "imported",
+    "size_bytes": 116,
+    "sha256": "53d647abf79145189ee5a6d4f07123e0842273c637b42a08a7616218b3cc7d42"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "sources.csv",
+    "repository_path": "v4_Cash_and_Derivatives/sources.csv",
+    "status": "already imported",
+    "size_bytes": 14811,
+    "sha256": "10d58d509507c37398cf01d841d3aba77aa26d43fd50446a8a9f285b842bb741"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/futures.txt",
+    "repository_path": "v4_Cash_and_Derivatives/output/futures.txt",
+    "status": "imported",
+    "size_bytes": 69150,
+    "sha256": "4e18e835f9d241b7d590e44c82a265216345b890e4a024ecd038f43f7ee25665"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/futures-gain.csv",
+    "repository_path": "v4_Cash_and_Derivatives/output/futures-gain.csv",
+    "status": "imported",
+    "size_bytes": 428,
+    "sha256": "f0913548b34dc6826629f7e7ab487f9f230c7b3617eed8253dec4acb6bec3a91"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/metrics.csv",
+    "repository_path": "v4_Cash_and_Derivatives/output/metrics.csv",
+    "status": "imported",
+    "size_bytes": 1063,
+    "sha256": "7c8afbec4d0e1d504d5e2d34843a9bf2ea8443335dd943293ad280c0eee34e16"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/predictions.parquet",
+    "repository_path": "v4_Cash_and_Derivatives/output/predictions.parquet",
+    "status": "market data / training data held in Drive",
+    "size_bytes": 4145614,
+    "sha256": "38c1ad1271bf2a26bb6cdd6881c083c4da817dd5136b32fd580b7c0f2797d697"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/net.txt",
+    "repository_path": "v4_Cash_and_Derivatives/output/net.txt",
+    "status": "imported",
+    "size_bytes": 69082,
+    "sha256": "9743ef9f4b5e7d93b86fdf9699b9825c90e212f7c5f7bff4e8a56e71f2386e8f"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/v3-cost.txt",
+    "repository_path": "v4_Cash_and_Derivatives/output/v3-cost.txt",
+    "status": "imported",
+    "size_bytes": 105568,
+    "sha256": "bd3d969c3cd8816af1fa6512c35c34e9bfe30228f7c2aa7440213ffbf6bf1d99"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/time.json",
+    "repository_path": "v4_Cash_and_Derivatives/output/time.json",
+    "status": "imported",
+    "size_bytes": 152,
+    "sha256": "e761830eadcec4eddba1b1a96a44e582bcba7bd473fc0ccd49be9b1f22f189e3"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/options.txt",
+    "repository_path": "v4_Cash_and_Derivatives/output/options.txt",
+    "status": "imported",
+    "size_bytes": 69608,
+    "sha256": "220413395bd464cd97269291c41c1a2776f906c6771c7a6b504ff551e432d8a7"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/options-gain.csv",
+    "repository_path": "v4_Cash_and_Derivatives/output/options-gain.csv",
+    "status": "imported",
+    "size_bytes": 538,
+    "sha256": "776b542ec88bc9df40b2d00c96bc05e7ec158ce9ed7fb96ab15cf9c23cd8a737"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/costs.csv",
+    "repository_path": "v4_Cash_and_Derivatives/output/costs.csv",
+    "status": "imported",
+    "size_bytes": 95,
+    "sha256": "0b646d5074d12923d330482526f07fe35b87386dda7526b16a1d40158a6b7e6f"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/cash_added-cost.txt",
+    "repository_path": "v4_Cash_and_Derivatives/output/cash_added-cost.txt",
+    "status": "imported",
+    "size_bytes": 106629,
+    "sha256": "c2ab5d8838d2d0a2d2a818ca2ae1f6200f9196302bf8b27966b5870464e6316f"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/comparison.csv",
+    "repository_path": "v4_Cash_and_Derivatives/output/comparison.csv",
+    "status": "imported",
+    "size_bytes": 1365,
+    "sha256": "1512c087527491df1bb92f41c9fcf7dd1a422f0f2b03ea115207c9c0a9168e13"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "output/cost_comparison.csv",
+    "repository_path": "v4_Cash_and_Derivatives/output/cost_comparison.csv",
+    "status": "imported",
+    "size_bytes": 359,
+    "sha256": "ee8d5ca8e1d2ab4511b6788c610e4995b9a6b1944295d7cef501f6d403a4d33c"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "v3/fit.py",
+    "repository_path": "v4_Cash_and_Derivatives/v3/fit.py",
+    "status": "imported",
+    "size_bytes": 4948,
+    "sha256": "73dea90482df106f8073759abbe94baecf70df6c48af363415b53dc26367191d"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "v3/results/selected.parquet",
+    "repository_path": "v4_Cash_and_Derivatives/v3/results/selected.parquet",
+    "status": "market data / training data held in Drive",
+    "size_bytes": 23938734,
+    "sha256": "44c34859ebfa3e6c3f8688849a67bed0b2a663ff331ad68c3cb216a00db82efd"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "cash.log",
+    "repository_path": "v4_Cash_and_Derivatives/cash.log",
+    "status": "imported",
+    "size_bytes": 295,
+    "sha256": "aaf167ecdbf7e27f6ee6a57de8329b06c455a51efde301bfa4c8b6003f398176"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "train.log",
+    "repository_path": "v4_Cash_and_Derivatives/train.log",
+    "status": "imported",
+    "size_bytes": 2099,
+    "sha256": "14dba7d8f741539d417e3022cc9b718d80bd5e3c5863a86ad9aab199b7ab0f22"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "warm.log",
+    "repository_path": "v4_Cash_and_Derivatives/warm.log",
+    "status": "imported",
+    "size_bytes": 2099,
+    "sha256": "c2fe3ff34daae1790651e8e6ae4ca710aa8f5e8f577177781a628f42aef75865"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "assess.log",
+    "repository_path": "v4_Cash_and_Derivatives/assess.log",
+    "status": "imported",
+    "size_bytes": 1359,
+    "sha256": "4ab500e98dba833d5d75539655ea73c99329229e25a0e536a6e868fd16ec9a71"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "challenger.log",
+    "repository_path": "v4_Cash_and_Derivatives/challenger.log",
+    "status": "imported",
+    "size_bytes": 345,
+    "sha256": "838f7d3449a05996cf9fadaf76571220869e417c1854a590b1a8f2299f35951e"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "costs.log",
+    "repository_path": "v4_Cash_and_Derivatives/costs.log",
+    "status": "imported",
+    "size_bytes": 472,
+    "sha256": "9dcd24eba9ea23aa8a342f34f2d53610477517629c2e7a786e31f2ebd99afdcf"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "tests.log",
+    "repository_path": "v4_Cash_and_Derivatives/tests.log",
+    "status": "imported",
+    "size_bytes": 484,
+    "sha256": "53ec95898202869539a03bda24ed122903404894ea41bb77ee1e64f0c1860a7d"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "baseline.log",
+    "repository_path": "v4_Cash_and_Derivatives/baseline.log",
+    "status": "imported",
+    "size_bytes": 2246,
+    "sha256": "7fc07bfed6243bbed194dd519d23d60ab8f8b54945216d590a176da08a5ff9ad"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "member": "clean/run.log",
+    "repository_path": "v4_Cash_and_Derivatives/clean/run.log",
+    "status": "imported",
+    "size_bytes": 6690,
+    "sha256": "cd3db0463312e7b7ea412e4aa973369234fafebd5d53a0f94ef7002d237a340d"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "futures-gain.csv",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/futures-gain.csv",
+    "status": "imported",
+    "size_bytes": 428,
+    "sha256": "f0913548b34dc6826629f7e7ab487f9f230c7b3617eed8253dec4acb6bec3a91"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "cash_added-cost.txt",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/cash_added-cost.txt",
+    "status": "imported",
+    "size_bytes": 106629,
+    "sha256": "c2ab5d8838d2d0a2d2a818ca2ae1f6200f9196302bf8b27966b5870464e6316f"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "v3-cost.txt",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/v3-cost.txt",
+    "status": "imported",
+    "size_bytes": 105568,
+    "sha256": "bd3d969c3cd8816af1fa6512c35c34e9bfe30228f7c2aa7440213ffbf6bf1d99"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "metrics.csv",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/metrics.csv",
+    "status": "imported",
+    "size_bytes": 1063,
+    "sha256": "7c8afbec4d0e1d504d5e2d34843a9bf2ea8443335dd943293ad280c0eee34e16"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "costs.csv",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/costs.csv",
+    "status": "imported",
+    "size_bytes": 95,
+    "sha256": "0b646d5074d12923d330482526f07fe35b87386dda7526b16a1d40158a6b7e6f"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "time.json",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/time.json",
+    "status": "imported",
+    "size_bytes": 153,
+    "sha256": "3222e70ef43c5874d2577e23df6e7edcc8e2dd6ad668b801035f7123b6e79b6d"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "cost_comparison.csv",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/cost_comparison.csv",
+    "status": "imported",
+    "size_bytes": 359,
+    "sha256": "ee8d5ca8e1d2ab4511b6788c610e4995b9a6b1944295d7cef501f6d403a4d33c"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "options-gain.csv",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/options-gain.csv",
+    "status": "imported",
+    "size_bytes": 538,
+    "sha256": "776b542ec88bc9df40b2d00c96bc05e7ec158ce9ed7fb96ab15cf9c23cd8a737"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "predictions.parquet",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/predictions.parquet",
+    "status": "market data / training data held in Drive",
+    "size_bytes": 4145614,
+    "sha256": "38c1ad1271bf2a26bb6cdd6881c083c4da817dd5136b32fd580b7c0f2797d697"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "options.txt",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/options.txt",
+    "status": "imported",
+    "size_bytes": 69608,
+    "sha256": "220413395bd464cd97269291c41c1a2776f906c6771c7a6b504ff551e432d8a7"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "net.txt",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/net.txt",
+    "status": "imported",
+    "size_bytes": 69082,
+    "sha256": "9743ef9f4b5e7d93b86fdf9699b9825c90e212f7c5f7bff4e8a56e71f2386e8f"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "comparison.csv",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/comparison.csv",
+    "status": "imported",
+    "size_bytes": 1366,
+    "sha256": "b183532cadaca4523697438332c654bbbb4c78ea9650f370d0b554bec886f45d"
+  },
+  {
+    "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "member": "futures.txt",
+    "repository_path": "v4_Cash_and_Derivatives/archived_results/futures.txt",
+    "status": "imported",
+    "size_bytes": 69150,
+    "sha256": "4e18e835f9d241b7d590e44c82a265216345b890e4a024ecd038f43f7ee25665"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "older.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/older.py",
+    "status": "imported",
+    "size_bytes": 668,
+    "sha256": "f5b704dcde837f5f17e3624574575cbdc13e0c366f3e0225ebd2ab1278707c27"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "volume.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/volume.py",
+    "status": "imported",
+    "size_bytes": 676,
+    "sha256": "d192ee7e133fc1ce21940688765c693472e694d42128c945eb2b00f1ef9a75f8"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "flowfetch.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/flowfetch.py",
+    "status": "imported",
+    "size_bytes": 677,
+    "sha256": "5d82ecebcdff5a0fb62e6cd120f4bcd44cec2b82e8f1c00d1b1941d1a5009919"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "checkoi.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/checkoi.py",
+    "status": "imported",
+    "size_bytes": 1768,
+    "sha256": "4d21c438dd70acd5e7d19716c911ee3cdba635d096e3ee82a85b8ca30912a5e1"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "checkvol.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/checkvol.py",
+    "status": "imported",
+    "size_bytes": 1734,
+    "sha256": "e36a0eeccca5720e0c5d0aa7275cb22938fee05a96cfa60c7be1ab243268fbb8"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "expand.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/expand.py",
+    "status": "imported",
+    "size_bytes": 2163,
+    "sha256": "a7068dab7c60f21e59f746782dfacff4e9a8f26da5740fb93367266175f0399d"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "classify.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/classify.py",
+    "status": "imported",
+    "size_bytes": 1664,
+    "sha256": "c5b6ef7ae0bcd6a189ce26de35b877347c8468d7e0b8b65098ca6ec0d8c34141"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "fit.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/fit.log",
+    "status": "imported",
+    "size_bytes": 186,
+    "sha256": "16a7fbbf46f681059dbe60f53e88dfa7e99d184ae79261992d205ce5dde765a3"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "expand.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/expand.log",
+    "status": "imported",
+    "size_bytes": 154,
+    "sha256": "0e4f6fbf3ca084ae4712a743bab059b5152781c148fe2f1f936b3336f3902a68"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "direction.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/direction.txt",
+    "status": "imported",
+    "size_bytes": 65678,
+    "sha256": "dd624bb13b4017bd1cb843c6be6b8bc0d3edd187a79daa32db13d43d43581b8d"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "member": "requirements.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/requirements.txt",
+    "status": "imported",
+    "size_bytes": 110,
+    "sha256": "2f76a9d2638ec180f99716d2c1fdc7c7537dcb05d44543e0690a0b67796ffc78"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "build.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/build.py",
+    "status": "imported",
+    "size_bytes": 2764,
+    "sha256": "3798f75ce7b0c0a45dc398c36c5fce68fb51f2b036bab588aeaa3231c30c145a"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "fetch.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/fetch.py",
+    "status": "imported",
+    "size_bytes": 647,
+    "sha256": "7fac2f9f958d51ae03d8b68834e2599db91ce22f289bb10650c1c03191dc99dd"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "recent.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/recent.py",
+    "status": "imported",
+    "size_bytes": 680,
+    "sha256": "85223580c68be6e80a6ca1134be7ea4449683af6277c0d8fc324cbf8531d2543"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "flowfetch.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/flowfetch.py",
+    "status": "imported",
+    "size_bytes": 677,
+    "sha256": "5d82ecebcdff5a0fb62e6cd120f4bcd44cec2b82e8f1c00d1b1941d1a5009919"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "validate_flow.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/validate_flow.py",
+    "status": "imported",
+    "size_bytes": 1670,
+    "sha256": "c495d80ba735802c1a3a53a8a53ab55e3f44af0eb5355f690b53d8c7a0a59855"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "restore.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/restore.py",
+    "status": "imported",
+    "size_bytes": 687,
+    "sha256": "7dbafa4b3199fedb3e37756eb950382b124eb5a10239af347aba7ab46259fefb"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "train.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/train.py",
+    "status": "imported",
+    "size_bytes": 4665,
+    "sha256": "7ed620d2f8c3541ec76fc629407081ed1ab2b070ad2c8404e2374087a42c5274"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "check.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/check.py",
+    "status": "imported",
+    "size_bytes": 716,
+    "sha256": "315e87a0f52302d2b55a88fb956da6fb8c9e9b02bbbdc4c523a330262a984fdb"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "requirements.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/requirements.txt",
+    "status": "imported",
+    "size_bytes": 110,
+    "sha256": "2f76a9d2638ec180f99716d2c1fdc7c7537dcb05d44543e0690a0b67796ffc78"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "build.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/build.log",
+    "status": "imported",
+    "size_bytes": 157,
+    "sha256": "1e56d8d73667c2606f072477c14e86c408b421407b9519ed34746e8c1a03253e"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "check.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/check.log",
+    "status": "imported",
+    "size_bytes": 244,
+    "sha256": "f033c04e49e9863129db3068929faf0d7d1c4c656f20e72bba567cf55dc55d51"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "train.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/train.log",
+    "status": "imported",
+    "size_bytes": 1616,
+    "sha256": "b521c623103a2c0d0a43355b8b2366413212ba40eac1dd551ddcbfabbc2a497f"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "out/day_effects.csv",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/out/day_effects.csv",
+    "status": "imported",
+    "size_bytes": 3177,
+    "sha256": "5410177557f3e98d4024029c0aa2176509de1c1af77e1d4320a028b6f7d184c2"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "price_up.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/price_up.txt",
+    "status": "imported",
+    "size_bytes": 111928,
+    "sha256": "e8e3120c7d7fbf680a4623a8dd51c669bbaffad8823be6ff1ea2f80a5df606e2"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "price_profit.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/price_profit.txt",
+    "status": "imported",
+    "size_bytes": 112112,
+    "sha256": "568d9d9f89776619b6255628269dae5e5ee20e596e9895ef25aa7251c97fcb17"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "enhanced_profit.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/enhanced_profit.txt",
+    "status": "imported",
+    "size_bytes": 112567,
+    "sha256": "69f61a1dbcc2fb8b636b8ec0dd0dca020df54e36b0da424a17367bc3109cc05b"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "member": "enhanced_up.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/enhanced_up.txt",
+    "status": "imported",
+    "size_bytes": 112491,
+    "sha256": "2f7507819d05a3e3c390f45023aa24759a92f7922c6c6cafd5caba9e4a690230"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "book.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/book.py",
+    "status": "imported",
+    "size_bytes": 3891,
+    "sha256": "1cd78dd463e52d40dc91cc41653975700d42285a55d00c1c3148d93ab782f7ae"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "close.py",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/close.py",
+    "status": "imported",
+    "size_bytes": 4471,
+    "sha256": "624b7c79b59bbf78b1fcfe128d44a7d856c2d2809965deb9bb2b1e3ec228d3e2"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "close.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/close.log",
+    "status": "imported",
+    "size_bytes": 968,
+    "sha256": "275d897eb89cfc29625872924d553391709d42d464c331d90d45a3fb39a8bc04"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "tick_hashes.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/tick_hashes.txt",
+    "status": "imported",
+    "size_bytes": 243,
+    "sha256": "9f67aec9043fb995e22932967d22da8e25cbfeec42f1da51a2bb10b9fc24eacc"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "depth_run.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/depth_run.log",
+    "status": "imported",
+    "size_bytes": 476,
+    "sha256": "cb7f6cc45557106981ade6cda39af154f022a3fc95f16929ca73d71889073998"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "out/depth_metrics.csv",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/out/depth_metrics.csv",
+    "status": "imported",
+    "size_bytes": 343,
+    "sha256": "892e6145a55c28e3b2da43226992fcdc5df0a7a9781074bb2039e0b4bde4feb8"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "out/DepthLightGBM.txt",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/out/DepthLightGBM.txt",
+    "status": "imported",
+    "size_bytes": 114637,
+    "sha256": "724dffb3fcd1e58d823311795e29227c4a0fe125a9b5146eacc981b35a64a59a"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "out/retro_check_20261222.csv",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/out/retro_check_20261222.csv",
+    "status": "imported",
+    "size_bytes": 47720,
+    "sha256": "e0122a824c81c50a9be867cb27c52efdcc113b1ee0d1e2ddb0586b23e52e0353"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "2026-12-17.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/2026-12-17.log",
+    "status": "imported",
+    "size_bytes": 93,
+    "sha256": "af15d7975b4a0b2e7d9efb7d28c3feeb03c8a16c0c3f649c1c56490a39c3263a"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "2026-10-08.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/2026-10-08.log",
+    "status": "imported",
+    "size_bytes": 93,
+    "sha256": "5522a9e7ca67320974caab39cb3049cae453d5a9f889b8409f77085a55e010cc"
+  },
+  {
+    "archive": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "member": "2026-11-19.log",
+    "repository_path": "v5_Depth_and_Forward/2026-12-22_NSE/2026-11-19.log",
+    "status": "imported",
+    "size_bytes": 93,
+    "sha256": "55e9beed3c985f84f405a2dd674224f71199f679f836c5b56ee7d48cc344388a"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "gap.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/gap.py",
+    "status": "imported",
+    "size_bytes": 697,
+    "sha256": "680037c8f55c0231954ea7e3e5610d66d1b8ffc98205f7a92f7a89bed7d267c2"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "extract.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/extract.py",
+    "status": "imported",
+    "size_bytes": 2763,
+    "sha256": "ed1c6d85e3b66245c30d292ff8e0e165c478e78087caf8f89e73b6a782ccd39c"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "patch.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/patch.py",
+    "status": "imported",
+    "size_bytes": 1106,
+    "sha256": "095e89f72cf71bc5badabe2eaccd15d0b5731a2e99c607a90045c76d6b2aeb75"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "reconcile.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/reconcile.py",
+    "status": "imported",
+    "size_bytes": 3028,
+    "sha256": "16953a04731d9e3e0a5fdde6eb3fb0e3a35d86e01c51299eb5acb290a765919e"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "assemble.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/assemble.py",
+    "status": "imported",
+    "size_bytes": 2240,
+    "sha256": "323b35c7c6354948b5b56f577702db906f8a8996d528d73caf0712c7ece67f2b"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "early.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/early.py",
+    "status": "imported",
+    "size_bytes": 603,
+    "sha256": "1a7cb43abde9139b3c0f372bb260bfbed87c329edb478eaff058c39b94de6e96"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "model.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/model.py",
+    "status": "imported",
+    "size_bytes": 3627,
+    "sha256": "918d2aaca4c8da321a69625f2b7c451cb255398b000270396571c6b88b5146ac"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "earlyextract.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/earlyextract.py",
+    "status": "imported",
+    "size_bytes": 2827,
+    "sha256": "58ede346b02bfac76618a8f19175f070205d1e60c5e2663d972080a1dd54aea4"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "finalize.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/finalize.py",
+    "status": "imported",
+    "size_bytes": 1424,
+    "sha256": "a304f9fff86fc1faadb7e428da5bab28ed5e453b04b710f333fa96b2091553e4"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "verify.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/verify.py",
+    "status": "imported",
+    "size_bytes": 784,
+    "sha256": "f85768b238d0943f6e44418d18c406b5e8124ed597cbd9038fedd9eb81c4dc72"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "positions.py",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/positions.py",
+    "status": "imported",
+    "size_bytes": 1117,
+    "sha256": "84ee87348c64dd2d975553ea4d39ae35eeeb96bc6a08c7865059d1ae6d917c71"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "modelO.txt",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/modelO.txt",
+    "status": "imported",
+    "size_bytes": 129472,
+    "sha256": "2b6d2659143cac4fec4ae641127c94caa769eeb3fbbe63c090db7d595faaacfe"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "modelF.txt",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/modelF.txt",
+    "status": "imported",
+    "size_bytes": 128341,
+    "sha256": "b423181eeadd5b2f14d4d19cdfc2c0e91b105fa603649489f4f630fb4ac779b1"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "modelE.txt",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/modelE.txt",
+    "status": "imported",
+    "size_bytes": 128992,
+    "sha256": "0bae26784890287c9fd05842d207494bcc400629d88164a16ff36aef538b8e8a"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "requirements.txt",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/requirements.txt",
+    "status": "imported",
+    "size_bytes": 124,
+    "sha256": "bdc726cd3a8547b6c1bf310b88dfb10adbe0101ce918184dbf7b5129b603add2"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "inputs.sha256",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/inputs.sha256",
+    "status": "imported",
+    "size_bytes": 2674,
+    "sha256": "a55fa63777e53923054a7a1cb8da87cf12860a832be61bcac0623b94eca0b051"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "reproduce.md",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/reproduce.md",
+    "status": "imported",
+    "size_bytes": 1000,
+    "sha256": "86f9d211a71a19fa4fb1f59fa0e2b00293744386b09c6c2cd7ddedffe36b7e65"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "files.json",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/files.json",
+    "status": "imported",
+    "size_bytes": 1824,
+    "sha256": "c3a35ba1e445b75f503b1417f102809c06c63f212dc030bf8879a3ee6efba9a5"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "model.log",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/model.log",
+    "status": "imported",
+    "size_bytes": 1225,
+    "sha256": "9675d3f05898c7c5a1af1849c904804373a586e1865e23540c8002c5e75f548e"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "verification.log",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/verification.log",
+    "status": "imported",
+    "size_bytes": 212,
+    "sha256": "7bf31c0f2cf6cccb44d6db07cfb610bb956574e0d40c667004c462114aff8c4f"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "sources.md",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/sources.md",
+    "status": "imported",
+    "size_bytes": 2099,
+    "sha256": "f26a8f770a027d21301dfe634e0482a93454ae151ea90387dcdf86916cf4c13f"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/options_audit.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/options_audit.csv",
+    "status": "imported",
+    "size_bytes": 320996,
+    "sha256": "6ad6b0d5ba64412b8bce7d7e3622419c10fa690d3910c0eb773fa7e22fbddb9f"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/earlyoptions_audit.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/earlyoptions_audit.csv",
+    "status": "imported",
+    "size_bytes": 87478,
+    "sha256": "de5af92739660059aa9a157ba2f24012c352b7118320bc0d22e56399e3997861"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/equity_audit.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/equity_audit.csv",
+    "status": "imported",
+    "size_bytes": 307336,
+    "sha256": "a7f00bdb2b7c8b9ceb42f5240c03e370b9a44e733c174e884e7a6909b8d0fca0"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/equity_sources.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/equity_sources.csv",
+    "status": "imported",
+    "size_bytes": 903,
+    "sha256": "a1c13db85a5f512da3766611310c383d0ad837b50be2a95207859f94388217cd"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/earlyoptions_sources.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/earlyoptions_sources.csv",
+    "status": "imported",
+    "size_bytes": 90,
+    "sha256": "f8cb28e01acb72cd7440a299483af5563b75323971045e18e63ddf7427549d88"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/options_sources.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/options_sources.csv",
+    "status": "imported",
+    "size_bytes": 87,
+    "sha256": "f077981984ab4e0aed0aa88d049310ea64ec6facea93bf7c08c532107d8f4061"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/direct.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/direct.csv",
+    "status": "imported",
+    "size_bytes": 27153,
+    "sha256": "63f555af5e1c0e100b7ee83f81e49126ab05355192f34e2291afde191350eea5"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/gap.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/gap.csv",
+    "status": "imported",
+    "size_bytes": 28166,
+    "sha256": "4aaa19ea90997cd566c163093cc0df4da2305351dbd1e86b3687f2ee67e5bd6f"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/patch.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/patch.csv",
+    "status": "imported",
+    "size_bytes": 3674,
+    "sha256": "be773cb88360c2b442364a1abf9a3887a846590261c53b0df8501b7f72774d5a"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/paper.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/paper.csv",
+    "status": "imported",
+    "size_bytes": 218555,
+    "sha256": "7afd329d87ee3d9ae077ef3ff5df1a62e745a89521637ea562b873002d334a0b"
+  },
+  {
+    "archive": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "member": "out/metrics.csv",
+    "repository_path": "v6_2006-12-23_to_2026-12-22/out/metrics.csv",
+    "status": "imported",
+    "size_bytes": 405,
+    "sha256": "0ddf92bdd1f820d9842b8dcf0d7aa26c71f6f32f6033e836a545650b578eeec3"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "minute.py",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/minute.py",
+    "status": "imported",
+    "size_bytes": 2485,
+    "sha256": "24bf2ae7fd36f1db6b99cee9db31e96dad353f0eaaea776319f8f366a15bbcc6"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "inspect7.py",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/inspect7.py",
+    "status": "imported",
+    "size_bytes": 904,
+    "sha256": "e96d882d5b0f4a1688c3ca24c0459eddaf2e28b15bdc6a5c422ee198b14db375"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "enrich.py",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/enrich.py",
+    "status": "imported",
+    "size_bytes": 1588,
+    "sha256": "226505c1f517efb7d4eac8a575f9732b1b050289a39fc032335b8a2e94127da4"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "test7.py",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/test7.py",
+    "status": "imported",
+    "size_bytes": 1307,
+    "sha256": "f600886aef0dbfe9eead816010580c7cad8ebb5faef4cedc2b4e0afc768c6ff9"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "input7.txt",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/input7.txt",
+    "status": "imported",
+    "size_bytes": 262,
+    "sha256": "f7d9ff428e9608d087d81aa3e5e076ebe3f2e38c657d594ed03985423b9390d2"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "requirements.txt",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/requirements.txt",
+    "status": "imported",
+    "size_bytes": 124,
+    "sha256": "bdc726cd3a8547b6c1bf310b88dfb10adbe0101ce918184dbf7b5129b603add2"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "minute_model.txt",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/minute_model.txt",
+    "status": "imported",
+    "size_bytes": 61926,
+    "sha256": "9d48306ac25c3325203f68df877c572856df31f8ffd6076bb69ba93f29c7d042"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "test7.log",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/test7.log",
+    "status": "imported",
+    "size_bytes": 124,
+    "sha256": "5d15e437a3ed87f0d4d5ec94a013e4f23abf011e0c8f5bbbe4eb35792d5dd751"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "checked.log",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/checked.log",
+    "status": "imported",
+    "size_bytes": 621,
+    "sha256": "434d8a160fa45e13323669a17b80b48233dc1bb82d3188cc465268d0e3db4629"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "minute.log",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/minute.log",
+    "status": "imported",
+    "size_bytes": 392,
+    "sha256": "a11448607f1f08b8c384bd56088d8f4b6090e7311557fc100695fe15854db930"
+  },
+  {
+    "archive": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "member": "enrich.log",
+    "repository_path": "v7_NSE_intraday_and_turnover_2026-12-23/enrich.log",
+    "status": "imported",
+    "size_bytes": 227,
+    "sha256": "35b5db85a363405ddb42f6ad1a061282c0e34dc7aa162e8813cfaf4cdb34b44e"
+  },
+  {
+    "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "member": "import8.py",
+    "repository_path": "v8_Index_minutes_transformer_2026-12-23/import8.py",
+    "status": "imported",
+    "size_bytes": 2181,
+    "sha256": "2a0290646570cab9b4cc7f9649fab25c18c860ef6cfa32aee8022db54f92c7a4"
+  },
+  {
+    "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "member": "transformer8.py",
+    "repository_path": "v8_Index_minutes_transformer_2026-12-23/transformer8.py",
+    "status": "imported",
+    "size_bytes": 3385,
+    "sha256": "9f6c795f0fb9a28a74de2dd021fd1b11fb665e90df002cddc725ede1795f0515"
+  },
+  {
+    "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "member": "req8.txt",
+    "repository_path": "v8_Index_minutes_transformer_2026-12-23/req8.txt",
+    "status": "imported",
+    "size_bytes": 141,
+    "sha256": "79e6d132202efdb73f32934b19e953c0004b6e97a0eda9a4dc9ee7022bec4ebd"
+  },
+  {
+    "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "member": "hashes8.txt",
+    "repository_path": "v8_Index_minutes_transformer_2026-12-23/hashes8.txt",
+    "status": "imported",
+    "size_bytes": 156,
+    "sha256": "da2a6e20dc41087ece629783c04af66fce05564a08e269cff7893ec96687a943"
+  },
+  {
+    "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "member": "index.pt",
+    "repository_path": "v8_Index_minutes_transformer_2026-12-23/index.pt",
+    "status": "imported",
+    "size_bytes": 80179,
+    "sha256": "fd184cb3f2f8f0a07d68401ed9c314f6de2fe35aab60b08332121d9311ee336d"
+  },
+  {
+    "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "member": "import8.log",
+    "repository_path": "v8_Index_minutes_transformer_2026-12-23/import8.log",
+    "status": "imported",
+    "size_bytes": 706,
+    "sha256": "d5ebe74889440a07c28a000b00098204c29f42122ea4836a8eff879aea5b0a0f"
+  },
+  {
+    "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "member": "train8.log",
+    "repository_path": "v8_Index_minutes_transformer_2026-12-23/train8.log",
+    "status": "imported",
+    "size_bytes": 467,
+    "sha256": "367dcb8b8444a2a6cb9207207bf8fad92f05d74a5fad0af3d8c52c3fc6f4fdad"
+  },
+  {
+    "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "member": "holdout.csv",
+    "repository_path": "v8_Index_minutes_transformer_2026-12-23/holdout.csv",
+    "status": "bulk report held in Drive",
+    "size_bytes": 2979668,
+    "sha256": "a6dcfcd10aa590de9ba8c7d7779cee2dfd9013a38d2e03b4119ce77d1e9a3311"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "collect9.py",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/collect9.py",
+    "status": "imported",
+    "size_bytes": 2715,
+    "sha256": "c77a9c638e53eb04476a21c0c6ff0e499ad7312b8df8029a610614beaa25ca2a"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "extend9.py",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/extend9.py",
+    "status": "imported",
+    "size_bytes": 2208,
+    "sha256": "19d329d55954a9df01fbb7f7e39eb0b67a384aa2b4ea80bd27b078ad00101e37"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "pack9.py",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/pack9.py",
+    "status": "imported",
+    "size_bytes": 1006,
+    "sha256": "fd1716e9ce4ca8ac6250ad516fe1b71e0fd3a5ed44b9e15eb49c9de03d0340cd"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "package9.py",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/package9.py",
+    "status": "imported",
+    "size_bytes": 651,
+    "sha256": "935482ccc9e9e7076165bcfc0ff09a237c1d68584f93b039ef1373b701f08085"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "resume9.py",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/resume9.py",
+    "status": "imported",
+    "size_bytes": 496,
+    "sha256": "7b8c7c4e7107f25863be31ae94cb7ef01c806f04845f9bc92ec7d0e49dd1fb28"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "study9.py",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/study9.py",
+    "status": "imported",
+    "size_bytes": 2361,
+    "sha256": "39885c0b42cb24e7b6251581b9f366e8d9e95c03f1637def8b78bc707d21763f"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "frozen9.py",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/frozen9.py",
+    "status": "imported",
+    "size_bytes": 1451,
+    "sha256": "2a3236ac81fe8a9fbcd893ccf840b476cb03d6df6d0cc1a974d28b12989e0ea8"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "verify9.py",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/verify9.py",
+    "status": "imported",
+    "size_bytes": 584,
+    "sha256": "207f095d2ace99c1610f67059e9c5dc196cf3b93822d2ad2d433de382f8c9a7f"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "requirements.txt",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/requirements.txt",
+    "status": "imported",
+    "size_bytes": 124,
+    "sha256": "bdc726cd3a8547b6c1bf310b88dfb10adbe0101ce918184dbf7b5129b603add2"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "source9.txt",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/source9.txt",
+    "status": "imported",
+    "size_bytes": 78,
+    "sha256": "fd986e0748aafd1f39b1ef6d65f4051aea411deace7d4dec9e0a66f6a2ca78bd"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "tree9.json",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/tree9.json",
+    "status": "imported",
+    "size_bytes": 3129,
+    "sha256": "7fb9d475007448039f364c297927ad982f17c0361f4319d6a1b0d2da0c20e1f0"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "read9.md",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/read9.md",
+    "status": "imported",
+    "size_bytes": 4318,
+    "sha256": "f1be33c89931c53dd4e3dbe2505458d548dd98f3b435fc8aee83522511bbf2a9"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "study9.log",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/study9.log",
+    "status": "imported",
+    "size_bytes": 606,
+    "sha256": "0828ec54992ac81613a0b4e95941c7c3aff947ce3b67fc754a72094a68321e2c"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "frozen9.log",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/frozen9.log",
+    "status": "imported",
+    "size_bytes": 163,
+    "sha256": "e77f260e778939eb23f5c2f517641e519b5f6ebc15e7032ea01a8ab5d119aec1"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "ledger9.csv",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/ledger9.csv",
+    "status": "imported",
+    "size_bytes": 267287,
+    "sha256": "cdf29bc75d210fc22d8fdfb19d0aece14b03c3a4eaf6ad072fabfe615458d586"
+  },
+  {
+    "archive": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "member": "open9.txt",
+    "repository_path": "v9_Equity_Minutes_2026-12-23/open9.txt",
+    "status": "imported",
+    "size_bytes": 64748,
+    "sha256": "720ca82bc27d2bfc7205327732293cc566994eb8de052d856aab4a2d7ffb080d"
+  }
+]

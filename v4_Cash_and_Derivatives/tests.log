@@ -1,0 +1,12 @@
+test_cost (__main__.Tests.test_cost) ... ok
+test_equity_join (__main__.Tests.test_equity_join) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_nonleaking_inputs (__main__.Tests.test_nonleaking_inputs) ... ok
+test_reload (__main__.Tests.test_reload) ... ok
+test_unique_cash (__main__.Tests.test_unique_cash) ... ok
+test_valid_dates (__main__.Tests.test_valid_dates) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.684s
+
+OK

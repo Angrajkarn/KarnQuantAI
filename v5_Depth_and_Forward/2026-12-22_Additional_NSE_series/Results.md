@@ -1,0 +1,14 @@
+# 22 December 2026 | Additional NSE series
+227,376 new records. Data files add 5,020,561 bytes to the last tracked 2,412,790,386, bringing the subtotal to 2,417,810,947 bytes. Archives and predictions excluded. Counts measure rows of different types, not independent bets.
+
+## Cash series
+Reused 339 previously downloaded official NSE reports from 1 August 2025 through 22 December 2026. Rechecked SHA-256, internal dates, prices, activity, symbol-series keys and overlap with prior daily EQ. Kept 224,828 of 225,496 candidates, 1,587 distinct symbols. SM 121,302, ST 29,649, SZ 274, BE 62,986 and BZ 10,617. For BE and BZ the exchange files supplied dashes for delivery, preserved as null. No inference of zero delivery. Retain series in joins, as symbols can change series. The reference calendar comes from the project session manifest.
+
+## Derivatives
+Downloaded 73 participant trading volume reports covering 1 September through 22 December. All 438 product-day groups reconciled, yielding 1,752 records. Also extended participant open interest back from November by 40 reference sessions, 1 September through 29 October. Kept 199 of 240 groups, 796 rows. For each product the four participant categories must sum to the report totals for both sides and long must equal short. 41 unreconciled groups omitted. The manifests contain source URLs, hashes and accepted groups. Keep OI and volume separate. These are aggregated contract counts, not individual contracts or tick data.
+
+## Research
+Trained one fixed LightGBM direction classifier on 87,230 rows with outcomes before September. It used price and activity features from the new cash series only. Required at least 20 trades and a consecutive prior session. Next-session close above open was the target. Matched 25,488 of 26,101 eligible historical signals on 72 signal dates. No imputation across missing sessions. Directional accuracy 60.64%, balanced accuracy 50.00%, identical to majority baseline. No evidence of improvement. The dates overlap earlier experiments. No retuning or claim of independent forward performance.
+314 direction scores frozen on 22 December for the next verified session, no orders or simulated trades. No assumptions about same-day selling, lot sizes or execution eligibility. ₹15,000 virtual capital unchanged. P&L ₹0, drawdown 0%, stress ₹0, net win rate, profit factor and expectancy undefined. Zero additional qualifying trades.
+
+Code.zip contains the model and scripts. Reproduction uses the prior out/sessions.csv, source reports under raw/ by ISO date, v4NSE-cash.parquet, preveq_20261222.parquet and v3audit.csv. Use isolated flows/, vol/ and plus/ directories. Run older.py and volume.py for participant reports, checkoi.py and checkvol.py to validate them, expand.py for cash and classify.py for the diagnostic. A rerun will produce a new timestamp. Preserve original forecasts.

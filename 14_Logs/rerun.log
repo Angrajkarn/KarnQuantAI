@@ -1,0 +1,98 @@
+Running ['train.py']
+sessions 2704 features (40560, 161)
+1 Logistic 0.994
+1 Forest 0.398
+1 XGBoost 0.461
+1 LightGBM 0.397
+1 CatBoost 0.361
+2 Logistic 0.312
+2 Forest 0.332
+2 XGBoost 0.413
+2 LightGBM 0.365
+2 CatBoost 0.346
+3 Logistic 0.926
+3 Forest 0.404
+3 XGBoost 0.411
+3 LightGBM 0.409
+3 CatBoost 0.386
+4 Logistic 0.954
+4 Forest 0.409
+4 XGBoost 0.411
+4 LightGBM 0.413
+4 CatBoost 0.381
+Running ['replay.py']
+              model  signals  trades  win_pct  coverage        net  drawdown     costs     avg  profit_factor  double_cost  delay_proxy
+           Logistic       15       9   33.333     0.055   -324.212     3.773   255.988 -36.024          0.508     -599.161       17.358
+             Forest        0       0      NaN     0.000      0.000     0.000     0.000     NaN            NaN        0.000        0.000
+            XGBoost        0       0      NaN     0.000      0.000     0.000     0.000     NaN            NaN        0.000        0.000
+           LightGBM        0       0      NaN     0.000      0.000     0.000     0.000     NaN            NaN        0.000        0.000
+           CatBoost        0       0      NaN     0.000      0.000     0.000     0.000     NaN            NaN        0.000        0.000
+           Ensemble        0       0      NaN     0.000      0.000     0.000     0.000     NaN            NaN        0.000        0.000
+           Momentum     7939    1517   11.931     9.347 -13817.073    92.142 13987.129  -9.108          0.095   -13825.848   -13816.910
+          Reversion     8291    1519   12.508     9.359 -13821.071    92.140 14630.653  -9.099          0.084   -13820.476   -13818.998
+High score research       88      76   28.947     0.468  -2448.117    16.491  2015.470 -32.212          0.240    -3974.158    -1888.445
+        Always long    16230    1544   13.277     9.513 -13815.911    92.121 14256.333  -8.948          0.104   -13822.535   -13820.948
+   model    auc  brier  average_precision  max_score  prevalence
+Logistic 0.6106 0.0923             0.1570     0.9942      0.1042
+  Forest 0.6509 0.0908             0.1752     0.4088      0.1042
+ XGBoost 0.6515 0.0909             0.1735     0.4606      0.1042
+LightGBM 0.6510 0.0909             0.1736     0.4131      0.1042
+CatBoost 0.6508 0.0909             0.1759     0.3864      0.1042
+Ensemble 0.6543 0.0907             0.1763     0.3987      0.1042
+Running ['research.py']
+Running ['horizons.py']
+{'horizon': 5, 'fold': 1, 'n': 4065, 'base_loss': 0.415978250135458, 'raw_loss': 0.38524717859809043, 'calibrated_loss': 0.386236338071566, 'balanced_accuracy': 0.3349422115307153}
+{'horizon': 5, 'fold': 2, 'n': 4065, 'base_loss': 0.2473071725012047, 'raw_loss': 0.1975550581138607, 'calibrated_loss': 0.195055041879165, 'balanced_accuracy': 0.3333333333333333}
+{'horizon': 5, 'fold': 3, 'n': 4050, 'base_loss': 0.3240964525886777, 'raw_loss': 0.2856260092191248, 'calibrated_loss': 0.2929353189238616, 'balanced_accuracy': 0.33766053287329884}
+{'horizon': 5, 'fold': 4, 'n': 4050, 'base_loss': 0.2795075653660306, 'raw_loss': 0.24099057137684587, 'calibrated_loss': 0.2395143557899729, 'balanced_accuracy': 0.3328099101456861}
+{'horizon': 15, 'fold': 1, 'n': 4065, 'base_loss': 0.7901627954120845, 'raw_loss': 0.7671135928249885, 'calibrated_loss': 0.7770095479915261, 'balanced_accuracy': 0.33567549550351616}
+{'horizon': 15, 'fold': 2, 'n': 4065, 'base_loss': 0.5757627866130609, 'raw_loss': 0.5087585391851116, 'calibrated_loss': 0.5225617937790248, 'balanced_accuracy': 0.3333333333333333}
+{'horizon': 15, 'fold': 3, 'n': 4050, 'base_loss': 0.696258608732609, 'raw_loss': 0.6541598621346139, 'calibrated_loss': 0.681577079330094, 'balanced_accuracy': 0.3396978515961306}
+{'horizon': 15, 'fold': 4, 'n': 4050, 'base_loss': 0.6360599421646744, 'raw_loss': 0.591361184284418, 'calibrated_loss': 0.593940967334622, 'balanced_accuracy': 0.3372907504063379}
+{'horizon': 30, 'fold': 1, 'n': 3794, 'base_loss': 0.9797909431898248, 'raw_loss': 0.9631327641680364, 'calibrated_loss': 0.9725195789104764, 'balanced_accuracy': 0.3373770348987608}
+{'horizon': 30, 'fold': 2, 'n': 3794, 'base_loss': 0.815934315847808, 'raw_loss': 0.7635243633971005, 'calibrated_loss': 0.7748540370644225, 'balanced_accuracy': 0.33308514355404745}
+{'horizon': 30, 'fold': 3, 'n': 3780, 'base_loss': 0.9097734025382122, 'raw_loss': 0.8804383336241827, 'calibrated_loss': 0.8871400789967601, 'balanced_accuracy': 0.34072624496516885}
+{'horizon': 30, 'fold': 4, 'n': 3780, 'base_loss': 0.8695009070504194, 'raw_loss': 0.837383992174442, 'calibrated_loss': 0.8426677377223157, 'balanced_accuracy': 0.34736551610517985}
+{'horizon': 60, 'fold': 1, 'n': 3523, 'base_loss': 1.0824447879955639, 'raw_loss': 1.0695253604737844, 'calibrated_loss': 1.0766569264830963, 'balanced_accuracy': 0.3528395223773035}
+{'horizon': 60, 'fold': 2, 'n': 3523, 'base_loss': 1.0049199229432462, 'raw_loss': 0.968578064954837, 'calibrated_loss': 0.9794998939397938, 'balanced_accuracy': 0.3467065333610213}
+{'horizon': 60, 'fold': 3, 'n': 3510, 'base_loss': 1.0525534257331919, 'raw_loss': 1.0397923166274128, 'calibrated_loss': 1.0599941116944476, 'balanced_accuracy': 0.34838477430066067}
+{'horizon': 60, 'fold': 4, 'n': 3510, 'base_loss': 1.0238559677096395, 'raw_loss': 1.006553933445, 'calibrated_loss': 1.0075457123123117, 'balanced_accuracy': 0.34599812173504724}
+Running ['dashboard.py']
+Running ['scripts/verify.py']
+1 Logistic e25c81d739a215a06635566fd804793938ff38c67942a49d344000bfc43a7440
+1 Forest 5b568ca6a7b278442111f1e920df4ea0e97b0d4cba7554aa8894fdebafb44d2c
+1 XGBoost 3516d6eeb8899da7e4987c4f978179b66385f8dac26c04f19d24b0298e7d7cd0
+1 LightGBM 0527a4d41cd624e31629f66ecc2e8bf6166ed6290a2b81fd54f4b5b025663a9f
+1 CatBoost d6e97b03cc870a9c21b0b57d798b70426edd9f25e9d996c137d22bb857473a04
+2 Logistic 5a1a6607ecdcd4dcd7a50498236597fd8154329972898ebad4eab16ee4e6ba05
+2 Forest c264c09247a90ee03f9906a49168211a03d591dc0efe4ce5da331ac363d59966
+2 XGBoost cde488758b687a0d98fae4aee2b002df7ee33dab2b54d9bfe5368b71e58582bd
+2 LightGBM e6e67ce6d68e0659056a769dc60ab970aaf316acb99aa7359d0aad4c5df5d554
+2 CatBoost 3bd1e69c23dd5cad5e366e23abbc3d830009200c8f6ff3e5ee7a6194d33ba20e
+3 Logistic 7404385be02f1ced6d303d30a3d18e114cedd577c4cbcf8b6b115c013c453e9c
+3 Forest 8f884b5086aa78a41479210380c29d5808b689289d00343a1325ecb675ef1d22
+3 XGBoost ab91d2ff562e604f2ab40dbbd2eb6654251bb44dd68987f95c571b98c2c269d8
+3 LightGBM 87eff993046f575fc46dcc9132765d4b899135ea73f6b49fae2d4c0ef64be288
+3 CatBoost 16e1d6a09faefe798a3ca0f749e9e7c18740c6fe9037e1fe0cdcab89e96e6d7f
+4 Logistic 18aee5c634246163951101c8ec0097a7244bfe94eff987ee5b74f2bb1960478c
+4 Forest 6ef5218eeb67e797dca650c6dfeeae37ec33b02f309c2f7d053b41f02b96dbfe
+4 XGBoost fe9812cd382d3af1259c53080bb7e109b01da0c099e1424d1124329349e626e3
+4 LightGBM c0a443e238bd14ffbd6089aacda3717d0c7cfdbac96ebf5187258f8979482055
+4 CatBoost 92ce53b19608c9eb0e6632f7aa4163993568c1d416231514fa9d7778e9ca5d6b
+Running ['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_read (test_api.API.test_read) ... ok
+test_time (test_options.Chain.test_time) ... ok
+test_causality (test_pipeline.Checks.test_causality) ... ok
+test_reject_bad_day (test_pipeline.Checks.test_reject_bad_day) ... ok
+test_risk (test_pipeline.Checks.test_risk) ... ok
+test_source (test_pipeline.Checks.test_source) ... ok
+test_split (test_pipeline.Checks.test_split) ... ok
+test_stop_first (test_pipeline.Checks.test_stop_first) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.768s
+
+OK
+MATCH

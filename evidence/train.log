@@ -1,0 +1,21 @@
+sessions 2704 features (40560, 161)
+1 Logistic 0.994
+1 Forest 0.398
+1 XGBoost 0.461
+1 LightGBM 0.397
+1 CatBoost 0.361
+2 Logistic 0.312
+2 Forest 0.332
+2 XGBoost 0.413
+2 LightGBM 0.365
+2 CatBoost 0.346
+3 Logistic 0.926
+3 Forest 0.404
+3 XGBoost 0.411
+3 LightGBM 0.409
+3 CatBoost 0.386
+4 Logistic 0.954
+4 Forest 0.409
+4 XGBoost 0.411
+4 LightGBM 0.413
+4 CatBoost 0.381

@@ -1,0 +1,8 @@
+*
+!requirements.txt
+!reports/
+!reports/KarnQuantAI.html
+!reports/journal.csv
+!reports/summary.json
+!backend/
+!backend/api.py

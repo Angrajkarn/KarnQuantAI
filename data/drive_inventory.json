@@ -1,0 +1,1682 @@
+[
+  {
+    "path": "01_Raw_Market_Data/RELIANCE-minute.zip",
+    "size_bytes": 12034759,
+    "sha256": "375e45ff4903cb81f8b2d36961739727bc40f780e0bdadc1700596fde5212ee5",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "02_Cleaned_Data/audit.json",
+    "size_bytes": 1560,
+    "sha256": "5bf8079131359da21200a52b0f70050d6a483080f0ad15804d07352d3f406361",
+    "mime_type": "application/json",
+    "repository_status": "imported"
+  },
+  {
+    "path": "02_Cleaned_Data/bars.parquet",
+    "size_bytes": 4078975,
+    "sha256": "7ed3857f2d9bfe5c62bf0875f3a80b4d4d2474ec28a2edb6db2ef93b9da06eb9",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "03_Feature_Store/features.parquet",
+    "size_bytes": 33601199,
+    "sha256": "15866b77bce468db57c4b0a01759dbd3c7dd3939ebcabfa1e98eb65621b0fe3d",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "04_Training_Datasets/events.parquet",
+    "size_bytes": 1429134,
+    "sha256": "1526a63ec9250985c9e325ec7e66ea76918e6cbedd3822fb2b07681faaf4c20c",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "05_Trained_Models/Model-checkpoints.zip",
+    "size_bytes": 1286563,
+    "sha256": "9b9858e3b305735eac85a4c711bc98f9d38eeade99c8c2c4a7a44702efc5c4da",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "07_Backtesting_Results/bootstrap.csv",
+    "size_bytes": 294,
+    "sha256": "4b2dabcad5ed67f95230436954b3e9c690725ff7ff198ccdf8122276668a6054",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "07_Backtesting_Results/folds.csv",
+    "size_bytes": 4289,
+    "sha256": "8f11ab57890cf5e8329b66d6c4646b4dda74beaeea8ccc415affdebc05caa8ba",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "07_Backtesting_Results/horizons.csv",
+    "size_bytes": 1435,
+    "sha256": "1d9e4365adfcd75d4fc4dab506119eff7d185f4a724f3caf749a34c1e1d8b9e0",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "07_Backtesting_Results/metrics.csv",
+    "size_bytes": 1216,
+    "sha256": "16ba9946830bfdd4a19888bfd5cef4803de0434d375f3234e17e226baa01641a",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "07_Backtesting_Results/rules.csv",
+    "size_bytes": 2821,
+    "sha256": "9d64733c9810fd657b532ad88a890d62368b0cfb5f77f3e866fe3e0998ef6bf0",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "07_Backtesting_Results/scores.csv",
+    "size_bytes": 3509467,
+    "sha256": "70690ebf5a87fd5519fa2d4f59b5d358fb0921abcb5932e7de43aa50740ca891",
+    "mime_type": "text/csv",
+    "repository_status": "bulk report held in Drive"
+  },
+  {
+    "path": "07_Backtesting_Results/skill.csv",
+    "size_bytes": 683,
+    "sha256": "913ae31f55e7bbafca9d34e07379e5225ad584fc7d7ed88338baf430319bcc54",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "08_Paper_Trading/journal.csv",
+    "size_bytes": 680378,
+    "sha256": "a471a2a7368dd6fad29eda8b8fcacea2de9bf4a7e9bb2cded8cf8ab3fb6f5ceb",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "11_Experiment_Tracking/drift.csv",
+    "size_bytes": 577,
+    "sha256": "e729f9b820ccd9682f06ddb8b610f2268afb7addd1db109b2c34c79c81cbcfec",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "13_Model_Registry/verification.log",
+    "size_bytes": 1508,
+    "sha256": "c9789f170a7204255a469ffd0cd398f6290484d51309c7c135b430e357daf8f9",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "14_Logs/rerun.log",
+    "size_bytes": 7786,
+    "sha256": "bdb555318cd60ca6214cd0bfc149b20d9c404dd8afd60f605f6e9036a8afe115",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "14_Logs/tests.log",
+    "size_bytes": 832,
+    "sha256": "721ab6c54414702f16fd72eae609f9ac0f65e86a410b4f2e92780c090169e9b9",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "KarnQuantAI.html",
+    "size_bytes": 242633,
+    "sha256": "005c999eec7282075b95022ca64dc96d6d3ed89371a8f29229b9e65ce1cc3f9e",
+    "mime_type": "text/html",
+    "repository_status": "imported"
+  },
+  {
+    "path": "KarnQuantAI.ipynb",
+    "size_bytes": 3588,
+    "sha256": "25a5c8ad0620fbc8ce785618bc799136f7410b75a8adf7da2ecf654d82308301",
+    "mime_type": "application/vnd.google.colaboratory",
+    "repository_status": "imported"
+  },
+  {
+    "path": "KarnQuantAI.zip",
+    "size_bytes": 1543370,
+    "sha256": "f155c92efec965a41fae296fb583692b8d5e331a525b35cfb8b13e92adf86827",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "RESULTS.md",
+    "size_bytes": 2064,
+    "sha256": "3fe729c0c7966887b52cc03ebc6cd401416fcf9172d4ae081ecef90fcd31f549",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/cash_20261223.parquet",
+    "size_bytes": 184920,
+    "sha256": "a21150bc802cc541b7c7b023f4f43770208282f380545b7cdac0bb508fb62fae",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/indices_20261223.csv",
+    "size_bytes": 14399,
+    "sha256": "04656fab7fb6710a9f1a30c5c6cef3227e0af5d6abae2acdcacb51eabc929218",
+    "mime_type": "text/csv",
+    "repository_status": "exchange market records held in Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/next_EQ.csv",
+    "size_bytes": 101775,
+    "sha256": "9cd604a9ecff3871a8ddc118451cadd63b2b99e28e22d8d655e708c876fe0ac2",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/next_series.csv",
+    "size_bytes": 24032,
+    "sha256": "a24964204bbfc52ae1570ceee8165000ba75893de9573b28273aab7b61a9a6fc",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Queue.csv",
+    "size_bytes": 2460,
+    "sha256": "892d337c1882cf1ee15e890383856940f1b1c57ba5ce2f1ab492ffe9d5a3a928",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/reconciled.csv",
+    "size_bytes": 187277,
+    "sha256": "aa44b2dba728c63dbbe8365c3a91a85e9cf7b7f1e9c5d1b261856a4a7df3b700",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Research.zip",
+    "size_bytes": 279238,
+    "sha256": "011d79f947aab7e2a6e666dd6885adcdf84132b69711155e84ca6e8e9d3f82b6",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Results.md",
+    "size_bytes": 4888,
+    "sha256": "dd218d410898c0a20e16054b45885cd2b46ab43abd6625fc58bc42ba503fb736",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/SHA256SUMS.txt",
+    "size_bytes": 1566,
+    "sha256": "1fe472271d47c014712556ba79dff29164f84c6e30c8fae704e877134185bb28",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/simulation.csv",
+    "size_bytes": 153109,
+    "sha256": "75cd94ad71d2c4dd2942d6553a20970e96d786d1489574785804fbca73cff901",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_01.zip",
+    "size_bytes": 84202596,
+    "sha256": "34406e344e18c4a5dc58faed612b1887e01e60bbcca3295b9aecc41e57063ed5",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_02.zip",
+    "size_bytes": 81144738,
+    "sha256": "80268f4ccb4ea6e42d4aaa5d9be51e1cef7a0286ea6c306c64996ba2bb163ac8",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_03.zip",
+    "size_bytes": 37020508,
+    "sha256": "039618dafb2691000565a6b9f98220c72b1585963a75705fa8deb0e89cef2527",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_04.zip",
+    "size_bytes": 74076342,
+    "sha256": "c8274b81ff9aa865a9a52a4706c396f44b24b509cdec3a5f1fb228134a42188f",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_05.zip",
+    "size_bytes": 69872800,
+    "sha256": "98174b4c0ef0629a6144ba8daf3cac58285276b6ab3bbdaf941d57521039c935",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_06.zip",
+    "size_bytes": 68623246,
+    "sha256": "2c5d15708a1dc0c83d36d556f2623b05d150e19ff4f1df793c6e85e8fd0473b2",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_07.zip",
+    "size_bytes": 72681189,
+    "sha256": "ebfbbefffcf76d942bff90bac8c9424872862eccc065cd1d3a21e0b6548c92ce",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_08.zip",
+    "size_bytes": 73147340,
+    "sha256": "483582b736625fd6ccea02cbb93ea48ddb64eebdd3805d598ffef8639c7c1ac2",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/Supplement_09.zip",
+    "size_bytes": 79079417,
+    "sha256": "137adba31470b7b4add7eb11eb3482a64be4fc99468e2e5a5c22b047bb9ecb35",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v10_2026-12-23_Close_and_history/supplement.csv",
+    "size_bytes": 19787,
+    "sha256": "9f0ea3b519e34a59b07b4d20443fb8e4c9138abcc2a76888cc53d33e440eca4c",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/fo_20261223.parquet",
+    "size_bytes": 505392,
+    "sha256": "48f24db49ade6305d04bd2e57f55d7a0b9770cc2522860d22b77b95b40d94fa8",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/options_check.csv",
+    "size_bytes": 82946,
+    "sha256": "dc95a2960a3198e7a24309cf11e2c5e4488fd226387f8dc4b993034da30be1a5",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/participants.csv",
+    "size_bytes": 2230,
+    "sha256": "9ca6a7c29efccc9bdf63bc04b833ca9822a26f2a9e3fbe701c91bff804cf8c34",
+    "mime_type": "text/csv",
+    "repository_status": "exchange market records held in Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Queue.csv",
+    "size_bytes": 2461,
+    "sha256": "b07a571e60a3517aea563263f4b073e14d6dd57227205def94d907bfdc372a2e",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Research.zip",
+    "size_bytes": 300726,
+    "sha256": "5a4139093447e0e5b7350c9ca369725466256c0ea7038b1162aa5dfc2b43d675",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Results.md",
+    "size_bytes": 5498,
+    "sha256": "8db9c8ae608641904ede74f5ad4e891271a72137d37418aab2d3da3762fbb7ed",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/SHA256SUMS.txt",
+    "size_bytes": 1571,
+    "sha256": "5a52fd351f85f3fcb017afc0870002a316ba4e275d422e781ce26f42d2965186",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/simulation.csv",
+    "size_bytes": 237952,
+    "sha256": "f049fc6a97d95a9385f59ec97aa530e7134762727a077e3d4be3b909aef67738",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_01.zip",
+    "size_bytes": 45467314,
+    "sha256": "c757074ad992efae0d8272fb5dd19019b5662e67d62bf648c58e825810a4294a",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_02.zip",
+    "size_bytes": 82948057,
+    "sha256": "d9ad4f4c2a852bd537d67db9b6d55387b6ffe0da88781bf743008c3f6ae99a51",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_03.zip",
+    "size_bytes": 42677684,
+    "sha256": "886b451f9fd1a2f01c8531d79b997d853a5c3b254cd908b10b9c2e81284ea32a",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_04.zip",
+    "size_bytes": 76938310,
+    "sha256": "def0b417da84ba82bb64275e6c2b5f62b83397eb46478b85df548a55c14f2551",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_05.zip",
+    "size_bytes": 65759877,
+    "sha256": "eca94f093e4b507efaa2de192471797319a2a75d061f7872f09b08cd39fdfd34",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_06.zip",
+    "size_bytes": 58651100,
+    "sha256": "026e76d8dafb95bc8c84e5edbd22f6bd3faa4218d5b77b8278e827c854879e09",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_07.zip",
+    "size_bytes": 43945186,
+    "sha256": "570364784bd2a35206a19f559ad3d050a97acf492a9078b2b0bc19ce2d5efd4b",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_08.zip",
+    "size_bytes": 58083036,
+    "sha256": "b438df9207d7d7cf18c71eec630deb393c975af50bbb59d234f922534d9baf38",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_09.zip",
+    "size_bytes": 61051874,
+    "sha256": "446e26aa4e02cbbec6f67634f2a606338b191990735ef3111d10b49aae650426",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_10.zip",
+    "size_bytes": 79419523,
+    "sha256": "9d01d69a7e64ccc8dcb6c3bf6310c3fc62a31497430054e0b8374dc3d8acf4a1",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/Supplement_11.zip",
+    "size_bytes": 69314305,
+    "sha256": "5fb8028f40c11b23da79944c4cfe1b9948103742b5645ca4858fd40418d4630a",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v11_2026-12-24_FO_and_history/supplement.csv",
+    "size_bytes": 20818,
+    "sha256": "1a2460700fbf10036072e5617097f4b0598606f325078de2ca9a8dcb1d4889df",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/august.csv",
+    "size_bytes": 1860,
+    "sha256": "e922f955539c0aa28f56b07f9139af8922ca61d99cdf692bd7d4d7205e7a1a87",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/cash_20261224.parquet",
+    "size_bytes": 182528,
+    "sha256": "871c0b5069723d802fef0a119667d18fba0ac12c4a2ed36b37eb5f0a3d2faa2d",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/crosscheck.csv",
+    "size_bytes": 343,
+    "sha256": "ad672302f09fb3dc64ac38aeb27918f8c597220db69829ce7f68015b42d86213",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/fo_20261224.parquet",
+    "size_bytes": 509060,
+    "sha256": "bbb3825a36cb62e5a05a1341e8a2e20ec5d9ab878a13dbeb157151fab0c98cc0",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/forward.csv",
+    "size_bytes": 223,
+    "sha256": "a0a64134f3c05c0216b5a9f1dfadd48d27bbad0fe37ac20d3e42613350167062",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/indices.parquet",
+    "size_bytes": 208401,
+    "sha256": "aed72757e445c64854751cac5bec43b76d57dd982f0ba3fbfbdbc06249918f30",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/manifest.csv",
+    "size_bytes": 35014,
+    "sha256": "196976080c60ab72aa4ba5a7a9ae6be3714b216cd15a7f28f540cb01d91d2c06",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/models.json",
+    "size_bytes": 861,
+    "sha256": "3d783db9a09ad5bf2733ca118ab3f3f4526cc00cbdd4d99601347e601f533ede",
+    "mime_type": "application/json",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/outcomes.csv",
+    "size_bytes": 155142,
+    "sha256": "2f36e186e97863e8d715fd25e221e0b8a86ca5dbd94053ac38071a3a38889aa8",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/participants.parquet",
+    "size_bytes": 32627,
+    "sha256": "93cc03f118cfdaf6963470b3a7eaed205e268520dbc58a0bfdcf1dc6249e6035",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/Research.zip",
+    "size_bytes": 5285,
+    "sha256": "2f40deabb0568901ff891d2bf6aa3aa80cae5dc2ce2d7b54e2f0fb50e8cc45b4",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/Results.md",
+    "size_bytes": 3244,
+    "sha256": "e30fd1df5aa3816f5343e72a100e3cf78813445a408065046bf1708e4d83f258",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v12_2026-12-26_Close_and_positioning/SHA256SUMS.txt",
+    "size_bytes": 971,
+    "sha256": "5a1c42d0e86b9b270ae75ec7ec8a78e9c0089cd5404e1f47b315f4cef4a50d94",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v13_2026-12-27_Muhurat_and_ETF/cash_20261108.parquet",
+    "size_bytes": 174079,
+    "sha256": "0da86a08a1b4e58dd14635155fc8520dab5d98729a3f785a41091768de5ee966",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v13_2026-12-27_Muhurat_and_ETF/fo_20261108.parquet",
+    "size_bytes": 300006,
+    "sha256": "14ddfac22ea2a625571bc3faef3e88ff796363ccfc3ada6697e3b32b1047ebaf",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v13_2026-12-27_Muhurat_and_ETF/indices.parquet",
+    "size_bytes": 239169,
+    "sha256": "f7a8bbf888838395af46782f555048a531a6f2c7ff4bc6471d33d59cbd261f6f",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v13_2026-12-27_Muhurat_and_ETF/participants.parquet",
+    "size_bytes": 6342,
+    "sha256": "a4a6e37a49d223f13fb0df052401accf3db92798f972a3d0ab5365683cf35a43",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v13_2026-12-27_Muhurat_and_ETF/Research.zip",
+    "size_bytes": 19295,
+    "sha256": "f76e567bb924435d932933865879ccb8448944c354ca85412f41216a4b1289ce",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v13_2026-12-27_Muhurat_and_ETF/Results.md",
+    "size_bytes": 2684,
+    "sha256": "c668fe069ddd271d1974ccf42f8a0a83d2482a28ae16fc9fe2b885e0734e0854",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v13_2026-12-27_Muhurat_and_ETF/SHA256SUMS.txt",
+    "size_bytes": 499,
+    "sha256": "9bf11de56e7def1e7a442481852e2d906889ed54cdd049041f6e73ce514d760b",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/cash_20261228.parquet",
+    "size_bytes": 184327,
+    "sha256": "9230c124d2d1f27ea64a718ccd42c625a3ef61720e0b13343daec6033ebdcf88",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/fo_20261228.parquet",
+    "size_bytes": 547013,
+    "sha256": "59a359eef5870a73a9a386615f93315b89a679dbb960769abdd1f8ef9f55728c",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/forward.csv",
+    "size_bytes": 223,
+    "sha256": "d90931607779500dcbcfd4ffaf2094367e1d2b48c94a777e53f70b025f4e3eea",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/indices.parquet",
+    "size_bytes": 8265,
+    "sha256": "ebccb6662f43fbf9cb0c1b83ed2d002a2e56f49ba0d3a9c34521e0e4b3d31718",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/next_EQ.csv",
+    "size_bytes": 86495,
+    "sha256": "4b7bfc66b2810c8561233c0f7053765038feeff8548eb2ff2da09af757d72487",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/participants.parquet",
+    "size_bytes": 4605,
+    "sha256": "6939413a4112f0c393b0ba31929fde24dd540d172bf6d6aef91295782ec7a502",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/Research.zip",
+    "size_bytes": 39644,
+    "sha256": "ee62c700c430f440050490c9f61452d2648e4c427d9416a4575589f081f00fd8",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/Results.md",
+    "size_bytes": 3209,
+    "sha256": "3bd2afa4dd90af44493caf4a7756218f174f90322e5fc9bc0ce7c065c5421785",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v14_2026-12-28_NSE_close_and_breadth/SHA256SUMS.txt",
+    "size_bytes": 655,
+    "sha256": "0c2c0811875fa5ce589358b7d4b310da7d04d1a10c8be0a67ccc58ed0a521f78",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v15_2026-12-29_Forward_review/cash_20261229.parquet",
+    "size_bytes": 183637,
+    "sha256": "9c55d354283578f1d686de7574392757efdc415429a74ba32528e31994bc19be",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v15_2026-12-29_Forward_review/forward.csv",
+    "size_bytes": 193,
+    "sha256": "b2540e1f8252de01c6a14ec9d07a0ddf4b93b4b22faafdeba074cb337e6522a0",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v15_2026-12-29_Forward_review/indices.parquet",
+    "size_bytes": 7742,
+    "sha256": "b969f9a7e8a866f1b0fc332961c7614297bf5dc40058acc98c770e53326dcf93",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v15_2026-12-29_Forward_review/next_EQ.csv",
+    "size_bytes": 95915,
+    "sha256": "763c91a5012c45cbe309db0c0d6e5603adf2337bdd08846b502e0b3ef9882367",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v15_2026-12-29_Forward_review/Research.zip",
+    "size_bytes": 64509,
+    "sha256": "07d36450d2ff7f2fe888550bbd8bc992ee50f4aaf0dfe8ba1ecf15716398ca9c",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v15_2026-12-29_Forward_review/Results.md",
+    "size_bytes": 2628,
+    "sha256": "d7d91053bb9cfef9e1ac75ceb83d4abb014da3c55e9495fe497b993a00d95ec4",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v15_2026-12-29_Forward_review/SHA256SUMS.txt",
+    "size_bytes": 482,
+    "sha256": "c26cf9447df78c336c1098545533a7e93abae7d6bedd67f9a2df53847c1579c4",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v2_MultiMarket/AXISBANK.parquet",
+    "size_bytes": 16974289,
+    "sha256": "d6964d8bf9843faac6b01a66003a4356ad88b45bf9ae100221d6fe6044ac950c",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BANKNIFTY_2023.parquet",
+    "size_bytes": 3011577,
+    "sha256": "f475ecd2c89f57a4d2d32e993d9cccd0a9f9b570c47963b9b3289ab5b7a62058",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BANKNIFTY_2024.parquet",
+    "size_bytes": 70913087,
+    "sha256": "8c8aaac6d76b09a3fe626f7be09ae83081c1dfc5b51a23b4236eef0847fa70c2",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BANKNIFTY_2025.parquet.000",
+    "size_bytes": 100000000,
+    "sha256": "fd5cec566576bc8dcf08c74f62f886bcb88f1d33ab986f7bee82347e90ef78ab",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BANKNIFTY_2025.parquet.001",
+    "size_bytes": 100000000,
+    "sha256": "a44ec29d8e7638fb61c4cc7277d2afe643fc5a2f170d6847f9c145bf94343b78",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BANKNIFTY_2025.parquet.002",
+    "size_bytes": 100000000,
+    "sha256": "2018b3ba6a3a27eea492fc8877649b23b6b442a8cd6c989016409cdb5baf75de",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BANKNIFTY_2025.parquet.003",
+    "size_bytes": 15799848,
+    "sha256": "2ffadd134fa481adc18e5598c49b414aea985c87cc0e5d5c233309fef563699f",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BANKNIFTY_2026.parquet.000",
+    "size_bytes": 100000000,
+    "sha256": "44a48cefec4c89d34771eec35923365e1b68fddb9e360ce76652028b3ed64182",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BANKNIFTY_2026.parquet.001",
+    "size_bytes": 64038783,
+    "sha256": "b00d31d20bb2de28cf1ba929e5cc0ef024c8183530ff26002629f5f73a0492bc",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/BHARTIARTL.parquet",
+    "size_bytes": 16655633,
+    "sha256": "98e245023a653665adc903ba8a5f8654a2f4c1dbced30d81143e46c70129cd09",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/Futures-EOD.parquet",
+    "size_bytes": 46399564,
+    "sha256": "9e7530dfd2d6e0a01eabb894107b16d3b14c98156e31eb3f31e55b423819b89a",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/HCLTECH.parquet",
+    "size_bytes": 16463696,
+    "sha256": "5a489d27a1170fe46ed12e4b4132b396a5c4feb2f6215ee2f4276160069de9cb",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/HDFCBANK.parquet",
+    "size_bytes": 15607851,
+    "sha256": "98bd02d3e4d5f5dfe37e1cca1ca6a8216d31f5ca2e1897ddbb88319f7d9aeb54",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/ICICIBANK.parquet",
+    "size_bytes": 17043501,
+    "sha256": "98d367a6aa21e82d75f13626d83072947f4e75b9349ea82e7cafeae8dc02275f",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/INFY.parquet",
+    "size_bytes": 17113395,
+    "sha256": "469d6cdb4d056a1f1557b39c9397a765310e8a15dc299e15b0a799e41949b199",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/ITC.parquet",
+    "size_bytes": 15581337,
+    "sha256": "93ee09edefc2923a19593763b0bd6454d6582f9a84d69e456efa12a081b379e7",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/KarnQuantAI-v2.ipynb",
+    "size_bytes": 2315,
+    "sha256": "ce36380debc8cb6f487508a0d9b30dc39c688a3dd49b0b0e6e5bfc3bb318d6a1",
+    "mime_type": "application/vnd.google.colaboratory",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v2_MultiMarket/KarnQuantAI-v2.zip",
+    "size_bytes": 1449402,
+    "sha256": "54091540b27155d01b0d80fd91775afe8978628cee38000acc9f31e354d993e5",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v2_MultiMarket/LT.parquet",
+    "size_bytes": 17572181,
+    "sha256": "9b4d911a0c9a8461100372eb0da2af43aa3df37e0df0275b13302471fb1c7c41",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/manifest.json",
+    "size_bytes": 5886,
+    "sha256": "e50bf4d81eef16c69cde64000c43eea71ca898adb58f2144c7d03ef5478215ea",
+    "mime_type": "application/json",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v2_MultiMarket/MARUTI.parquet",
+    "size_bytes": 18932197,
+    "sha256": "8b81061aa1d428ec740f18389c165b440a473117f15e000fd14689d74851e7e4",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2022.parquet",
+    "size_bytes": 9497,
+    "sha256": "0cec250b65fd09e5b5da838ca554126cedb1b450223a6a256b81bb1c7674ee1e",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2023.parquet",
+    "size_bytes": 1078861,
+    "sha256": "e622a03090de590c1a1e64cf500d2c4fcb84a15f30b0a5730b6be1bb9605d2b2",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2024.parquet.000",
+    "size_bytes": 100000000,
+    "sha256": "069b7fa68b283ccbc5260a15cb955837d1a9d7dc4d11e95e01d07971b6360730",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2024.parquet.001",
+    "size_bytes": 40912219,
+    "sha256": "f658049e339ee80d644abb21a0607eec94faa98aeb800d323717ecc0257649ed",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2025.parquet.000",
+    "size_bytes": 100000000,
+    "sha256": "7292ecabf59fb6524c2a290c10bfda581089790d6fab819b00f5a226657548b4",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2025.parquet.001",
+    "size_bytes": 100000000,
+    "sha256": "715b2f5255dd22c5c7976b3c5117d25f90cc89549c40f0a06b9c2c245b21c842",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2025.parquet.002",
+    "size_bytes": 100000000,
+    "sha256": "da047d18c7a2eeb641ea8674ab697519cd5486d6df2fc180a99783ad235e8254",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2025.parquet.003",
+    "size_bytes": 100000000,
+    "sha256": "283ee62634236ffa4b502d6decc7b91d654d9ff7f05758030279c024dea78e23",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2025.parquet.004",
+    "size_bytes": 100000000,
+    "sha256": "f4e12c32fddee3e9ae6cdfa65d8a62b36a00f3f32ad547822b5265d99de8453c",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2025.parquet.005",
+    "size_bytes": 100000000,
+    "sha256": "98b0dd351d4d1b276b279fee8c233bc2b59d0912ae900adb21570eb3badecb58",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2025.parquet.006",
+    "size_bytes": 74710222,
+    "sha256": "5fb1f16d36b6fadc1594ca91c1d29f3a6596f56bcbe43a5213a59bb0b4d4a746",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2026.parquet.000",
+    "size_bytes": 100000000,
+    "sha256": "f7fdb2a29e379ecf88c24a1ed6419de7e06101332a3464165403dd76697d421e",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2026.parquet.001",
+    "size_bytes": 100000000,
+    "sha256": "b5d60bd1e5b2fbcdc4c96d7a62322e736419236a8cd1d9e20ae9e3fb83daa068",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2026.parquet.002",
+    "size_bytes": 100000000,
+    "sha256": "37b3d3ace2d264e6792d7441bf6535821e1c0e6cdc45ab642e1c9369fd8fa63a",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/NIFTY_2026.parquet.003",
+    "size_bytes": 94805617,
+    "sha256": "df1d5974e61912e513555cf9899cc6e7809d18737d28b4b1c323aa90f2af7423",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/Research-v2.md",
+    "size_bytes": 5709,
+    "sha256": "4a3a5c142ecb66cc3ff58f39f23e61aad893033bdd3ba6f6c9a94ba8f5fb41ce",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v2_MultiMarket/SBIN.parquet",
+    "size_bytes": 16730409,
+    "sha256": "5e42e64847ae03710291bc9c3ca2da7751241805a782fb87d73d56b14f6200c6",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/SUNPHARMA.parquet",
+    "size_bytes": 16942866,
+    "sha256": "93666a88e34383c7adf918e187086981098d79167f9f8efe95c6c082b9123a47",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/TCS.parquet",
+    "size_bytes": 17664102,
+    "sha256": "17c081195a34fcc03b9abd0dcaf491776e5e1246cdd2f9c4a4e414087f19c24b",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v2_MultiMarket/WIPRO.parquet",
+    "size_bytes": 15021088,
+    "sha256": "b78baf6e313246ccf705cef98effda006ebcc13eaaff95bfa9b557d307ed9c97",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v3_NSE_Daily/audit.csv",
+    "size_bytes": 293619,
+    "sha256": "fa6332b817a57d4a51711145c5a3d89bb37a24dbdcece3203cd1c5e6bfe208b6",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v3_NSE_Daily/Findings.md",
+    "size_bytes": 4600,
+    "sha256": "62adba70e637143202a73e5001f83068c2eb73bb9dcd88ae9dd829a2292da479",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v3_NSE_Daily/KarnQuantAI-v3.ipynb",
+    "size_bytes": 1997,
+    "sha256": "3ab09814258b1d9e2cff97433a9914295dfef2f046b8903d6dad642815ed9a15",
+    "mime_type": "application/vnd.google.colaboratory",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v3_NSE_Daily/KarnQuantAI-v3.zip",
+    "size_bytes": 7429898,
+    "sha256": "be34b0002a07ff630415de3bf340999d458e8007bd2a58003d4e6416b8b4d9d1",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v3_NSE_Daily/metrics.csv",
+    "size_bytes": 3311,
+    "sha256": "5f30660c467d3c1435e25192e9add69e87b05868a7099fccd62b1fa7ca33dc87",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v3_NSE_Daily/NSE-months-01.zip",
+    "size_bytes": 92336011,
+    "sha256": "aa9198b7ebaa2fc0203077623444ed317fdadb3bf750902d2ca7817a0d2f5a38",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v3_NSE_Daily/NSE-months-02.zip",
+    "size_bytes": 90284363,
+    "sha256": "afab469a329654b3c69786d288e75c271d70146e657a87b610cd02fbd0f889db",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v3_NSE_Daily/NSE-months-03.zip",
+    "size_bytes": 92306438,
+    "sha256": "dcfa484b55eea8000b64a38ae1a3905823413b26f359fe6efcee84f5a376f1f7",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v3_NSE_Daily/NSE-months-04.zip",
+    "size_bytes": 34467153,
+    "sha256": "a8a103c3d9d2fd3d9ac8d22abcf62810dfa017f87f0a11e6a8b51c53d4f265da",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v4_Cash_and_Derivatives/comparison.csv",
+    "size_bytes": 1365,
+    "sha256": "1512c087527491df1bb92f41c9fcf7dd1a422f0f2b03ea115207c9c0a9168e13",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v4_Cash_and_Derivatives/Findings.md",
+    "size_bytes": 4286,
+    "sha256": "24caef61e26bd4fff4c68fe9d55f214efcbc84c70249d6a80e90897cc9fa22e7",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v4_Cash_and_Derivatives/KarnQuantAI-v4.ipynb",
+    "size_bytes": 1895489,
+    "sha256": "e30ad0dab793998ed5a23fa75b2eaa849619eaeac204cab0b7999afb6ad8f517",
+    "mime_type": "application/vnd.google.colaboratory",
+    "repository_status": "imported (notebook outputs stripped)"
+  },
+  {
+    "path": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
+    "size_bytes": 24976124,
+    "sha256": "90aa5868025513404a93e0cc8d05de7713bffb2991db44b9682cb39bdb5a3ccd",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v4_Cash_and_Derivatives/NSE-cash.parquet",
+    "size_bytes": 58807662,
+    "sha256": "67c9ded4b0d257c422a5e978cb6df3836c8df025d15da1aed8dea8b0620e63c6",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
+    "size_bytes": 3827474,
+    "sha256": "1df8781a063d40a9b6c6cbb6c18f44a939973d16cbaab1b7333b502ff73951cb",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v4_Cash_and_Derivatives/sources.csv",
+    "size_bytes": 14811,
+    "sha256": "10d58d509507c37398cf01d841d3aba77aa26d43fd50446a8a9f285b842bb741",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/cash_manifest.csv",
+    "size_bytes": 56326,
+    "sha256": "1a4835552b8a6ad48d83a6be90a0ec0404862e46e35b746b9df5ffc7d2e65af7",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Code.zip",
+    "size_bytes": 31669,
+    "sha256": "cea8d74f93c6b8c6dfa51ab159465d2052dc8d733a28560a84d3cbba328b0cef",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/direction_only.csv",
+    "size_bytes": 25319,
+    "sha256": "af05b8a4203581ae105d9fd1b31ebd92fd525bbda0f5b5d8fda2eb98b54052b8",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/extra_series.parquet",
+    "size_bytes": 4987485,
+    "sha256": "1ff99423bbb490b148e3697d0f7afdb170024e6ba05fffeb2bf655655521981d",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/oi_sessions.csv",
+    "size_bytes": 9657,
+    "sha256": "aa49b342b2e1e6404944fd40ec70d50d9dca93cc93944576561fd46bb9a3b956",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/participant_OI.parquet",
+    "size_bytes": 11555,
+    "sha256": "e4f0c84a1e03b50f751ddd6975c108ddf3bbb24b11376e3269f631ebeb322eac",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/participant_VOL.parquet",
+    "size_bytes": 21521,
+    "sha256": "7e7315f31b3d504f3d2a07fb8566d7b592099584ff59ae5e10911f4a870c7173",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/Results.md",
+    "size_bytes": 2886,
+    "sha256": "c57fc4e84ca0ad79900731706562600869d75b2ee0825265f7206ecbc6e2af7c",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/SHA256SUMS.txt",
+    "size_bytes": 752,
+    "sha256": "909b41ba281d1284de3b4aef34f5b567eb83a8aed90899064df984ea61ab9b29",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_Additional_NSE_series/vol_sessions.csv",
+    "size_bytes": 19027,
+    "sha256": "a82f8611156ab9558f8b35413b2f3e03558ff17facd064b15839cb4373369e7f",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/delivery.parquet",
+    "size_bytes": 13992433,
+    "sha256": "7e63da40c1f07ddf874f70e35b0746d14a1a67bf5a1b45ce9588d555b1a5928b",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/forecast_EQ.csv",
+    "size_bytes": 142308,
+    "sha256": "c57f4e46acf47f2e00477bb9846971702bef0f25a16599dfec56468cacb369aa",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/oi_sessions.csv",
+    "size_bytes": 7957,
+    "sha256": "3beb543052ce3b7af2994a17e582953279bd62735fe9042c3df20bd46abf769e",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/participant_OI.parquet",
+    "size_bytes": 10186,
+    "sha256": "87559759522a715e5a93dbc4a619e3f550d17d5aecd11857889081f2130a2217",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Protocol.md",
+    "size_bytes": 1525,
+    "sha256": "2e171d5136da1a52a9dab6812d7cadcca083e5cba8335420090ae29cf15d29ce",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Research.zip",
+    "size_bytes": 189478,
+    "sha256": "a14ec1a8a61b21f87ecebf2573540dd81aca2b7a137071672fc9704996344073",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/Results.md",
+    "size_bytes": 5214,
+    "sha256": "1368b33e4ccc085fad99283a711a7c317db726cc2bc46c7b88e8ccecce536a72",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/sessions.csv",
+    "size_bytes": 58680,
+    "sha256": "9dc8e8afe89d3a54902aaa95237cf0749c51314e2e1bba521c6ca1603e372035",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/SHA256SUMS.txt",
+    "size_bytes": 731,
+    "sha256": "f1058c5b0438fc899d9c3f3d0e88d759437050302864535753a028874cdc6377",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_EQ_delivery/simulations.csv",
+    "size_bytes": 33939,
+    "sha256": "aa1786e1d1f3cc444321b62687a0337fa74d30957770740052fe958d4d22722f",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_NSE/Audit.zip",
+    "size_bytes": 66539,
+    "sha256": "dccb731e9f8a7e715470a9129c511e42df157c0e57d643b4f723f23c4a83a138",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_NSE/eq_20261222.parquet",
+    "size_bytes": 88448,
+    "sha256": "62063d7651f4e75e1bd1019b2438c9b2348263a31c3344b598624005624583f0",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_NSE/fo_20261222.parquet",
+    "size_bytes": 499468,
+    "sha256": "39daf56291fc39ffc71025c847d46aeae594e22472351e5658f147bf5bc38c7e",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_NSE/indices_20261222.csv",
+    "size_bytes": 16404,
+    "sha256": "bc4674440f123d1d6f50443e1013e3b7e780ff1d45b1feb99ab0e4abe581e8b3",
+    "mime_type": "text/csv",
+    "repository_status": "exchange market records held in Drive"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_NSE/prospective_20261222.csv",
+    "size_bytes": 67279,
+    "sha256": "476d953dbed03e6b586c05828989e045ac419713dd3dda19d841754d89f4305e",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_NSE/Report.md",
+    "size_bytes": 5007,
+    "sha256": "b9baf0016ae7a47373bd84d0f9a6e1c27dffb4ccd146fbc9338dfb40238356b9",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v5_Depth_and_Forward/2026-12-22_NSE/SHA256SUMS.txt",
+    "size_bytes": 502,
+    "sha256": "2201d9d909f231695968235ee9a22fa4393d83b94b7808730ac1604e96fc1789",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/addE.parquet",
+    "size_bytes": 98128,
+    "sha256": "991de845dcb7933524027d7687672b78306650bdfafc2fa7092ba4fc2f9cd193",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/addF.parquet",
+    "size_bytes": 163504,
+    "sha256": "0979518e13c8c776d9ad84a055f541fb19545b141de4dd31b2de146aa7c52246",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/addO.parquet",
+    "size_bytes": 19130085,
+    "sha256": "42561a6be9bbb1e0e886b8e64ce823322a03ffa0eca9d735da3ced44d2e6597b",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/calendar.csv",
+    "size_bytes": 173887,
+    "sha256": "48c2a44bbf20fae26b7e2fc82b09b819adcb562c9520c75a0bb30cd0c2e31d2e",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/EQ_2006_2017.zip",
+    "size_bytes": 44660679,
+    "sha256": "d884103550b5d6b8e56514cefebe7c498d94d451af75f1aac8429f25b07df48c",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/Options2006-2009.zip",
+    "size_bytes": 9561707,
+    "sha256": "90452f0716329141353c2a64e2e72021367b1f6a5f82573e5c75242ebe567ff2",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/Options2010-2016.zip",
+    "size_bytes": 53103658,
+    "sha256": "985678ed9273f5f8d4f94d0f6f047076aa59485bd40686eebf1cbcec9d0ca168",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/Options2017-2019.zip",
+    "size_bytes": 44228381,
+    "sha256": "993ee6812db54fedd5a8577f4a3c6a390de57d74c8bfeb22127b6caea7a07a1a",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/position_history.parquet",
+    "size_bytes": 532449,
+    "sha256": "1c03068293a0a81d1cd1650a15f22c911bd8acb606c504b129d19bab8ca91fea",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/Protocol.md",
+    "size_bytes": 1478,
+    "sha256": "117c7551f77d91cb55dc2720c887be636bdf737956e3ba78465cf8a0d5038a3e",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/Research.zip",
+    "size_bytes": 529274,
+    "sha256": "41f42f2d571a06e091892356b9f1349ed74ef13570d0efcd802e1a6fb3f5a302",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/Results.md",
+    "size_bytes": 5325,
+    "sha256": "9e7de78efddfb986f0ff861a1c67cc589d8de30dd954d1cf895ad09e88ad4d03",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/SHA256SUMS.txt",
+    "size_bytes": 1061,
+    "sha256": "546123f096fbef64ffb46f0a5f96732e545b9d0396a326750414a0fc15e132fb",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v6_2006-12-23_to_2026-12-22/years.csv",
+    "size_bytes": 451,
+    "sha256": "22c12a357ddfe9435c2d989a8a1bf28db9196a055c6cf6a7a0e48295a6d9de79",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v7_NSE_intraday_and_turnover_2026-12-23/minute_audit.csv",
+    "size_bytes": 1830,
+    "sha256": "9593938597be13de89fa32e939d5265a12749b432791db6bb235c5b6d68726cd",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v7_NSE_intraday_and_turnover_2026-12-23/minutes_1.zip",
+    "size_bytes": 62023520,
+    "sha256": "d818c66ad713960b82056b718a4d78524eb8cf5bd3111c3c14189d69d36f3159",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v7_NSE_intraday_and_turnover_2026-12-23/minutes_2.zip",
+    "size_bytes": 64979682,
+    "sha256": "d0ff18e01187f14c89fb648d8a79261c8c0b063d85af68755475348c52b6aecf",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v7_NSE_intraday_and_turnover_2026-12-23/Research.zip",
+    "size_bytes": 30107,
+    "sha256": "a0af87976fd6ef443e7869f4cacc0d696f91511fd0b51db27fd4251fb5930c75",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v7_NSE_intraday_and_turnover_2026-12-23/Results.md",
+    "size_bytes": 3084,
+    "sha256": "002b6926c50ef7f11ccc629463de6071dd2f145a5a2a22f043a7461ca46ea3bd",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v7_NSE_intraday_and_turnover_2026-12-23/SHA256SUMS.txt",
+    "size_bytes": 482,
+    "sha256": "d488994d17b6748eaa22752813fe4b9215c2c8a5d287e414a98792024cc245d1",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v7_NSE_intraday_and_turnover_2026-12-23/turnover.parquet",
+    "size_bytes": 28618481,
+    "sha256": "116f94e3bed8f3386d6fc28eb46ea9ed4f6b1bafaeec3500dbbf1fca058f9145",
+    "mime_type": "application/octet-stream",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/coverage.csv",
+    "size_bytes": 1701815,
+    "sha256": "40f9e410541d52c20e6e8758860969f6df20ee551e3955bbd1413f5e8f551343",
+    "mime_type": "text/csv",
+    "repository_status": "bulk report held in Drive"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Index_01.zip",
+    "size_bytes": 69651715,
+    "sha256": "2a8d0f398c6165bd2035638b1b19016277bc421feee67c68fd3817c5963ed847",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Index_02.zip",
+    "size_bytes": 72635142,
+    "sha256": "c67e52b556bb1c060cc86c6df6bc421986824ad9dc6d45012ba9d99538d304d0",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Index_03.zip",
+    "size_bytes": 54117155,
+    "sha256": "ff5b1064e279cfff82588f5879a8f6b149b9b3b184f564114145a3d7f3f6ab72",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Index_04.zip",
+    "size_bytes": 71077150,
+    "sha256": "3c73f140326f7b75599b6bd60841a9a57ac1360424b4ffe69a040cb718b3f836",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Index_05.zip",
+    "size_bytes": 64235729,
+    "sha256": "84edebbebab71e89dd75d706dc8c378e1f40619a416791645781d50893d5b337",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Index_06.zip",
+    "size_bytes": 57594697,
+    "sha256": "5c0322da1dd52a3497b0cbff2e1ec98e3a9883fbff7912fc9262063081c18313",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Protocol.md",
+    "size_bytes": 916,
+    "sha256": "245ea52a0b199a348ffcac07910f094abf0274b1d634cd273008a1eb1acdd068",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
+    "size_bytes": 874853,
+    "sha256": "60f4718b7968558aa048cdd3e6058aa63beff2f5fc7cb0f2fe95d24fa41d9806",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/Results.md",
+    "size_bytes": 3326,
+    "sha256": "c80bcab571ffdbd78e40e7153886cbcfbfb5f41e243cba3c6ac6e60b4eb91f90",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/SHA256SUMS.txt",
+    "size_bytes": 865,
+    "sha256": "737bff54972cc6ff098aa3f684cddc35b1516feecdd1ae7b3634064127cae4da",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v8_Index_minutes_transformer_2026-12-23/sources.csv",
+    "size_bytes": 4148,
+    "sha256": "e878104e0bfd6009497f8af44e13184161a3960fcd083f6b58f9a1ee5fccdeae",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/manifest.csv",
+    "size_bytes": 17947,
+    "sha256": "f659ed305e6bb1d092494e3ec47c67515e9f4429a3f339872d8ca0bef54838a0",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Queue.csv",
+    "size_bytes": 2459,
+    "sha256": "32cadfef64624932c0463608a8b494b7391e779c8f8ed34427b20515d1d6c5dc",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Research.zip",
+    "size_bytes": 89680,
+    "sha256": "2de3f20742284ffcc46c82b55940722f9c2cc885755b032b56bc545712729b57",
+    "mime_type": "application/zip",
+    "repository_status": "archive represented by extracted members"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Results.md",
+    "size_bytes": 4078,
+    "sha256": "3a368e13d5ef1e6fb5fbdc6879b3ea52a01d6e09d0fb28c009d7dbc41b97cc1d",
+    "mime_type": "text/markdown",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/SHA256SUMS.txt",
+    "size_bytes": 1956,
+    "sha256": "cfceef3896c5bce10d024ca8967975e8aea8d09fdba22a841408e18335fb14d0",
+    "mime_type": "text/plain",
+    "repository_status": "imported"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Stocks_01.zip",
+    "size_bytes": 83091808,
+    "sha256": "a567f2e8db643a4a9e3a3e06e4ef378d6c58c51f9d66c9575bbc8205a5e4060d",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Stocks_02.zip",
+    "size_bytes": 84619300,
+    "sha256": "fb665277c81d1cdc987cb97337309e8ac5911a8adf8ff850fe556ff0f2b6ff98",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Stocks_03.zip",
+    "size_bytes": 82571909,
+    "sha256": "85499c8b17252057459c38ef05463924d7c1102768e9b631ffed75457d5f0fea",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Stocks_04.zip",
+    "size_bytes": 78280727,
+    "sha256": "e967d49f42cb5f82a6d17f3c8c4de783da1de0918474d2822023ef892c32fdd4",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Stocks_05.zip",
+    "size_bytes": 79526588,
+    "sha256": "f8f2fd2040331fad8b57451f845f7c781022eb5ee99bbdf3fb8688d169085586",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Stocks_06.zip",
+    "size_bytes": 84115717,
+    "sha256": "05ddc22ebddaded711f9bfc7d174cdc48bbb4db43c29fd9f04dd40b67672a132",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Stocks_07.zip",
+    "size_bytes": 82179113,
+    "sha256": "21759aabb2812a7731cd3bfe6cd06c92ea3a66cbb3b9f3705ed2cac8c5c583ed",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Stocks_08.zip",
+    "size_bytes": 38427845,
+    "sha256": "cffc4290bbdd802b8e194a3826a6c978deb77d4aad8d41c022b4de27e3339012",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_01.zip",
+    "size_bytes": 51783788,
+    "sha256": "8d4de9d2a453b89616e1068985f22c23aaadcf1366ee10035bea4b9f63876b83",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_02.zip",
+    "size_bytes": 70338890,
+    "sha256": "7daccb8dd287db57519f5c95b8237b4d57ba6574fb9a0175bf47a635b5856ac6",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_03.zip",
+    "size_bytes": 57926924,
+    "sha256": "41cfc90b4b3052099b9eea5503b158cc97b157e80708e6913c1897bf68c7c52c",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_04.zip",
+    "size_bytes": 74133212,
+    "sha256": "3de48be627bb3186fec2a9a8f12725d18fbd6325b7d1aea9e479d5ee04a99991",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_05.zip",
+    "size_bytes": 30485798,
+    "sha256": "67d15ea233435e25a81a4813a92ffcd3d86d0e5e7920d53be553fd4b30f8d6ea",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_06.zip",
+    "size_bytes": 55595592,
+    "sha256": "8fc41b2f2d1298eb03a8e3f302049f47777943a48fb90f743cb5562a943b02f4",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_07.zip",
+    "size_bytes": 57853104,
+    "sha256": "d28f2e8af1d8cbc0c1f7880e0752b7a6517c86ecfa4f86a8e20f65f7ddfea8de",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_08.zip",
+    "size_bytes": 56133868,
+    "sha256": "bc955c697fb3ce851f56239f1de013469eda4a8ae59f6ffc82d7f7eec9d63c48",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_09.zip",
+    "size_bytes": 65402843,
+    "sha256": "6d9252135e10f6b98cb0d161d827689e70249f394d2b9c9646e30376fcbfa820",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_10.zip",
+    "size_bytes": 81908284,
+    "sha256": "47b1aad101535755fa9716aa9bc1c1d8da95cc9ff8c340b3b35b1730b3b93a4a",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/Supplement_11.zip",
+    "size_bytes": 26264300,
+    "sha256": "acaae19f8d1c13970429675a65d27b9f29696f6b05f3747d49d16bef55450bb5",
+    "mime_type": "application/zip",
+    "repository_status": "market-data archive retained on Drive"
+  },
+  {
+    "path": "v9_Equity_Minutes_2026-12-23/supplement.csv",
+    "size_bytes": 20397,
+    "sha256": "a8fbcc87390d447ab1fc1f60bba79077c77d61b565f043526e5bd9dccf4ded3f",
+    "mime_type": "text/csv",
+    "repository_status": "imported"
+  }
+]

@@ -1,0 +1,2 @@
+Train 211334 observations 39470 unmatched 51 positive 0.371750696731695 max p 0.5300889999105218 AUC 0.5579901590391247 brier 0.23081175790076602
+[{'threshold': 0.8, 'signals': 0, 'fills': 0, 'wins': 0, 'net': np.float64(0.0), 'stress': np.float64(0.0)}, {'threshold': 0.55, 'signals': 0, 'fills': 0, 'wins': 0, 'net': np.float64(0.0), 'stress': np.float64(0.0)}, {'threshold': 0.5, 'signals': 4, 'fills': 0, 'wins': 0, 'net': np.float64(0.0), 'stress': np.float64(0.0)}]

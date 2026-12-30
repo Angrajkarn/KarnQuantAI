@@ -1,0 +1,9 @@
+42932 21225 {'STO': 18431, 'IDO': 2136, 'STF': 645, 'IDF': 13}
+options eligible matched positive_count positive_fraction non_positive_baseline balanced auc brier 439 437 133 0.30434782608695654 0.6956521739130435 0.5 0.535380391768896 0.21279296789104454
+top {'symbol': 'SAIL', 'net_score': 0.4288117528668593, 'hypothetical_net': 5925.449999999999}
+missing ['BOSCHLTD', 'BOSCHLTD']
+rejected oi Option Index Call Long
+metric
+vol    24
+oi     20
+Name: count, dtype: int64

@@ -1,0 +1,3 @@
+Synthetic quotes: stale, derivative exclusion, entry, duplicate and exit checks passed
+Scorer matched historical held-out INFY row and rejected incomplete bars.
+Mock Groww OHLCV adapter passed.

@@ -1,0 +1,13 @@
+pooled 108 21 96 78 7 89 0
+last 34 4 26 28 4 22 0
+nonexpiry 30 18 28 0 2 26 0
+premium >= 5 11 10 11 2 0 11 0
+Most concentrated dates d
+2026-01-23    39
+2026-11-20    28
+2026-03-27    10
+2025-09-26     6
+2024-10-25     3
+Name: count, dtype: int64
+Expiry control 0.7468634686346863
+Coverage 0.00036705728812637644

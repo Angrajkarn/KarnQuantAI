@@ -1,0 +1,4 @@
+training 211334 test 39470 unscored 51 positive fraction 0.371750696731695 AUC 0.5715591383056796 balanced acc 0.5 highest p 0.4877374752913032
+threshold 0.8 selected days 0 fills within planned risk 0 winners 0 net 0.0
+threshold 0.55 selected days 0 fills within planned risk 0 winners 0 net 0.0
+threshold 0.5 selected days 0 fills within planned risk 0 winners 0 net 0.0

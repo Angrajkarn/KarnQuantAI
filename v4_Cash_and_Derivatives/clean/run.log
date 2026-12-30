@@ -1,0 +1,55 @@
+reference.py
+{'group': 'futures', 'block': '2024-01-01', 'model': 'ensemble', 'train': 147431, 'evaluated': 46051, 'unscored': 419, 'accuracy': np.float64(0.5074156912987774), 'balanced': 0.5056007946002872, 'auc': 0.5093281024280315, 'confident': 0, 'confident_accuracy': nan}
+{'group': 'futures', 'block': '2025-01-01', 'model': 'ensemble', 'train': 193669, 'evaluated': 54469, 'unscored': 219, 'accuracy': np.float64(0.5191209678899925), 'balanced': 0.5160797696391114, 'auc': 0.5222510491788311, 'confident': 0, 'confident_accuracy': nan}
+{'group': 'futures', 'block': '2026-01-01', 'model': 'ensemble', 'train': 248366, 'evaluated': 30149, 'unscored': 214, 'accuracy': np.float64(0.5279113735115593), 'balanced': 0.5273552437090436, 'auc': 0.5402537638008671, 'confident': 0, 'confident_accuracy': nan}
+{'group': 'futures', 'block': '2026-08-01', 'model': 'ensemble', 'train': 278728, 'evaluated': 19976, 'unscored': 222, 'accuracy': np.float64(0.4965458550260312), 'balanced': 0.488654741440082, 'auc': 0.5051019945389066, 'confident': 0, 'confident_accuracy': nan}
+{'group': 'options', 'block': '2024-01-01', 'model': 'ensemble', 'train': 257262, 'evaluated': 88456, 'unscored': 590, 'accuracy': np.float64(0.6060527267794158), 'balanced': 0.4999770445918755, 'auc': 0.5443635879095838, 'confident': 5, 'confident_accuracy': np.float64(0.8)}
+{'group': 'options', 'block': '2025-01-01', 'model': 'ensemble', 'train': 346084, 'evaluated': 106769, 'unscored': 563, 'accuracy': np.float64(0.6024876134458503), 'balanced': 0.500043353455749, 'auc': 0.5394170484064839, 'confident': 11, 'confident_accuracy': np.float64(1.0)}
+{'group': 'options', 'block': '2026-01-01', 'model': 'ensemble', 'train': 453298, 'evaluated': 59523, 'unscored': 502, 'accuracy': np.float64(0.60272499705996), 'balanced': 0.4999663944984316, 'auc': 0.5485790768755741, 'confident': 58, 'confident_accuracy': np.float64(0.9482758620689655)}
+{'group': 'options', 'block': '2026-08-01', 'model': 'ensemble', 'train': 513240, 'evaluated': 39484, 'unscored': 475, 'accuracy': np.float64(0.6077145172728193), 'balanced': 0.4998333541640628, 'auc': 0.5518341223861886, 'confident': 34, 'confident_accuracy': np.float64(0.7647058823529411)}
+reference with panel 14.208354686000007
+train.py
+{'group': 'futures', 'block': '2024-01-01', 'n': 46051, 'train': 147431, 'auc': 0.5098899648338362, 'accuracy': np.float64(0.5075676966841111), 'balanced': 0.5061134677071484, 'brier': 0.2519355797335462, 'logloss': 0.6970991880601499, 'high': 0}
+{'group': 'futures', 'block': '2025-01-01', 'n': 54469, 'train': 193669, 'auc': 0.5202374019904727, 'accuracy': np.float64(0.5123648313719731), 'balanced': 0.5090531460022403, 'brier': 0.24979386274659124, 'logloss': 0.6927181498576148, 'high': 0}
+{'group': 'futures', 'block': '2026-01-01', 'n': 30149, 'train': 248366, 'auc': 0.5458350166074242, 'accuracy': np.float64(0.5296361405021726), 'balanced': 0.5290081726587703, 'brier': 0.2483238601345212, 'logloss': 0.6897347721477948, 'high': 0}
+{'group': 'futures', 'block': '2026-08-01', 'n': 19976, 'train': 278728, 'auc': 0.5011948676080785, 'accuracy': np.float64(0.4963956748097717), 'balanced': 0.4882914259288713, 'brier': 0.249750958946195, 'logloss': 0.6925896464254407, 'high': 0}
+{'group': 'options', 'block': '2024-01-01', 'n': 88456, 'train': 257262, 'auc': 0.5462843667758644, 'accuracy': np.float64(0.6060866419462784), 'balanced': 0.5, 'brier': 0.23733598691530652, 'logloss': 0.6675073230987709, 'high': 1}
+{'group': 'options', 'block': '2025-01-01', 'n': 106769, 'train': 346084, 'auc': 0.5487158815555386, 'accuracy': np.float64(0.6024595154024108), 'balanced': 0.500024040812529, 'brier': 0.23742330705013143, 'logloss': 0.667487171023592, 'high': 0}
+{'group': 'options', 'block': '2026-01-01', 'n': 59523, 'train': 453298, 'auc': 0.5568618595931624, 'accuracy': np.float64(0.6028089982023755), 'balanced': 0.5000072138513321, 'brier': 0.2368092622668026, 'logloss': 0.6662050144403711, 'high': 0}
+{'group': 'options', 'block': '2026-08-01', 'n': 39484, 'train': 513240, 'auc': 0.564807682634615, 'accuracy': np.float64(0.607917130989768), 'balanced': 0.5, 'brier': 0.23523436561349184, 'logloss': 0.6629203015671985, 'high': 0}
+{'features_seconds': 6.257741249999981, 'fit_predict_seconds': 13.467336978999697, 'elapsed': 21.553084975000047, 'including_export': 21.84864282400008}
+assess.py
+futures v4 up at default 8273 test days 92
+Delta Brier v4-v3 0.00013349416922494662 [-0.00179543  0.00231548]
+Median prediction ms v3 then v4 [21.993305 14.800188]
+options v4 up at default 0 test days 92
+Delta Brier v4-v3 -0.001044212913268417 [-0.00171718 -0.00037655]
+Median prediction ms v3 then v4 [47.230307 32.21355 ]
+  group      start      n  v3_auc  v4_auc  v3_brier  v4_brier  prior_threshold  balanced  accuracy  up_predictions
+futures 2024-01-01  46051 0.50933 0.50989   0.25093   0.25194          0.50000   0.50611   0.50757           20166
+futures 2025-01-01  54469 0.52225 0.52024   0.24934   0.24979          0.58066   0.51483   0.52843            2004
+futures 2026-01-01  30149 0.54025 0.54584   0.24898   0.24832          0.57539   0.50503   0.50718            1037
+futures 2026-08-01  19976 0.50510 0.50119   0.24962   0.24975          0.48184   0.50143   0.49369           11643
+options 2024-01-01  88456 0.54436 0.54628   0.23732   0.23734          0.50000   0.50000   0.60609               0
+options 2025-01-01 106769 0.53942 0.54872   0.23817   0.23742          0.38819   0.53210   0.51274           62769
+options 2026-01-01  59523 0.54858 0.55686   0.23736   0.23681          0.38579   0.54166   0.51721           36329
+options 2026-08-01  39484 0.55183 0.56481   0.23628   0.23523          0.38570   0.55308   0.52079           25196
+costs.py
+Train 211334 observations 39470 unmatched 51 positive 0.371750696731695 max p 0.5300889999105218 AUC 0.5579901590391247 brier 0.23081175790076602
+[{'threshold': 0.8, 'signals': 0, 'fills': 0, 'wins': 0, 'net': np.float64(0.0), 'stress': np.float64(0.0)}, {'threshold': 0.55, 'signals': 0, 'fills': 0, 'wins': 0, 'net': np.float64(0.0), 'stress': np.float64(0.0)}, {'threshold': 0.5, 'signals': 4, 'fills': 0, 'wins': 0, 'net': np.float64(0.0), 'stress': np.float64(0.0)}]
+challenger.py
+0.8 0 0
+0.55 0 0
+0.5 4 0
+        start       model      n       auc     brier  max_score
+0  2026-01-01          v3  59513  0.558789  0.231167   0.554730
+1  2026-01-01  cash_added  59513  0.548989  0.232132   0.547177
+2  2026-08-01          v3  39470  0.571949  0.229915   0.483788
+3  2026-08-01  cash_added  39470  0.566549  0.230240   0.524442
+test_v4.py
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 1.186s
+
+OK
+MATCH

@@ -1,0 +1,1 @@
+for f in cm/BhavCopy_NSE_CM_0_0_0_20261228_F_0000.csv.zip fo/BhavCopy_NSE_FO_0_0_0_20261228_F_0000.csv.zip indices/ind_close_all_28122026.csv nsccl/fao_participant_{oi,vol}_28122026.csv equities/sec_bhavdata_full_28122026.csv; do (curl -fsSL --max-time 50 https://archives.nseindia.com/content/$f -o raw/${f#*/} || echo "$f failed") & done;wait

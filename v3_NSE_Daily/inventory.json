@@ -1,0 +1,382 @@
+{
+  "months/202009.parquet": {
+    "sha256": "4b98db5333a7a3e12fbc356b1671efa18737e8617306a50ff7c78ef463ff12bd",
+    "bytes": 2047896,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202010.parquet": {
+    "sha256": "a2c7855bac686c236edba6d7f154f3affbed7f47287c146085e514009c962504",
+    "bytes": 2017781,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202011.parquet": {
+    "sha256": "e46fc673ab3f99825752f6d9ab9f2d681327b5996e075c225d9125c959c86358",
+    "bytes": 1964920,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202012.parquet": {
+    "sha256": "7987414c1aeebc3d3fc3eb46c6559e42e2c85f63011e4bfc65695ef11b04b627",
+    "bytes": 2340108,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202101.parquet": {
+    "sha256": "a17d373a6c07fd9e390097c76ecce1c04e94361eba1f86c42af5c27844141e2a",
+    "bytes": 2332059,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202102.parquet": {
+    "sha256": "ec0c55b4712f565dd633f7f9a8e2b28de5022ef91e9d70042a3621b5cc813e61",
+    "bytes": 2574170,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202103.parquet": {
+    "sha256": "042016fc33e4fd88f3e30602c6bb5671d2c52aa0f32990e42e526cd70dbd1793",
+    "bytes": 2504451,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202104.parquet": {
+    "sha256": "9a4b34a25f1340afb1b22c8c535144df3c69c300cf20a1863113cd11e5ca328c",
+    "bytes": 2346854,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202105.parquet": {
+    "sha256": "5e933a0a64228d172908b4a9dcb7cf67f81783a3212471ee28fb4acd56ca5855",
+    "bytes": 2569815,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202106.parquet": {
+    "sha256": "8ef059fbf587250d295d17c77799de1fb9bd56eb7bb32153d0deca5f3b4888a1",
+    "bytes": 2711851,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202107.parquet": {
+    "sha256": "7b929a3bd7b35d1384f84829176fd5ea906fb89c51f0804538163ee046450542",
+    "bytes": 2706159,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202108.parquet": {
+    "sha256": "e625d561105fbeb1e1296d1aac9e7044dbfe8f08c299b1f491cd78cdb732578b",
+    "bytes": 2807320,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202109.parquet": {
+    "sha256": "f5c5f345292d715a4b7917dbb75cf46068e802a125321909a446f7cc0f0bd3cd",
+    "bytes": 3367497,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202110.parquet": {
+    "sha256": "5c27b55f50a05a772f8dc5693ec068fba8c61fe0444f83001a3da5abe9552565",
+    "bytes": 3471261,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202111.parquet": {
+    "sha256": "fb7f960dae3ccfec91dde91a215d8fb08ad0c140871e37fec554b68d09cef5be",
+    "bytes": 3179640,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202112.parquet": {
+    "sha256": "5c265a077be3ec34ae11ca72fa9186b01447539ef266dceb9740bb1ff643bc70",
+    "bytes": 3646042,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202201.parquet": {
+    "sha256": "be9783782e39f3be3982e46f7b44aae0064c3ee98e90c819e5f7a7c476665108",
+    "bytes": 3395731,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202202.parquet": {
+    "sha256": "a480351596597c727b3445c1782a53cabc6e7358846d7c85d039db47c7e6dd32",
+    "bytes": 3511061,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202203.parquet": {
+    "sha256": "1bf68faf0a0d24d037367b88a31c2c0bb528bd1af8fa614e4a0f15cd4335e867",
+    "bytes": 3833671,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202204.parquet": {
+    "sha256": "a919354cbc5010035e4fd5f3e7071b44dfd5fb864db37e7ff98affa4f05ada6e",
+    "bytes": 3466466,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202205.parquet": {
+    "sha256": "0e2d449e1b469d8dfe4ed55e771d3277cf521809d6d55be74fed7a1e1b3fc83d",
+    "bytes": 3779110,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202206.parquet": {
+    "sha256": "a9a7b868518e83b51836ea53288d7c597c38de27fde3b576d73adbc5e1967ede",
+    "bytes": 3801758,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202207.parquet": {
+    "sha256": "ae345d6dd4ae4dc036bb7492926887ec3d9200af8543ad62b3b486aff2abbaca",
+    "bytes": 3506819,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202208.parquet": {
+    "sha256": "89a56edcaf048fc0f5dbda343cfea7b96e3549bc43633dc319c558ac2c5d3266",
+    "bytes": 3452978,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202209.parquet": {
+    "sha256": "5443b8a22855ba1ce022343687f6bfd1c2d104b6e2d878bbc07244f80c089989",
+    "bytes": 3803099,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202210.parquet": {
+    "sha256": "87806d4b48350e976a7072020179833ac994068f034d2a380c1012f936a5321a",
+    "bytes": 3140522,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202211.parquet": {
+    "sha256": "72a086e5850fe40a222e5752424b9a196ab135efc5c07327b28122d4a285d90d",
+    "bytes": 3527141,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202212.parquet": {
+    "sha256": "39f8cee62291acfee91a93bde4a859409d6b6f69ddcebbcc11d2641bc57ad3fa",
+    "bytes": 3696191,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202301.parquet": {
+    "sha256": "d70f610346d03cc58be5d5139a7e4e970b8beec691a9acedbf5988daf66cdf05",
+    "bytes": 3377588,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202302.parquet": {
+    "sha256": "1d62a2930852db463abcab888b6ed52db4acf364f1676aadd84fd7a8b28f1d87",
+    "bytes": 3452490,
+    "bundle": "NSE-months-01.zip"
+  },
+  "months/202303.parquet": {
+    "sha256": "5c730c71bf554c6c526bf5263e2f27e44bae04636131dce175ec6f2b83fcb77c",
+    "bytes": 3504659,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202304.parquet": {
+    "sha256": "f5579fa8a7f70dcc40b41e786fb0143446f4ca385b57e4b7e431ca6c097b94e3",
+    "bytes": 2942909,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202305.parquet": {
+    "sha256": "2646ebb3fad0295bc9b2d48e97ca73919f181dc630308deb6d39fc5e00767a6d",
+    "bytes": 3793955,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202306.parquet": {
+    "sha256": "76227c4e28102a1458c7f5708d6cd77ac4d0a60978fe8068a69586cd1e158617",
+    "bytes": 3859371,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202307.parquet": {
+    "sha256": "7e15eb01518052850afd4364ce473855894623ca90dbfbe825216e23ab29cf7c",
+    "bytes": 4225733,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202308.parquet": {
+    "sha256": "572fe46d3bb419317b5630665f6d8afb09fc03413dce38f2e9bad3186c8321fd",
+    "bytes": 4415534,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202309.parquet": {
+    "sha256": "65e102e6a9e24a93ba254198688785664146fb9bf5a22fc998612e65e2cb26dc",
+    "bytes": 3857803,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202310.parquet": {
+    "sha256": "503d29fd7d0f219a636e65a3a3c3357fa9a3cdb8a242849f3182583224aa180b",
+    "bytes": 3799212,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202311.parquet": {
+    "sha256": "f545b615e7fe184437ea0cccbfb4eb5132e3d1c855ed7527975ae404033e27af",
+    "bytes": 4129557,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202312.parquet": {
+    "sha256": "37ce1a9b6261a9fdefb8cf4c247953935c5fdf5da5bee5b09c84bd873c372372",
+    "bytes": 4446942,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202401.parquet": {
+    "sha256": "9adce57bfd00c8ef31eef0d43c94077fe44b712c3410bf69365668d7860b6691",
+    "bytes": 4701634,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202402.parquet": {
+    "sha256": "208407a100f4961193dee0e533f17b3aeba2a3fc530f255de5926d0fbbdbc692",
+    "bytes": 4874237,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202403.parquet": {
+    "sha256": "5b921468429ec53852da93fdc882f8c9340ecfdc490eb58a68deb166401a4e42",
+    "bytes": 3858551,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202404.parquet": {
+    "sha256": "81a988f20ebb464d916f3e92d88eb097be20c487a3323b58fdcce2b88c781886",
+    "bytes": 4247113,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202405.parquet": {
+    "sha256": "eef4ad93466e38ce606e7917558b3b95b80970092084472df2570f9359421c4e",
+    "bytes": 4862611,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202406.parquet": {
+    "sha256": "3a3252ba922fcf9f3809d04e6fca08db211db52b45725dceffb8f2e9640b5819",
+    "bytes": 4552625,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202407.parquet": {
+    "sha256": "af2ac4d22ce5693f68354676d79b7d83bb956f8676e95a9dc2eca979b7369aa3",
+    "bytes": 5250269,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202408.parquet": {
+    "sha256": "ea8603a5bed6188248364310eca375499cdc2b62fb96ce377981bd02022e505a",
+    "bytes": 4835444,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202409.parquet": {
+    "sha256": "5d761ed73220a29614b4c42cee9898c47f0c3316e2a69ab2da356031edabf155",
+    "bytes": 4659709,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202410.parquet": {
+    "sha256": "b742170eba0686142cc5773402552ce3239e5381a717d55d384c6f687c457431",
+    "bytes": 5265211,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202411.parquet": {
+    "sha256": "20e365746ba8efbc3fc09d3223687d11d64b3014a89b27805c08752afb14f0e9",
+    "bytes": 4198784,
+    "bundle": "NSE-months-02.zip"
+  },
+  "months/202412.parquet": {
+    "sha256": "55b9c3aa60b256084c96b33865ad5a6928cac76462a6d00d09840530d2ed9cb9",
+    "bytes": 4958994,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202501.parquet": {
+    "sha256": "e27be169fadd53be4ee6f11c938f334afce25df9afe6e9c03b414d27ce2d94df",
+    "bytes": 6025682,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202502.parquet": {
+    "sha256": "96474edb231b6ca5e6330d623278d2a382b30a92639bda88e7bc874bdecb945d",
+    "bytes": 4721357,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202503.parquet": {
+    "sha256": "8d25c2125966b055863eae69e55b7faf2e159996307b1f081b3a78fa6ee77894",
+    "bytes": 4642533,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202504.parquet": {
+    "sha256": "927dde0317938898012ef7c40a12b95fbcdbc55cc5997879553f76481aa85f60",
+    "bytes": 4773912,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202505.parquet": {
+    "sha256": "d35b7b4955d4e98ca55e0a645cba00504d3d5c741fb642bcba9806ae0bc874d1",
+    "bytes": 5333123,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202506.parquet": {
+    "sha256": "577ef94f46b7d786defe52f75363ac8d4376b1ea724a78ed93d391357dc7e7f2",
+    "bytes": 4879217,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202507.parquet": {
+    "sha256": "84fb8e21d7c7814f41101d0feb3544f59e7ccaeb06de435394a2242d50e1ba6e",
+    "bytes": 5339907,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202508.parquet": {
+    "sha256": "b308c4c5951237b2e0ebfd17f59a5e6bbff6e63271949460063e5ff7285ec614",
+    "bytes": 4032622,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202509.parquet": {
+    "sha256": "8e98cdabfae9cd8da65af074afc14b75dc4adf7183045dd5961355e1717c2bc2",
+    "bytes": 4642485,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202510.parquet": {
+    "sha256": "d1937f5d75097af94fdf2fb734f88869e3b5491dcd9009507745855524ee6217",
+    "bytes": 4940260,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202511.parquet": {
+    "sha256": "7de82fbb95c53ca5af099b37e9ead8edd5794f73c665bf3c90e2472215d888c2",
+    "bytes": 4860480,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202512.parquet": {
+    "sha256": "a125cd64f6b218ff32a7b86d103fecf13847ef28dbebb4a9e6392f2a4e71055a",
+    "bytes": 5284424,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202601.parquet": {
+    "sha256": "615d0b6512a556f2deb6a0f98b9172c3f30cbf725af4fd094d53ea44a34da6dd",
+    "bytes": 5322625,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202602.parquet": {
+    "sha256": "861c61a2c882f7c4f41d9c2566d1edba77f9ae2669c7c87a33464271582e7607",
+    "bytes": 5714572,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202603.parquet": {
+    "sha256": "a95360b931ae4187cf7b70f9468282ae0c7526c43dd2129e4e6a7123c733cbd1",
+    "bytes": 5857063,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202604.parquet": {
+    "sha256": "ff16879e6597b1933164438cbe55e1b3167c4f023ee405dc25b6acbb6a0a40e8",
+    "bytes": 5717007,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202605.parquet": {
+    "sha256": "74d6adb42ecd651ef83784e2ef44581fe33d0b1234828a19f5105cc3513885ba",
+    "bytes": 5258029,
+    "bundle": "NSE-months-03.zip"
+  },
+  "months/202606.parquet": {
+    "sha256": "cb3cae9224b1d6a65b5d02b357c683647996581b55d0d82889787ca4ff7382e3",
+    "bytes": 5759211,
+    "bundle": "NSE-months-04.zip"
+  },
+  "months/202607.parquet": {
+    "sha256": "28fc525eb5cc2bbd6b3a0675b971f34b93232934fc8bfc6de1598c9b9066614e",
+    "bytes": 5758334,
+    "bundle": "NSE-months-04.zip"
+  },
+  "months/202608.parquet": {
+    "sha256": "d3ed33db5797d441ce62ff56b210bd249d091396534c3c62bb667691c7d39601",
+    "bytes": 4733072,
+    "bundle": "NSE-months-04.zip"
+  },
+  "months/202609.parquet": {
+    "sha256": "24ab51c7d1a719e428bb766567a9bc1335abd923b76a89a82a5efb2584e5cddf",
+    "bytes": 4742000,
+    "bundle": "NSE-months-04.zip"
+  },
+  "months/202610.parquet": {
+    "sha256": "7a8bddf550e31c2a9e07aaf670b6822888a9c58ea00d11bcd08c62c725584dcb",
+    "bytes": 4812257,
+    "bundle": "NSE-months-04.zip"
+  },
+  "months/202611.parquet": {
+    "sha256": "76a0658e6e1a65efaa88077531da2c81e174a2aca4c56136521d3340d1027702",
+    "bytes": 4694631,
+    "bundle": "NSE-months-04.zip"
+  },
+  "months/202612.parquet": {
+    "sha256": "366fd2be670d6fe4f70653567237403896752754ce938331b120b64fb8f4a5da",
+    "bytes": 3966800,
+    "bundle": "NSE-months-04.zip"
+  }
+}

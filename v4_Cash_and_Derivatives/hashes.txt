@@ -1,0 +1,2 @@
+NSE-cash.parquet 67c9ded4b0d257c422a5e978cb6df3836c8df025d15da1aed8dea8b0620e63c6
+v3/results/selected.parquet 44c34859ebfa3e6c3f8688849a67bed0b2a663ff331ad68c3cb216a00db82efd

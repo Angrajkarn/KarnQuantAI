@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KarnQuant • RELIANCE</title>
+<style>
+*{box-sizing:border-box}body{background:#09141d;color:#eaf4f4;font:15px system-ui;margin:0 auto;max-width:1140px;padding:28px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}header{border-bottom:1px solid #25404b;padding-bottom:20px}b{color:#68dfc0}h1{font-size:clamp(26px,4vw,44px);margin:28px 0 6px;letter-spacing:-1px}h2{font-size:18px}p,small,th{color:#a3b8c6}p{line-height:1.6;margin:8px 0 20px}.tag{font:12px monospace;letter-spacing:1px;color:#efc682}section,article,select,button{background:#10212c;padding:18px;border:1px solid #24404d;border-radius:12px;color:inherit}select,button{padding:10px;cursor:pointer}button:hover,tr:hover{background:#1a3843}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:17px 0}strong{display:block;margin-top:8px;font-size:24px}section{margin:14px 0;overflow:auto}.loss{color:#ff9d96}.gain{color:#68dfc0}table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid #213844;padding:11px;font-size:14px}td:first-child,th:first-child{text-align:left}canvas{width:100%;height:216px}details{margin:20px 0}summary{cursor:pointer} @media(max-width:700px){body{padding:14px}.cards{grid-template-columns:1fr 1fr}strong{font-size:20px}article{padding:12px}}
+</style>
+<header><div><b>◢</b> &nbsp; KarnQuant <b>AI</b></div><span class="tag">HISTORICAL REPLAY &nbsp; / &nbsp; VIRTUAL INR</span></header>
+<h1>RELIANCE <small>· NSE</small></h1><p id="scope"></p>
+<div class="row"><select id="pick" aria-label="Choose model"></select><small>₹15,000 initial balance · 0.20% round trip · long only</small></div>
+<div class="cards" id="cards"></div>
+<section><div class="row"><h2>Closed equity · INR</h2><small id="period"></small></div><canvas id="plot"></canvas><p id="hint"></p><div id="folds"></div></section>
+<h2>Strategy comparison</h2><p>Primary model cutoff 0.55. The 0.30 ensemble is exploratory. Scores are uncalibrated. Each row starts with separate virtual capital.</p><section id="compare"></section>
+<details open><summary>Prediction quality on all test slots</summary><section id="skill"></section></details>
+<details><summary>Exploratory rules · same dates, no selection adjustment</summary><section id="rules"></section></details>
+<details><summary>Latest 25 simulated exits</summary><section id="recent"></section></details>
+<p>Historical research only. No order connection. Fills use candle prices with simplified costs. This excludes order-book effects and separately calculated historical levies. No model has been approved for deployment.</p>
+<script>
+const D=__DATA__, $=id=>document.getElementById(id), money=n=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:2}),fmt=n=>n==null?'—':typeof n==='number'?n.toFixed(2):n
+function table(id,headers,rows){$(id).innerHTML='<table><thead><tr>'+headers.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+const M=D.metrics
+$('scope').textContent=D.audit.sessions+' complete sessions · 5-minute candles · 15-minute holds or earlier exits · 4 walk-forward tests'
+M.forEach(m=>$('pick').add(new Option(m.model==='High score research'?'Exploratory ensemble · 0.30':m.model,m.model)))
+$('pick').value='High score research'
+function show(){
+ const n=$('pick').value,m=M.find(r=>r.model===n),h=D.history[n]||[],p=D.folds.filter(r=>r.model===n)
+ $('period').textContent=p[0].first+' — '+p[3].last
+ $('cards').innerHTML=[['Net P&L',money(m.net)],['Trades',m.trades],['Win rate',m.win_pct==null?'—':fmt(m.win_pct)+'%'],['Max drawdown',fmt(m.drawdown)+'%']].map(([k,v],i)=>'<article><small>'+k+'</small><strong class="'+(!i?(m.net<0?'loss':'gain'):'')+'">'+v+'</strong></article>').join('')
+ $('hint').textContent=h.length?'Each step represents a closed trade. At double cost the simulated net result is '+money(m.double_cost)+'.':'No trades qualified. There is no observed win rate.'
+ const c=$('plot'),w=c.width=c.clientWidth*2,H=c.height=432,ctx=c.getContext('2d'),v=[15000,...h.map(r=>r[2])],lo=Math.min(...v),hi=Math.max(...v),y=a=>H-32-(H-64)*(a-lo)/(hi-lo||1)
+ ctx.font='20px system-ui';ctx.fillStyle='#9db7c4';for(let j=0;j<=4;j++){const a=lo+(hi-lo)*j/4;ctx.fillText(Math.round(a),2,y(a));ctx.fillRect(85,y(a),w-85,1)}
+ ctx.strokeStyle=m.net<0?'#ff9d96':'#68dfc0';ctx.lineWidth=3;ctx.beginPath();v.forEach((a,i)=>ctx.lineTo(85+(w-90)*i/(v.length-1||1),y(a)));ctx.stroke()
+ table('folds',['Test period','Trades','Win %','Net INR'],p.map(r=>[r.first+' — '+r.last,r.trades,fmt(r.win_pct),fmt(r.net)]))
+ table('recent',['Entry IST','Qty','Exit reason','Net INR','Equity'],h.slice(-25).reverse().map(r=>[r[0],r[3],r[4],r[1],r[2]]))
+}
+$('pick').onchange=show;window.onresize=show;show()
+table('compare',['Model / rule','Trades','Coverage %','Win %','Net INR','2× cost INR'],M.map(r=>[r.model,r.trades,...[r.coverage,r.win_pct,r.net,r.double_cost].map(fmt)]))
+table('skill',['Model','ROC AUC','Average precision','Brier loss'],D.skill.map(r=>[r.model,r.auc,r.average_precision,r.brier]))
+table('rules',['Rule','Trades','Win %','Net INR'],D.rules.map(r=>[r.rule,r.trades,fmt(r.win_pct),fmt(r.net)]))
+</script></html>

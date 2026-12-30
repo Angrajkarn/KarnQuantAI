@@ -1,0 +1,27 @@
+# KarnQuantAI v11 | 24 December 2026 | Before market close
+**Decision – no promotion.** The 23 December paper account recorded no selections, ₹15,000 unchanged, net ₹0, drawdown 0% and double-cost result ₹0. Win rate, expectancy and profit factor undefined. No new qualifying independent out-of-sample trades toward 1,000. No orders, paid feeds or changes to earlier records.
+
+## Model evaluation
+On the new symbol group, the frozen v9 direction model scored 54.38% directional accuracy and 50.13% balanced accuracy against 54.89% and 50% for always non-up. Matched 62,889 of 82,902 candidates on 951 dates from January 2023 to November 2026. Positive means the second half-hour's close exceeded its open.
+
+A new LightGBM trained on 34,885 complete examples through 2024 predicts positive net returns. One evaluation on 2025 through 13 November 2026 covered 29,099 of 39,142 cases on 461 dates. AUC 0.5986 versus 0.5928 for the frozen v10 model. The best new score was 49.18%. No trades at 80%. The unconstrained daily top picks below are historical diagnostics only.
+
+| Rule | Fills | After-cost winners | P&L | Drawdown | Mean | Profit factor | Double-cost P&L |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| New net model | 90 | 21 (23.33%) | −₹6,185.95 | 41.24% | −₹68.73 | 0.211 | −₹6,401.54 |
+| Frozen v10 | 181 | 60 (33.15%) | −₹6,206.58 | 44.05% | −₹34.29 | 0.554 | −₹6,299.53 |
+| Turnover | 120 | 34 (28.33%) | −₹6,828.83 | 46.30% | −₹56.91 | 0.380 | −₹7,499.52 |
+
+The new model lost more per fill than either baseline. Cash constraints and incomplete bars changed the fill count. Under double costs, counts were 61, 98 and 76. No evidence of a tradable edge. Each scenario starts at ₹15,000 and selects one long at most using 09:15–09:44 IST, prices ₹50–5,000. Whole shares sized at 09:44 close up to ₹10,000. Enter 09:45 open and exit at 10:14 close with ₹20 plus 0.1% per leg. Skip missing or unaffordable selections. Idealized prints, full-day verification, historical survivorship, correlated dates and conditioning on complete future bars limit interpretation. Results are not independent forward evidence.
+
+## Data ledger
+54,648,026 retained one-minute observations across 318 additional symbol labels from 3 January 2022 to 13 November 2026. 1,202 dates. Within each symbol's observed interval, 215,086 of 217,839 reference symbol-days had at least one bar. 31,045 had all 375 minutes. Missing lists and coverage tables are in Research.zip. Active derivatives and reconciled participant counts are separate from this minute dataset. Added 684,763,888 data bytes. Project subtotal 5,699,673,802 bytes (0.057% of decimal 10 TB). Seven pending source files, 9,518,983,434 bytes excluded. Queue.csv is the continuation point. Next shard 3. Exclude the v9, v10 and v11 minute symbol lists or check exact overlap before any future append.
+## Official close and pending forecasts
+Recovered the [23 December derivatives report](https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261223_F_0000.csv.zip), [participant open interest](https://archives.nseindia.com/content/nsccl/fao_participant_oi_23122026.csv) and [participant volume](https://archives.nseindia.com/content/nsccl/fao_participant_vol_23122026.csv). V3 ended 21 December. V5 had 22 December. V10 lacked 23 December derivatives. Dates, identifiers, contract keys, lot sizes, expiries, option sides, strikes, volumes and OHLC checked. Of 42,932 rows, 658 futures and 20,567 options met active-contract checks. Of 48 proposed participant rows, 24 volume and 20 open-interest rows reconciled. Excluded four index-call open-interest rows because totals disagreed.
+
+The 22 December pre-session journal matched 437 of 439 options on 23 December. Two BOSCHLTD contracts retained IDs but changed strikes and lots. [NSE Clearing adjustment](https://nsearchives.nseindia.com/content/circulars/CMPT78080.pdf) factor 20, effective 23 December. The 60,000 call became 3,000 and 50,000 put became 2,500. Both lots changed from 25 to 500. No retroactive substitutions. All scores were below 0.50. Always predicting nonpositive net returns classified 69.57% correctly with balanced accuracy 50%. The frozen scores had AUC 0.5354, Brier 0.2128. 133 of 437 hypothetical one-lot outcomes exceeded ₹60 plus 0.5% of both legs. No affordability screen for that diagnostic. No actual selections. Net labels are not directional accuracy or trade wins.
+
+No forecast has been backdated for 24 December. Preserve the 705 EQ and 298 other cash forecasts in v10 until that session closes. The next option forecast should use a newly verified end-of-day report, ahead of its target session.
+
+## Historical source
+[Indian stock market minute data](https://huggingface.co/datasets/xxparthparekhxx/indian-stock-market-minute-data), pinned revision and checksum in Queue.csv, shard 2. Compilation labelled MIT. Private research only. Stored compressed Parquet inside ZIPs. Extract these ZIPs separately from prior versions. A symbol may start or stop mid-file. Excluded previously seen symbols wholesale to avoid double counting, sacrificing partial histories. Times converted from UTC to India local time. Removed repeated timestamps, nonpositive volume, inconsistent OHLC, off-session bars and observations outside prior daily price or volume bounds. Some corporate-action-adjusted series will fail these tests. One operating day is not inferred from another. No missing minute was imputed.

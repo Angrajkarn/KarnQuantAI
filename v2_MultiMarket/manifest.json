@@ -1,0 +1,164 @@
+{
+  "AXISBANK.parquet": {
+    "bytes": 16974289,
+    "rows": 1033600,
+    "sha256": "d6964d8bf9843faac6b01a66003a4356ad88b45bf9ae100221d6fe6044ac950c",
+    "parts": {}
+  },
+  "BANKNIFTY_2023.parquet": {
+    "bytes": 3011577,
+    "rows": 313856,
+    "sha256": "f475ecd2c89f57a4d2d32e993d9cccd0a9f9b570c47963b9b3289ab5b7a62058",
+    "parts": {}
+  },
+  "BANKNIFTY_2024.parquet": {
+    "bytes": 70913087,
+    "rows": 6846577,
+    "sha256": "8c8aaac6d76b09a3fe626f7be09ae83081c1dfc5b51a23b4236eef0847fa70c2",
+    "parts": {}
+  },
+  "BANKNIFTY_2025.parquet": {
+    "bytes": 315799848,
+    "rows": 32408533,
+    "sha256": "77e8f866363f87865a191923b2145ac2ad43ede0ca867b99c196e9f09a50cb91",
+    "parts": {
+      "BANKNIFTY_2025.parquet.000": "fd5cec566576bc8dcf08c74f62f886bcb88f1d33ab986f7bee82347e90ef78ab",
+      "BANKNIFTY_2025.parquet.001": "a44ec29d8e7638fb61c4cc7277d2afe643fc5a2f170d6847f9c145bf94343b78",
+      "BANKNIFTY_2025.parquet.002": "2018b3ba6a3a27eea492fc8877649b23b6b442a8cd6c989016409cdb5baf75de",
+      "BANKNIFTY_2025.parquet.003": "2ffadd134fa481adc18e5598c49b414aea985c87cc0e5d5c233309fef563699f"
+    }
+  },
+  "BANKNIFTY_2026.parquet": {
+    "bytes": 164038783,
+    "rows": 18188658,
+    "sha256": "fbed3afc450b3b8e356f09433bdc151bdb59dd2f97de3aa781d2be5ee25020b6",
+    "parts": {
+      "BANKNIFTY_2026.parquet.000": "44a48cefec4c89d34771eec35923365e1b68fddb9e360ce76652028b3ed64182",
+      "BANKNIFTY_2026.parquet.001": "b00d31d20bb2de28cf1ba929e5cc0ef024c8183530ff26002629f5f73a0492bc"
+    }
+  },
+  "BHARTIARTL.parquet": {
+    "bytes": 16655633,
+    "rows": 1033634,
+    "sha256": "98e245023a653665adc903ba8a5f8654a2f4c1dbced30d81143e46c70129cd09",
+    "parts": {}
+  },
+  "HCLTECH.parquet": {
+    "bytes": 16463696,
+    "rows": 1033701,
+    "sha256": "5a489d27a1170fe46ed12e4b4132b396a5c4feb2f6215ee2f4276160069de9cb",
+    "parts": {}
+  },
+  "HDFCBANK.parquet": {
+    "bytes": 15607851,
+    "rows": 1033704,
+    "sha256": "98bd02d3e4d5f5dfe37e1cca1ca6a8216d31f5ca2e1897ddbb88319f7d9aeb54",
+    "parts": {}
+  },
+  "ICICIBANK.parquet": {
+    "bytes": 17043501,
+    "rows": 1033704,
+    "sha256": "98d367a6aa21e82d75f13626d83072947f4e75b9349ea82e7cafeae8dc02275f",
+    "parts": {}
+  },
+  "INFY.parquet": {
+    "bytes": 17113395,
+    "rows": 1033707,
+    "sha256": "469d6cdb4d056a1f1557b39c9397a765310e8a15dc299e15b0a799e41949b199",
+    "parts": {}
+  },
+  "ITC.parquet": {
+    "bytes": 15581337,
+    "rows": 1033682,
+    "sha256": "93ee09edefc2923a19593763b0bd6454d6582f9a84d69e456efa12a081b379e7",
+    "parts": {}
+  },
+  "LT.parquet": {
+    "bytes": 17572181,
+    "rows": 1033704,
+    "sha256": "9b4d911a0c9a8461100372eb0da2af43aa3df37e0df0275b13302471fb1c7c41",
+    "parts": {}
+  },
+  "MARUTI.parquet": {
+    "bytes": 18932197,
+    "rows": 1033701,
+    "sha256": "8b81061aa1d428ec740f18389c165b440a473117f15e000fd14689d74851e7e4",
+    "parts": {}
+  },
+  "NIFTY_2022.parquet": {
+    "bytes": 9497,
+    "rows": 30,
+    "sha256": "0cec250b65fd09e5b5da838ca554126cedb1b450223a6a256b81bb1c7674ee1e",
+    "parts": {}
+  },
+  "NIFTY_2023.parquet": {
+    "bytes": 1078861,
+    "rows": 91484,
+    "sha256": "e622a03090de590c1a1e64cf500d2c4fcb84a15f30b0a5730b6be1bb9605d2b2",
+    "parts": {}
+  },
+  "NIFTY_2024.parquet": {
+    "bytes": 140912219,
+    "rows": 14592609,
+    "sha256": "573b6fa788dbe06cbb7f6c4a48ee2fcd259434ad05f70a1cca3e775bb5b9d934",
+    "parts": {
+      "NIFTY_2024.parquet.000": "069b7fa68b283ccbc5260a15cb955837d1a9d7dc4d11e95e01d07971b6360730",
+      "NIFTY_2024.parquet.001": "f658049e339ee80d644abb21a0607eec94faa98aeb800d323717ecc0257649ed"
+    }
+  },
+  "NIFTY_2025.parquet": {
+    "bytes": 674710222,
+    "rows": 69687860,
+    "sha256": "33c2525b57ba442cfabeaebfc63ace63d0292e8f69474d5ea1541b75c9546972",
+    "parts": {
+      "NIFTY_2025.parquet.000": "7292ecabf59fb6524c2a290c10bfda581089790d6fab819b00f5a226657548b4",
+      "NIFTY_2025.parquet.001": "715b2f5255dd22c5c7976b3c5117d25f90cc89549c40f0a06b9c2c245b21c842",
+      "NIFTY_2025.parquet.002": "da047d18c7a2eeb641ea8674ab697519cd5486d6df2fc180a99783ad235e8254",
+      "NIFTY_2025.parquet.003": "283ee62634236ffa4b502d6decc7b91d654d9ff7f05758030279c024dea78e23",
+      "NIFTY_2025.parquet.004": "f4e12c32fddee3e9ae6cdfa65d8a62b36a00f3f32ad547822b5265d99de8453c",
+      "NIFTY_2025.parquet.005": "98b0dd351d4d1b276b279fee8c233bc2b59d0912ae900adb21570eb3badecb58",
+      "NIFTY_2025.parquet.006": "5fb1f16d36b6fadc1594ca91c1d29f3a6596f56bcbe43a5213a59bb0b4d4a746"
+    }
+  },
+  "NIFTY_2026.parquet": {
+    "bytes": 394805617,
+    "rows": 40177780,
+    "sha256": "bae9943b2fa99ee9c1214fb7c695b84f9f661a050a5cd04d9c5c2ffc7bc59f73",
+    "parts": {
+      "NIFTY_2026.parquet.000": "f7fdb2a29e379ecf88c24a1ed6419de7e06101332a3464165403dd76697d421e",
+      "NIFTY_2026.parquet.001": "b5d60bd1e5b2fbcdc4c96d7a62322e736419236a8cd1d9e20ae9e3fb83daa068",
+      "NIFTY_2026.parquet.002": "37b3d3ace2d264e6792d7441bf6535821e1c0e6cdc45ab642e1c9369fd8fa63a",
+      "NIFTY_2026.parquet.003": "df1d5974e61912e513555cf9899cc6e7809d18737d28b4b1c323aa90f2af7423"
+    }
+  },
+  "SBIN.parquet": {
+    "bytes": 16730409,
+    "rows": 1033703,
+    "sha256": "5e42e64847ae03710291bc9c3ca2da7751241805a782fb87d73d56b14f6200c6",
+    "parts": {}
+  },
+  "SUNPHARMA.parquet": {
+    "bytes": 16942866,
+    "rows": 1033694,
+    "sha256": "93666a88e34383c7adf918e187086981098d79167f9f8efe95c6c082b9123a47",
+    "parts": {}
+  },
+  "TCS.parquet": {
+    "bytes": 17664102,
+    "rows": 1033700,
+    "sha256": "17c081195a34fcc03b9abd0dcaf491776e5e1246cdd2f9c4a4e414087f19c24b",
+    "parts": {}
+  },
+  "WIPRO.parquet": {
+    "bytes": 15021088,
+    "rows": 1033697,
+    "sha256": "b78baf6e313246ccf705cef98effda006ebcc13eaaff95bfa9b557d307ed9c97",
+    "parts": {}
+  },
+  "Futures-EOD.parquet": {
+    "bytes": 46399564,
+    "rows": 2249311,
+    "sha256": "9e7530dfd2d6e0a01eabb894107b16d3b14c98156e31eb3f31e55b423819b89a",
+    "parts": {}
+  }
+}

@@ -1,0 +1,9 @@
+date,url,sha256,bytes,accepted,status
+2026-10-30,https://archives.nseindia.com/content/nsccl/fao_participant_oi_30102026.csv,ed9c4a6584a9c441b0dd202c4699c19118679c3cda676268ec1d652ba9cd32a7,973,24,checked
+2026-10-30,https://archives.nseindia.com/content/nsccl/fao_participant_vol_30102026.csv,427757490c6889aaf9a04da7ba27e239b783d34ab4c3d690ef8b90b0ee15f474,983,24,checked
+2026-11-08,https://archives.nseindia.com/content/nsccl/fao_participant_oi_08112026.csv,9f5c25a596bb55e84ba465b39964bf1e4d9839920eb098fd31d1573fec145a14,985,20,excluded Option Index Call
+2026-11-08,https://archives.nseindia.com/content/nsccl/fao_participant_vol_08112026.csv,af51f1c76f343b94a85565ab3f949c0b3cca9c1944dfadba5375cdecc1afec8a,921,24,checked
+2026-11-16,https://archives.nseindia.com/content/nsccl/fao_participant_oi_16112026.csv,a66c78813a82685ec0da2c3c72dd0a7d5274216cb17b372862b46b3aa1cb7ad6,987,16,"excluded Option Index Call,Option Index Put"
+2026-11-16,https://archives.nseindia.com/content/nsccl/fao_participant_vol_16112026.csv,1e0a50ae63f9df6d5c95a0e1026b0bd797a32d1024f4e16a5dd2b3b3fc750f40,987,24,checked
+2026-11-19,https://archives.nseindia.com/content/nsccl/fao_participant_oi_19112026.csv,1d8b085ea1bbc46db17c5d4a4f1f969cc6451d0c5dfce4f4f373c52d7bbfc890,985,16,"excluded Option Index Call,Option Index Put"
+2026-11-19,https://archives.nseindia.com/content/nsccl/fao_participant_vol_19112026.csv,3406ecced93ca15cfff97d8402e94e47e70e592820aee25039cf71145922ff78,1000,24,checked

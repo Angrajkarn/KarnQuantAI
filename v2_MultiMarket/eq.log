@@ -1,0 +1,5 @@
+samples (106849, 60, 5)
+0 0.6943205010836464
+1 0.6927406273927026
+2 0.6931932929814341
+{'symbols': ['AXISBANK', 'BHARTIARTL', 'HCLTECH', 'HDFCBANK', 'ICICIBANK', 'INFY', 'ITC', 'LT', 'MARUTI', 'SBIN', 'SUNPHARMA', 'TCS', 'WIPRO'], 'train': 74615, 'validation': 16099, 'test': 16135, 'first': '2015-02-02', 'test_from': '2024-08-05', 'end': '2026-04-08', 'models': {'constant': {'auc': 0.5, 'accuracy': 0.5230864580105361, 'balanced': 0.5, 'logloss': 0.6921031451942918, 'high_count': 0}, 'patch': {'auc': 0.5037873657726905, 'accuracy': 0.5155872327238922, 'balanced': 0.5007181372775452, 'logloss': 0.6927023969662719, 'high_count': 0}, 'boost': {'auc': 0.5128465967006334, 'accuracy': 0.523830182832352, 'balanced': 0.5048577044243046, 'logloss': 0.6922528230943531, 'high_count': 0}, 'mean': {'auc': 0.509820943001703, 'accuracy': 0.5233963433529594, 'balanced': 0.5042766814790178, 'logloss': 0.6920265892206716, 'high_count': 0}}}

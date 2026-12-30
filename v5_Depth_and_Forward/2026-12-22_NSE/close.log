@@ -1,0 +1,12 @@
+FO 42696 positive volume 20712 OHLC clean 20712
+invalid close examples Empty DataFrame
+Columns: [type, symbol, expiry, strike, side, open, high, low, close, volume, oi, doi, lot, id, d]
+Index: []
+new 2819 152 {'STO': 17697, 'IDO': 2353, 'STF': 647, 'IDF': 15}
+retrospective F 221 221 majority 0.19909502262443438 up 0.19909502262443438 accuracy 0.7873303167420814 balanced 0.4915254237288136 auc 0.6209553158705701
+retrospective O 438 438 majority 0.6894977168949772 up 0.3105022831050228 accuracy 0.6894977168949772 balanced 0.5 auc 0.7874464355278536
+forward 439 0.4288117528668593 0
+BhavCopy_NSE_FO_0_0_0_20261222_F_0000.csv.zip 1ac6cec94c7a3da3920f751818c6e350865b072aa9baaef76ac8c68c3a320057
+sec_bhavdata_full_22122026.csv 255c7e05af23923a4f6393d24a50a2feded2128254a5af5042caac713a5d9c5b
+ind_close_all_22122026.csv ecd620fa2d40f5e6819095ffe1b45b10b50a0d19f3a76b907053c709ff2675e9
+rerun/v3-cost.txt bd3d969c3cd8816af1fa6512c35c34e9bfe30228f7c2aa7440213ffbf6bf1d99

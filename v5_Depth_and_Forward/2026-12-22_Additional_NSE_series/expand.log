@@ -1,0 +1,9 @@
+overlap excluded 0
+days symbols records 339 1587 224828
+series
+SM    121302
+BE     62986
+ST     29649
+BZ     10617
+SZ       274
+Name: count, dtype: int64

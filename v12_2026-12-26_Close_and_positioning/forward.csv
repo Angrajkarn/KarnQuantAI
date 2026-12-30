@@ -1,0 +1,2 @@
+asof,target,instrument,label,selected,frozen_utc,price,augmented
+2026-12-24,next regular NSE cash session after 2026-12-26,Nifty 50,close > open,False,2026-12-26T14:28:04.612655+00:00,0.7038441738427974,0.32770254423227235
