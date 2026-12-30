@@ -1,0 +1,3 @@
+date,url,sha256,bytes,accepted,status
+2026-12-29,https://archives.nseindia.com/content/nsccl/fao_participant_oi_29122026.csv,0c8593bb89ef65c2714aa1e4161e076572925011ac1cd052caf51c79f40bb527,962,16,"excluded Option Index Call,Option Index Put"
+2026-12-29,https://archives.nseindia.com/content/nsccl/fao_participant_vol_29122026.csv,90fd2562a30670d439ac79d2dc5b4f0a179c02b38f99935e7049b048eea693c1,1008,24,checked

@@ -1,0 +1,8 @@
+# Reproduce the delivery study
+
+Use a clean working directory with Python 3.12, numpy, pandas, pyarrow, joblib, scikit-learn, Bash and curl. Install the versions in requirements.txt. Use only authorized NSE data. Never point the scripts at a saved evaluation directory because running them generates fresh results.
+
+1. Create raw16 and v16. Copy the code here. Place the prior v3 audit as v3audit.csv, the v4 NSE-cash.parquet as v4NSE-cash.parquet and v6 addE.parquet as v6addE.parquet. Put v4 sources.csv, v5 EQ delivery sessions.csv, v6 calendar.csv under github_import_source using their original version directories.
+2. Use v12cash_20261224.parquet for the v12 cash file, v14/cash_20261228.parquet and v15/cash_20261229.parquet. Provide v15/manifest.csv from the v15 Research archive and the original 29 December index file matching its checksum in raw15. This earlier file may no longer be available at the public URL.
+3. Run python collect16.py for delivery reports and bash fetch16.sh for December 29 data. The legacy delivery URL in the latter script returned 404. The working source is in collect16.py. Compare hashes with sessions.csv and manifest.csv before using the files. For the supplemental expiry checks, run python fo16.py and python pt16.py. Run python reconcile16.py to check the revised index report against the original snapshot. Skip only this index revision step if that earlier raw report is missing.
+4. Run bash run16.sh to validate the delivery data, train four classifiers and generate the test results. No trading endpoint or brokerage credentials are involved. The model archive is for trusted environments only. The fixed historical test is consumed. Use later independently recorded forecasts for future confirmation.
