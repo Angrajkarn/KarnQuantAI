@@ -387,7 +387,7 @@
     "archive": "KarnQuantAI.zip",
     "member": "reports/scores.csv",
     "repository_path": "reports/scores.csv",
-    "status": "bulk report held in Drive",
+    "status": "imported",
     "size_bytes": 3509467,
     "sha256": "70690ebf5a87fd5519fa2d4f59b5d358fb0921abcb5932e7de43aa50740ca891"
   },
@@ -675,7 +675,7 @@
     "archive": "v10_2026-12-23_Close_and_history/Research.zip",
     "member": "coverage.parquet",
     "repository_path": "v10_2026-12-23_Close_and_history/coverage.parquet",
-    "status": "market data / training data held in Drive",
+    "status": "imported",
     "size_bytes": 343149,
     "sha256": "ecd38c8aa28c76b2b4fa8d341e5cef1114ffadf6eba83a1fb94a09f934029765"
   },
@@ -811,7 +811,7 @@
     "archive": "v11_2026-12-24_FO_and_history/Research.zip",
     "member": "coverage.parquet",
     "repository_path": "v11_2026-12-24_FO_and_history/coverage.parquet",
-    "status": "market data / training data held in Drive",
+    "status": "imported",
     "size_bytes": 371003,
     "sha256": "fb286d6b439b45044fc35f13ca20fb19635708e92040f35b845dcd1f9dcb968a"
   },
@@ -1331,7 +1331,7 @@
     "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
     "member": "results/options.csv",
     "repository_path": "v2_MultiMarket/results/options.csv",
-    "status": "bulk report held in Drive",
+    "status": "imported",
     "size_bytes": 1808311,
     "sha256": "426e57a15bfe98b14f8b815c0f15d2db058f92a5acf5bf2ba3a890bad8a61c80"
   },
@@ -1379,7 +1379,7 @@
     "archive": "v2_MultiMarket/KarnQuantAI-v2.zip",
     "member": "results/equity.csv",
     "repository_path": "v2_MultiMarket/results/equity.csv",
-    "status": "bulk report held in Drive",
+    "status": "imported",
     "size_bytes": 1829258,
     "sha256": "e9fab3ab8702ee7f67e55896a25246dca7b1b3d5dbb71c6017a65d4bf72f1bd2"
   },
@@ -1611,7 +1611,7 @@
     "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
     "member": "results/net-test.parquet",
     "repository_path": "v3_NSE_Daily/results/net-test.parquet",
-    "status": "market data / training data held in Drive",
+    "status": "imported",
     "size_bytes": 710095,
     "sha256": "eb569db2cb50df720f7f31e06c554c2bd0d74e20cdd0bc98f53303581fb796c5"
   },
@@ -1627,7 +1627,7 @@
     "archive": "v3_NSE_Daily/KarnQuantAI-v3.zip",
     "member": "results/heldout.parquet",
     "repository_path": "v3_NSE_Daily/results/heldout.parquet",
-    "status": "market data / training data held in Drive",
+    "status": "imported",
     "size_bytes": 7248162,
     "sha256": "4c6916816734a212ee0a7a8512a840acfed9279957b093a38103e00ba21b5ebe"
   },
@@ -1875,7 +1875,7 @@
     "archive": "v4_Cash_and_Derivatives/KarnQuantAI-v4.zip",
     "member": "output/predictions.parquet",
     "repository_path": "v4_Cash_and_Derivatives/output/predictions.parquet",
-    "status": "market data / training data held in Drive",
+    "status": "imported",
     "size_bytes": 4145614,
     "sha256": "38c1ad1271bf2a26bb6cdd6881c083c4da817dd5136b32fd580b7c0f2797d697"
   },
@@ -2107,7 +2107,7 @@
     "archive": "v4_Cash_and_Derivatives/results-20261222T091604898610Z.zip",
     "member": "predictions.parquet",
     "repository_path": "v4_Cash_and_Derivatives/archived_results/predictions.parquet",
-    "status": "market data / training data held in Drive",
+    "status": "imported",
     "size_bytes": 4145614,
     "sha256": "38c1ad1271bf2a26bb6cdd6881c083c4da817dd5136b32fd580b7c0f2797d697"
   },
@@ -2859,7 +2859,7 @@
     "archive": "v8_Index_minutes_transformer_2026-12-23/Research.zip",
     "member": "holdout.csv",
     "repository_path": "v8_Index_minutes_transformer_2026-12-23/holdout.csv",
-    "status": "bulk report held in Drive",
+    "status": "imported",
     "size_bytes": 2979668,
     "sha256": "a6dcfcd10aa590de9ba8c7d7779cee2dfd9013a38d2e03b4119ce77d1e9a3311"
   },

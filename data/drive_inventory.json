@@ -81,7 +81,7 @@
     "size_bytes": 3509467,
     "sha256": "70690ebf5a87fd5519fa2d4f59b5d358fb0921abcb5932e7de43aa50740ca891",
     "mime_type": "text/csv",
-    "repository_status": "bulk report held in Drive"
+    "repository_status": "imported"
   },
   {
     "path": "07_Backtesting_Results/skill.csv",
@@ -1425,7 +1425,7 @@
     "size_bytes": 1701815,
     "sha256": "40f9e410541d52c20e6e8758860969f6df20ee551e3955bbd1413f5e8f551343",
     "mime_type": "text/csv",
-    "repository_status": "bulk report held in Drive"
+    "repository_status": "imported"
   },
   {
     "path": "v8_Index_minutes_transformer_2026-12-23/Index_01.zip",

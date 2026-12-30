@@ -60,7 +60,7 @@ The static historical dashboard is [KarnQuantAI.html](KarnQuantAI.html). For loc
 
 ## Data and reproducibility
 
-The [Drive inventory](data/drive_inventory.json) catalogs all 240 original files, their sizes, SHA-256 checksums and repository disposition at import time. The [archive member index](data/archive_members.json) preserves provenance for the extracted files. Original market datasets, bulk reports, and ZIP packages remain in the owner's Drive; this public code repository avoids redistributing raw exchange data or paying for LFS. No access permissions were changed. The four notebooks retain code; execution outputs were stripped where present.
+The [Drive inventory](data/drive_inventory.json) catalogs all 240 original files, their sizes, SHA-256 checksums and repository disposition at import time. The [archive member index](data/archive_members.json) preserves provenance for the extracted files. The repository includes the model scores, prediction tables, coverage reports and holdout results. Original market datasets, the v4 underlying selected contract panel and ZIP packages remain in the owner's Drive. No paid storage was enabled. No access permissions were changed. The four notebooks retain code; the v4 copy omits execution outputs and Colab account metadata.
 
 With a local copy of the Drive project directory, verify it using:
 
