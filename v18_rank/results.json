@@ -1,0 +1,153 @@
+{
+  "panel_sha256": "95b1cf253c1b21634395ecd4bd34b8c3fb0c544d787daf0a42b2bf770c76bdbb",
+  "folds": [
+    {
+      "month": 5,
+      "train": 35956,
+      "calibration": 12146,
+      "candidates": 13824,
+      "dates": 21,
+      "max_probability": 0.5353557049484587
+    },
+    {
+      "month": 6,
+      "train": 48102,
+      "calibration": 13819,
+      "candidates": 14796,
+      "dates": 21,
+      "max_probability": 0.5298832683865072
+    },
+    {
+      "month": 7,
+      "train": 61921,
+      "calibration": 14771,
+      "candidates": 15677,
+      "dates": 23,
+      "max_probability": 0.536095225191282
+    }
+  ],
+  "candidates": 44297,
+  "matched": 44263,
+  "dates": 65,
+  "non_up": 0.5462801888710661,
+  "directional": 0.5401576937848768,
+  "balanced": 0.498230750161849,
+  "mean_daily_spearman": -0.012989839465685847,
+  "rank_days": 65,
+  "brier": {
+    "constant": 0.23119602610116388,
+    "prob": 0.2286180479341131
+  },
+  "results": {
+    "turnover": {
+      "1": {
+        "picks": 65,
+        "trades": 65,
+        "wins": 20,
+        "win_rate": 0.3076923076923077,
+        "net": -4977.94,
+        "drawdown": 0.33270564500095545,
+        "expectancy": -76.58373307692314,
+        "profit_factor": 0.44006241367056026
+      },
+      "2": {
+        "picks": 65,
+        "trades": 51,
+        "wins": 10,
+        "win_rate": 0.19607843137254902,
+        "net": -6306.83,
+        "drawdown": 0.420455513333334,
+        "expectancy": -123.66338627450995,
+        "profit_factor": 0.293236500228214
+      }
+    },
+    "prob": {
+      "1": {
+        "picks": 65,
+        "trades": 64,
+        "wins": 27,
+        "win_rate": 0.421875,
+        "net": 687.34,
+        "drawdown": 0.13914661733333356,
+        "expectancy": 10.739662031249857,
+        "profit_factor": 1.0862738496786892
+      },
+      "2": {
+        "picks": 65,
+        "trades": 64,
+        "wins": 21,
+        "win_rate": 0.328125,
+        "net": -1846.97,
+        "drawdown": 0.2765419626666672,
+        "expectancy": -28.858957187500152,
+        "profit_factor": 0.8071132600798964
+      }
+    },
+    "value": {
+      "1": {
+        "picks": 65,
+        "trades": 65,
+        "wins": 28,
+        "win_rate": 0.4307692307692308,
+        "net": -4079.5,
+        "drawdown": 0.30363742888173195,
+        "expectancy": -62.76158030769238,
+        "profit_factor": 0.5882484147183423
+      },
+      "2": {
+        "picks": 65,
+        "trades": 52,
+        "wins": 19,
+        "win_rate": 0.36538461538461536,
+        "net": -6309.44,
+        "drawdown": 0.42062966533333335,
+        "expectancy": -121.33548038461542,
+        "profit_factor": 0.34859740622574487
+      }
+    },
+    "rank_score": {
+      "1": {
+        "picks": 65,
+        "trades": 65,
+        "wins": 23,
+        "win_rate": 0.35384615384615387,
+        "net": -2478.71,
+        "drawdown": 0.3043273635810987,
+        "expectancy": -38.1340284615385,
+        "profit_factor": 0.7376224698454057
+      },
+      "2": {
+        "picks": 65,
+        "trades": 63,
+        "wins": 21,
+        "win_rate": 0.3333333333333333,
+        "net": -5328.76,
+        "drawdown": 0.4223978293175489,
+        "expectancy": -84.5834301587302,
+        "profit_factor": 0.5089148141143762
+      }
+    },
+    "screen": {
+      "1": {
+        "picks": 0,
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "drawdown": 0.0,
+        "expectancy": null,
+        "profit_factor": null
+      },
+      "2": {
+        "picks": 0,
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "drawdown": 0.0,
+        "expectancy": null,
+        "profit_factor": null
+      }
+    }
+  }
+}

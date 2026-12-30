@@ -4,7 +4,7 @@ Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capi
 
 **Can yesterday's market information identify a profitable trade after costs?** The latest daily experiment chose to abstain on every date under the 80% screen. The minute-level Transformer also failed to establish an advantage over a simple baseline. No model is approved for live execution.
 
-[System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
+[v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
 ## System map
 
@@ -21,7 +21,7 @@ flowchart TD
     C --> H[v8 aligned indices]
     G --> I[Direction benchmarks]
     H --> I
-    D --> J[v16 and v17 historical studies]
+    D --> J[v16 through v18 historical studies]
     J --> K[Saved metrics]
     K --> L[Python report]
     M[Optional local Ollama topic selector] --> L
@@ -32,6 +32,63 @@ flowchart TD
 - **v2 and v8** learn ordered patterns directly from numeric sequences. Both predict a binary direction. A higher close can still lose money after costs.
 - **v16 and v17** study equity delivery and trading activity. v17 separately estimates direction, profitable-trade probability, expected rupees and downside. It does not consume Transformer scores.
 - **Forward evidence** requires a timestamped decision recorded before the outcome, followed by independent checks of price and liquidity. Historical scores never enter that ledger.
+
+## Stock ranking with open-source models
+
+[v18 source](v18_rank/run.py) · [Results](v18_rank/results.json) · [Tests](v18_rank/test_rank.py)
+
+**Research question.** Does comparing stocks against their peers improve the top daily pick after costs? v18 uses two open-source implementations trained locally on the existing NSE equity panel. It requires no language model, API key, GPU or order connection.
+
+```mermaid
+flowchart TD
+    A[Prior session and five earlier sessions] --> B[10 raw features and 10 daily percentile ranks]
+    B --> C[LightGBM LambdaRank]
+    B --> D[Extra Trees classifiers]
+    B --> E[Mean and downside regressors]
+    C --> F[Relative score]
+    D --> G[Calibrated profit probability]
+    D --> H[Separate direction benchmark]
+    G --> I[Eligibility screen]
+    E --> I
+    I --> J[Rank eligible candidates or abstain]
+    F --> J
+    J --> K[Historical virtual settlement]
+```
+
+- **[LightGBM LambdaRank](https://lightgbm.readthedocs.io/en/v4.6.0/pythonapi/lightgbm.LGBMRanker.html)** groups training rows by target session and assigns relevance 0–4 by realized after-cost P&L quintile within that session. Boosted trees learn to order stocks with emphasis near the top. Even on a day when every stock loses, one may rank first. A rank score has no probability interpretation.
+- **[Extra Trees](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.ExtraTreesClassifier.html)** averages 96 randomized trees per classifier. One predicts direction. The second estimates the chance of positive net P&L, calibrated on the preceding month. Two separate histogram boosting regressors estimate expected net and its 10th percentile.
+- **Walk-forward evaluation** trains through March, calibrates in April and scores May 2025. Repeat with expanding training windows for June and July. Earlier studies already examined these months. Daily relative features use only the eligible universe before the target session. The simulation assumes timely delivery reports and does not establish executable fills.
+- **Selection** uses the v17 sizing and fee rules below. Each comparison starts with ₹15,000 and carries cash across all three months. Forced picks stress-test the ordering. The screened rule ranks only candidates with probability ≥80%, mean net above zero and downside estimate ≥−₹150. No fallback if the winner cannot be matched or afforded.
+
+### Historical comparison
+
+44,263 matched of 44,297 eligible rows over 65 days. Extra Trees directional accuracy was 54.02%, balanced accuracy 49.82%. Constant non-up achieved 54.63% and 50.00%. Profit Brier score was 0.22862 versus 0.23120 for training prevalence (lower is better). Mean daily Spearman correlation between LambdaRank scores and realized net was -0.0130 across 65 days.
+
+| Month | Training | Calibration | Candidates | Peak calibrated probability |
+|---|---:|---:|---:|---:|
+| May | 35,956 | 12,146 | 13,824 | 53.54% |
+| June | 48,102 | 13,819 | 14,796 | 52.99% |
+| July | 61,921 | 14,771 | 15,677 | 53.61% |
+
+| Selection | Wins / trades | Net win rate | Net ₹ | ₹ per trade | Profit factor | Close drawdown | Double-cost net ₹ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Turnover | 20 / 65 | 30.77% | -4,977.94 | -76.58 | 0.440 | 33.27% | -6,306.83 |
+| Extra Trees probability | 27 / 64 | 42.19% | 687.34 | 10.74 | 1.086 | 13.91% | -1,846.97 |
+| Expected net | 28 / 65 | 43.08% | -4,079.50 | -62.76 | 0.588 | 30.36% | -6,309.44 |
+| LambdaRank | 23 / 65 | 35.38% | -2,478.71 | -38.13 | 0.738 | 30.43% | -5,328.76 |
+| Screened LambdaRank | 0 / 0 | — | 0.00 | — | — | 0.00% | 0.00 |
+
+Extra Trees was the only forced rule with a positive net at standard costs. Its profit factor of 1.086 falls below 1.5, drawdown exceeds 10% and doubling costs wipes out the gain. The highest estimated probability was 53.61%. The screen made zero trades.
+
+The simulations share dates and cannot be added together as independent evidence. A dash means the metric is undefined. No model was promoted. Check the two cost scenarios in the JSON under keys `1` and `2`.
+
+From the repository root, use the same verified private panel as v17. Training runs in memory and prints JSON. The report contains aggregate scores only.
+
+```bash
+python -m pip install -r v18_rank/requirements.txt
+python -m unittest discover -s v18_rank -v
+python -m v18_rank.run /path/to/local_panel16.parquet
+```
 
 ## Inside the Transformer
 
@@ -197,7 +254,7 @@ Use the [v16 preparation steps](v16_2026-12-30_Delivery_and_expiry/README.md) fo
 
 ## Research priorities
 
-**First test whether the model can rank opportunities after costs on fresh dates.** Freeze the current rules as controls. Compare a daily cross-sectional ranker against turnover and predicted mean net, with a cash option. Measure daily rank correlation, actual top-choice net returns, abstention, tail losses and performance at doubled costs. Do not lower the 80% threshold after seeing May.
+**Repeat the v18 ranking experiment prospectively on fresh dates.** Freeze the current rules as controls. Compare a daily cross-sectional ranker against turnover and predicted mean net, with a cash option. Measure daily rank correlation, actual top-choice net returns, abstention, tail losses and performance at doubled costs. Do not lower the 80% threshold after seeing May.
 
 | Proposed study | Mechanism | Evidence needed before adoption |
 |---|---|---|
@@ -229,6 +286,7 @@ The repository includes the original code and notebooks, experiment versions, mo
 | [v12_2026-12-26_Close_and_positioning/](v12_2026-12-26_Close_and_positioning/) through [v15_2026-12-29_Forward_review/](v15_2026-12-29_Forward_review/) | Participant reports, breadth, prospective results and fixes |
 | [v16 delivery and expiry](v16_2026-12-30_Delivery_and_expiry/) | Daily classifiers and expiry checks |
 | [v17 net value](v17_net_value/) | Probability calibration, net value, downside and local report |
+| [v18 stock ranking](v18_rank/) | LightGBM LambdaRank and Extra Trees walk-forward evaluation |
 | [05_Trained_Models/](05_Trained_Models/) | Original trained model checkpoints |
 | [data/](data/) | Source inventory, original hashes, and mapping of archive members |
 

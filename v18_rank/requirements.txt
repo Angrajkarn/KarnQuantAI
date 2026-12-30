@@ -1,0 +1,2 @@
+-r ../v16_2026-12-30_Delivery_and_expiry/requirements.txt
+lightgbm==4.6.0
