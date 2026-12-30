@@ -4,7 +4,7 @@ Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capi
 
 **Can yesterday's market information identify a profitable trade after costs?** The latest daily experiment chose to abstain on every date under the 80% screen. The minute-level Transformer also failed to establish an advantage over a simple baseline. No model is approved for live execution.
 
-[v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
+[v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
 ## System map
 
@@ -21,6 +21,8 @@ flowchart TD
     C --> H[v8 aligned indices]
     G --> I[Direction benchmarks]
     H --> I
+    D --> V[v19 RELIANCE sequence forecasts]
+    V --> K
     D --> J[v16 through v18 historical studies]
     J --> K[Saved metrics]
     K --> L[Python report]
@@ -32,6 +34,56 @@ flowchart TD
 - **v2 and v8** learn ordered patterns directly from numeric sequences. Both predict a binary direction. A higher close can still lose money after costs.
 - **v16 and v17** study equity delivery and trading activity. v17 separately estimates direction, profitable-trade probability, expected rupees and downside. It does not consume Transformer scores.
 - **Forward evidence** requires a timestamped decision recorded before the outcome, followed by independent checks of price and liquidity. Historical scores never enter that ledger.
+
+## Sequence model benchmark
+
+[Quantitative methods and reproduction](v19_sequence/README.md) · [Model code](v19_sequence/models.py) · [Full TFT](v19_sequence/full.py) · [Results](v19_sequence/results.json)
+
+**v19 asks whether recent intraday returns predict the next session's open-to-close change in RELIANCE.** Only completed daily data enters the input. This is a single-stock historical study. Its dates overlap earlier project research. No live orders or independent paper fills.
+
+```mermaid
+flowchart TD
+    A[Verify files and calendar] --> B[32 past open-to-close log returns]
+    B --> C[Ridge linear baseline]
+    B --> D[Frozen Chronos T5 Tiny]
+    B --> E[PatchTST trained locally]
+    B --> F[Compact fusion and full TFT]
+    C --> G[One forecast per session]
+    D --> G
+    E --> G
+    F --> G
+    F --> H[Quantile coverage and losses]
+    G --> I[Paired errors and Holm adjustment]
+    G --> J[Calibrate profit scores on 2024 and 2025]
+    J --> K[2026 virtual simulation and fee stress]
+    K --> L[Drawdown, expected shortfall and block bootstrap]
+```
+
+1,545 training examples through 2023 · 498 calibration dates · 238 evaluation dates from 1 January to 21 December 2026. Chronos uses a hash-verified pretrained checkpoint without fine-tuning. PatchTST learns overlapping eight-session patterns. The two fusion models forecast quantiles. Full TFT uses PyTorch Forecasting with a one-session decoder.
+
+| Forecast | Directional | Balanced | Mean absolute error in percentage points ↓ | Profit Brier ↓ | Holm-adjusted p vs ridge |
+|---|---:|---:|---:|---:|---:|
+| Constant non-up | 52.52% | 50.00% | — | — | — |
+| Ridge | 55.04% | 54.01% | 1.0031 | 0.22128 | — |
+| Chronos-T5 Tiny | 46.64% | 46.23% | 1.0520 | 0.22421 | 0.0445 |
+| PatchTST | 46.22% | 45.78% | 1.0374 | 0.22407 | 0.0833 |
+| Compact fusion | 52.94% | 50.44% | 1.0069 | 0.22299 | 1.0000 |
+| Full TFT | 52.52% | 50.00% | 1.0096 | 0.22287 | 1.0000 |
+
+**Ridge had the smallest error.** The paired absolute-error comparison with Chronos favored ridge by 0.0489 percentage points. Treat inference as exploratory given previous research on these dates. The constant profit-rate Brier score was 0.22350. The nominal 80% intervals covered 83.19% of outcomes for compact fusion and 84.87% for TFT. Coverage measures where the return landed, not whether it made money.
+
+### Historical virtual outcomes
+
+The diagnostic rule enters only above a forecast of 0.40 log percentage points. Each rule starts with ₹15,000. Fees are estimated, and actual fill quality is unknown.
+
+| Rule | Wins / trades | Win rate | Net ₹ | ₹ per trade | Profit factor | Drawdown | Double-cost net ₹ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Long whenever affordable | 43 / 125 | 34.40% | −6,321.30 | −50.57 | 0.356 | 42.17% | −6,310.70 |
+| Chronos | 4 / 9 | 44.44% | −111.69 | −12.41 | 0.807 | 3.38% | −460.18 |
+| PatchTST | 0 / 5 | 0% | −890.03 | −178.01 | 0 | 5.93% | −1,084.97 |
+| Ridge, compact fusion and TFT, each | 0 / 0 | — | 0 | — | — | 0% | 0 |
+
+Higher costs reduced affordable always-long trades from 125 to 75, changing the dates traded. The stricter 80% probability screen produced zero trades across all five predictors. The highest calibrated estimate was 40.26%. Keep the models offline. The next useful test is a frozen rule on genuinely later dates, with independent price and liquidity checks.
 
 ## Stock ranking with open-source models
 
@@ -287,6 +339,7 @@ The repository includes the original code and notebooks, experiment versions, mo
 | [v16 delivery and expiry](v16_2026-12-30_Delivery_and_expiry/) | Daily classifiers and expiry checks |
 | [v17 net value](v17_net_value/) | Probability calibration, net value, downside and local report |
 | [v18 stock ranking](v18_rank/) | LightGBM LambdaRank and Extra Trees walk-forward evaluation |
+| [v19 sequence study](v19_sequence/) | Chronos, PatchTST, temporal fusion, statistical inference |
 | [05_Trained_Models/](05_Trained_Models/) | Original trained model checkpoints |
 | [data/](data/) | Source inventory, original hashes, and mapping of archive members |
 

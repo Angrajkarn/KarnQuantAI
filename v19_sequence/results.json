@@ -1,0 +1,409 @@
+{
+  "calibration": 498,
+  "sessions": 238,
+  "start": "2026-01-01",
+  "end": "2026-12-21",
+  "non_up": 0.5252100840336135,
+  "brier_constant": 0.22350398522983966,
+  "always_long": [
+    {
+      "trades": 125,
+      "wins": 43,
+      "win_rate": 0.344,
+      "net": -6321.3,
+      "expectancy": -50.57038560000007,
+      "profit_factor": 0.3560726387105219,
+      "drawdown": 0.42170017806835847,
+      "es95_loss": 0.024304457069566254,
+      "mean_daily_inr_ci": [
+        -39.9730960294118,
+        -11.3917267331933
+      ],
+      "daily_hac": {
+        "mean": -26.56007647058827,
+        "se": 7.608810596072553,
+        "p_two_sided": 0.0004817565668628984
+      }
+    },
+    {
+      "trades": 75,
+      "wins": 17,
+      "win_rate": 0.22666666666666666,
+      "net": -6310.7,
+      "expectancy": -84.14273066666672,
+      "profit_factor": 0.18863967323341718,
+      "drawdown": 0.42071365333333355,
+      "es95_loss": 0.026333824606227255,
+      "mean_daily_inr_ci": [
+        -41.46913165966385,
+        -13.33425184873952
+      ],
+      "daily_hac": {
+        "mean": -26.51556638655464,
+        "se": 7.5462800705964215,
+        "p_two_sided": 0.000441867048897101
+      }
+    }
+  ],
+  "fusion_interval_coverage": 0.8319327731092437,
+  "pinball": {
+    "low": 0.24657408992441185,
+    "fusion": 0.5034305743868108,
+    "high": 0.2531719225081546
+  },
+  "tft_interval_coverage": 0.8487394957983193,
+  "tft_crossings": 0,
+  "tft_pinball": {
+    "tft_low": 0.2434669879727816,
+    "tft": 0.5048174524404869,
+    "tft_high": 0.25536904599554955
+  },
+  "models": {
+    "ridge": {
+      "directional": 0.5504201680672269,
+      "balanced": 0.540141592920354,
+      "mae_pct": 1.0031325117064158,
+      "brier": 0.22128317682434534,
+      "peak_probability": 0.40256793916970235,
+      "paper": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      },
+      "stress": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      },
+      "screen": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      }
+    },
+    "chronos": {
+      "directional": 0.46638655462184875,
+      "balanced": 0.4622654867256637,
+      "mae_pct": 1.0519945872962362,
+      "brier": 0.22421454796406307,
+      "peak_probability": 0.33632574040634944,
+      "paper": {
+        "trades": 9,
+        "wins": 4,
+        "win_rate": 0.4444444444444444,
+        "net": -111.69,
+        "expectancy": -12.410266666666823,
+        "profit_factor": 0.8072898397567212,
+        "drawdown": 0.03380618808262581,
+        "es95_loss": 0.0031717167112190643,
+        "mean_daily_inr_ci": [
+          -4.181135294117652,
+          3.6082106617646965
+        ],
+        "daily_hac": {
+          "mean": -0.46929579831933377,
+          "se": 1.891499800269869,
+          "p_two_sided": 0.8040510235802333
+        }
+      },
+      "stress": {
+        "trades": 9,
+        "wins": 3,
+        "win_rate": 0.3333333333333333,
+        "net": -460.18,
+        "expectancy": -51.131644444444596,
+        "profit_factor": 0.41809601606421504,
+        "drawdown": 0.04676765489707835,
+        "es95_loss": 0.004392962085014113,
+        "mean_daily_inr_ci": [
+          -6.388828277310926,
+          1.6083833823529232
+        ],
+        "daily_hac": {
+          "mean": -1.9335495798319384,
+          "se": 1.9800196923251678,
+          "p_two_sided": 0.3288016511883978
+        }
+      },
+      "screen": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      }
+    },
+    "patch": {
+      "directional": 0.46218487394957986,
+      "balanced": 0.4578407079646018,
+      "mae_pct": 1.0373948635655168,
+      "brier": 0.22407074676856994,
+      "peak_probability": 0.3269653850290851,
+      "paper": {
+        "trades": 5,
+        "wins": 0,
+        "win_rate": 0.0,
+        "net": -890.03,
+        "expectancy": -178.00693999999993,
+        "profit_factor": 0.0,
+        "drawdown": 0.059335646666666686,
+        "es95_loss": 0.005057054843659355,
+        "mean_daily_inr_ci": [
+          -8.16222930672269,
+          -0.546127731092437
+        ],
+        "daily_hac": {
+          "mean": -3.7396415966386543,
+          "se": 2.122335377255474,
+          "p_two_sided": 0.07806239867683648
+        }
+      },
+      "stress": {
+        "trades": 5,
+        "wins": 0,
+        "win_rate": 0.0,
+        "net": -1084.97,
+        "expectancy": -216.9938799999999,
+        "profit_factor": 0.0,
+        "drawdown": 0.07233129333333332,
+        "es95_loss": 0.006200501800776452,
+        "mean_daily_inr_ci": [
+          -9.828111239495794,
+          -0.7099025210084033
+        ],
+        "daily_hac": {
+          "mean": -4.558694957983192,
+          "se": 2.5959486151602444,
+          "p_two_sided": 0.07907465002226632
+        }
+      },
+      "screen": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      }
+    },
+    "fusion": {
+      "directional": 0.5294117647058824,
+      "balanced": 0.504424778761062,
+      "mae_pct": 1.0068611487736217,
+      "brier": 0.22298874703437274,
+      "peak_probability": 0.3256851610277604,
+      "paper": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      },
+      "stress": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      },
+      "screen": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      }
+    },
+    "tft": {
+      "directional": 0.5252100840336135,
+      "balanced": 0.5,
+      "mae_pct": 1.0096349048809738,
+      "brier": 0.2228686993246485,
+      "peak_probability": 0.36971375523791583,
+      "paper": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      },
+      "stress": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      },
+      "screen": {
+        "trades": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "profit_factor": null,
+        "drawdown": 0.0,
+        "es95_loss": -0.0,
+        "mean_daily_inr_ci": [
+          0.0,
+          0.0
+        ],
+        "daily_hac": {
+          "mean": 0.0,
+          "se": 0.0,
+          "p_two_sided": null
+        }
+      }
+    }
+  },
+  "mae_vs_ridge": {
+    "chronos": {
+      "mean": 0.0488620755898204,
+      "se": 0.019246779405003193,
+      "p_two_sided": 0.011126061496944516,
+      "holm_p": 0.044504245987778066
+    },
+    "patch": {
+      "mean": 0.034262351859100995,
+      "se": 0.015570637864955257,
+      "p_two_sided": 0.02777524876645087,
+      "holm_p": 0.0833257462993526
+    },
+    "fusion": {
+      "mean": 0.0037286370672061334,
+      "se": 0.010597378860941082,
+      "p_two_sided": 0.7249543456143019,
+      "holm_p": 1.0
+    },
+    "tft": {
+      "mean": 0.006502393174558076,
+      "se": 0.010435671902737946,
+      "p_two_sided": 0.5332234685316601,
+      "holm_p": 1.0
+    }
+  }
+}
