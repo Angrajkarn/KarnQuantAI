@@ -1,10 +1,10 @@
 # KarnQuantAI
 
-Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capital only** · 30 December 2026
+Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capital only** · 31 December 2026
 
 **Can yesterday's market information identify a profitable trade after costs?** The latest daily experiment chose to abstain on every date under the 80% screen. The minute-level Transformer also failed to establish an advantage over a simple baseline. No model is approved for live execution.
 
-[v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
+[v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
 ## System map
 
@@ -34,6 +34,26 @@ flowchart TD
 - **v2 and v8** learn ordered patterns directly from numeric sequences. Both predict a binary direction. A higher close can still lose money after costs.
 - **v16 and v17** study equity delivery and trading activity. v17 separately estimates direction, profitable-trade probability, expected rupees and downside. It does not consume Transformer scores.
 - **Forward evidence** requires a timestamped decision recorded before the outcome, followed by independent checks of price and liquidity. Historical scores never enter that ledger.
+
+## Quantitative research
+
+[Eight studies and methods](v20_quant/README.md) · [Equity results](v20_quant/equity_results.json) · [Options results](v20_quant/options_results.json) · [Prospective rule](v20_quant/protocol.json)
+
+**Cash outperformed both historical portfolios.** Minimum variance lost ₹4,086.26 across 48 simulated baskets. Its after-cost win rate was 6.25%, drawdown 27.24% and double-cost net −₹7,507.51. The target remains unmet. No forward fills were credited.
+
+```mermaid
+flowchart TD
+    A[Verified daily bars] --> B[GARCH, EWMA and filtered regimes]
+    B --> C[Conformal bands and calibration]
+    A --> D[Pairs and stability checks]
+    A --> E[Shrinkage and portfolio constraints]
+    E --> F[Fee stress and factor attribution]
+    G[NIFTY calls and futures] --> H[Volatility surface and Greek attribution]
+    I[Frozen INFY rule] --> J[Timestamped paper journal]
+    J --> K[Independent review required]
+```
+
+EWMA had the lowest variance loss. The regime model classified every test session as high volatility. No pair passed all stability checks. The example NIFTY call exceeded the virtual budget. The INFY journal is a separate proposed experiment for 2027.
 
 ## Sequence model benchmark
 
@@ -340,6 +360,7 @@ The repository includes the original code and notebooks, experiment versions, mo
 | [v17 net value](v17_net_value/) | Probability calibration, net value, downside and local report |
 | [v18 stock ranking](v18_rank/) | LightGBM LambdaRank and Extra Trees walk-forward evaluation |
 | [v19 sequence study](v19_sequence/) | Chronos, PatchTST, temporal fusion, statistical inference |
+| [v20 quantitative studies](v20_quant/) | Risk, spreads, attribution, portfolios, options and validation |
 | [05_Trained_Models/](05_Trained_Models/) | Original trained model checkpoints |
 | [data/](data/) | Source inventory, original hashes, and mapping of archive members |
 

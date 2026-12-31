@@ -1,0 +1,15 @@
+{
+  "version": "INFY-20-v1",
+  "registered_ist": "2026-12-31",
+  "start": "2027-01-01",
+  "symbol": "INFY",
+  "window": 20,
+  "minimum_profitable_sessions": 16,
+  "virtual_capital": 15000,
+  "notional": 10000,
+  "fixed_fee": 20,
+  "per_side_fraction": 0.001,
+  "hypothesis": "A high trailing frequency of profitable intraday sessions persists for one session. The historical fraction is not a calibrated probability.",
+  "cluster": "One decision per NSE session. Serial dependence and independent execution still require external review.",
+  "stop": "Do not retune or promote using interim outcomes. No live orders."
+}

@@ -1,0 +1,171 @@
+{
+  "sessions": 1478,
+  "risk": {
+    "hmm_iterations": 293,
+    "qlike": {
+      "rolling": 1.968616897374333,
+      "ewma": 1.9104058629530518,
+      "garch": 1.9347022813198897,
+      "hmm": 2.0754715468189877
+    },
+    "garch": [
+      0.3895209730319853,
+      0.08689768624051004,
+      0.6234157918694399
+    ],
+    "persistence": 0.7103134781099499,
+    "state_variances": [
+      0.2216853235783315,
+      1.6554310427839798
+    ],
+    "filtered_high_days": 238,
+    "kalman_beta_range": [
+      0.11070620902040261,
+      0.6181612497664406
+    ],
+    "all": {
+      "days": 238,
+      "coverage": 0.8571428571428571,
+      "mean_width_pct": 4.7833985153000995,
+      "bins": [
+        {
+          "n": 238,
+          "predicted": 0.4683365442009843,
+          "observed": 0.40336134453781514
+        }
+      ]
+    },
+    "high": {
+      "days": 238,
+      "coverage": 0.8571428571428571,
+      "mean_width_pct": 4.7833985153000995,
+      "bins": [
+        {
+          "n": 238,
+          "predicted": 0.4683365442009843,
+          "observed": 0.40336134453781514
+        }
+      ]
+    },
+    "low": {
+      "days": 0
+    },
+    "rolling50_min_coverage": 0.78,
+    "below80_windows": 8
+  },
+  "pairs": {
+    "INFY-TCS": {
+      "beta": 0.8683924177167981,
+      "large_moves": 0,
+      "eg_p": 0.4407662640268173,
+      "adf_diagnostic": 0.21847556778921667,
+      "cusum_p": 1.0957224035949032e-82,
+      "half_life": 70.6418035709616,
+      "holm_p": 0.8815325280536346
+    },
+    "SBIN-ICICIBANK": {
+      "beta": 1.0954332363486579,
+      "large_moves": 0,
+      "eg_p": 0.004577501257917338,
+      "adf_diagnostic": 0.0008480947820130137,
+      "cusum_p": 9.810880803468285e-13,
+      "half_life": 18.993179121782337,
+      "holm_p": 0.013732503773752014
+    },
+    "ONGC-GAIL": {
+      "beta": 0.8163753056372267,
+      "large_moves": 1,
+      "eg_p": 0.5705573797738857,
+      "adf_diagnostic": 0.31958406614367485,
+      "cusum_p": 5.407428486368429e-164,
+      "half_life": 129.48808875088076,
+      "holm_p": 0.8815325280536346
+    }
+  },
+  "basket": {
+    "cash": [
+      {
+        "days": 238,
+        "trades": 0,
+        "net": 0.0,
+        "win_rate": null,
+        "expectancy": null,
+        "profit_factor": null,
+        "max_drawdown": 0.0,
+        "alpha_bp": 0.0,
+        "alpha_se_bp": 0.0,
+        "market_beta": 0.0,
+        "bank_excess_beta": 0.0
+      },
+      {
+        "days": 238,
+        "trades": 0,
+        "net": 0.0,
+        "win_rate": null,
+        "expectancy": null,
+        "profit_factor": null,
+        "max_drawdown": 0.0,
+        "alpha_bp": 0.0,
+        "alpha_se_bp": 0.0,
+        "market_beta": 0.0,
+        "bank_excess_beta": 0.0
+      }
+    ],
+    "equal": [
+      {
+        "days": 238,
+        "trades": 48,
+        "net": -4096.93,
+        "win_rate": 0.08333333333333333,
+        "expectancy": -85.35272229166651,
+        "profit_factor": 0.03189142325219991,
+        "max_drawdown": 0.2731287113333325,
+        "alpha_bp": -12.264362527638912,
+        "alpha_se_bp": 1.585478988478101,
+        "market_beta": 0.031417657569718954,
+        "bank_excess_beta": -0.011599719470155699
+      },
+      {
+        "days": 238,
+        "trades": 48,
+        "net": -7519.9,
+        "win_rate": 0.0,
+        "expectancy": -156.66450541666654,
+        "profit_factor": 0.0,
+        "max_drawdown": 0.501326417333333,
+        "alpha_bp": -27.71171706001911,
+        "alpha_se_bp": 2.3534471116450337,
+        "market_beta": 0.035177007555622836,
+        "bank_excess_beta": -0.021346051012463663
+      }
+    ],
+    "minimum": [
+      {
+        "days": 238,
+        "trades": 48,
+        "net": -4086.26,
+        "win_rate": 0.0625,
+        "expectancy": -85.13040812499985,
+        "profit_factor": 0.030304928249911947,
+        "max_drawdown": 0.2724173059999999,
+        "alpha_bp": -12.220602853760402,
+        "alpha_se_bp": 1.572641804505886,
+        "market_beta": 0.03148408167896935,
+        "bank_excess_beta": -0.011760224949662527
+      },
+      {
+        "days": 238,
+        "trades": 48,
+        "net": -7507.51,
+        "win_rate": 0.0,
+        "expectancy": -156.4064591666665,
+        "profit_factor": 0.0,
+        "max_drawdown": 0.5005006693333324,
+        "alpha_bp": -27.679129882768102,
+        "alpha_se_bp": 2.365940237915617,
+        "market_beta": 0.033782969141948976,
+        "bank_excess_beta": -0.0220138958633344
+      }
+    ]
+  }
+}

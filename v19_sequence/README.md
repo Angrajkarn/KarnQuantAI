@@ -77,7 +77,9 @@ Apply Holm's step-down adjustment across four two-sided tests. Sort p-values, mu
 
 [Statistics code](stats.py) also draws 2,000 circular bootstrap series from five-session blocks and reports 2.5th and 97.5th percentiles of mean daily rupees. This resamples realized P&L rather than retraining or replaying cash constraints. Treat intervals based on a handful of trades as unstable. Overlapping 32-session inputs may induce dependence beyond five days.
 
-## Further quantitative research, not implemented here
+## Further quantitative research
+
+All eight topics now have [v20 implementations and findings](../v20_quant/README.md). The table below retains the original research questions. [Risk and pairs](../v20_quant/risk.py), [attribution and allocation](../v20_quant/equity.py), [options](../v20_quant/options.py) and the [forward journal](../v20_quant/forward.py) are separate experiments. Forward validation, independent fills and the missing market inputs remain outstanding.
 
 | Question | Candidate method | Test before use |
 |---|---|---|
