@@ -8,6 +8,12 @@ In [July 2025 research](v22_ev/results.json), the primary model lost ₹1,475.31
 
 [v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
+## Cross-sectional ranking experiment
+
+[v23 research and diagram](v23_rank/) · [Frozen comparison](v23_rank/protocol.md) · [Results](v23_rank/results.json)
+
+Across 54 later historical sessions, v23 improved average daily rank correlation from 0.0220 to 0.0837 and balanced accuracy from 50.00% to 53.34%. Its primary-only picks lost ₹1,320.49 versus ₹92.05 for v22. The EV gate selected no trades for either model. The default remains v22 pending independent evidence.
+
 ## System map
 
 The version folders are **separate experiments**. Follow one branch at a time. There is no hidden ensemble combining the index, options, daily and language models.

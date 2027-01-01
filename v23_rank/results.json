@@ -1,0 +1,325 @@
+{
+  "features": 27,
+  "stages": {
+    "v22": [
+      26101,
+      25287,
+      14466
+    ],
+    "v23": [
+      26101,
+      23421,
+      11415
+    ]
+  },
+  "pending": {
+    "as_of": "2027-01-01",
+    "eligible": 582,
+    "proposals": 0,
+    "selected": 0
+  },
+  "july_2025": {
+    "v22": {
+      "start": "2025-07-01",
+      "end": "2025-07-31",
+      "sessions": 23,
+      "candidates": 15410,
+      "matched": 15406,
+      "fo_rows": 4524,
+      "pcr_changes": 4524,
+      "proposals": 15188,
+      "up_rate": 0.4110736076853174,
+      "directional": 0.5886018434376217,
+      "balanced": 0.5000344156592624,
+      "recall": 0.9845255013421759,
+      "brier": 0.2112217930720722,
+      "mean_daily_ic": 0.013447729286644068,
+      "positive_ic_days": 13,
+      "gate_at_initial_cash": {
+        "no_variable_edge": 15160,
+        "below_one_share": 22,
+        "fees_or_margin": 10
+      },
+      "simulations": {
+        "primary": {
+          "1x": {
+            "selections": 22,
+            "trades": 22,
+            "ambiguous": 0,
+            "wins": 3,
+            "win_rate": 0.13636363636363635,
+            "net": -1475.31,
+            "expectancy": -67.05975755857393,
+            "drawdown": 0.1025387516783528,
+            "profit_factor": 0.11988824488306916
+          },
+          "2x": {
+            "selections": 22,
+            "trades": 22,
+            "ambiguous": 0,
+            "wins": 3,
+            "win_rate": 0.13636363636363635,
+            "net": -2128.69,
+            "expectancy": -96.75870569268628,
+            "drawdown": 0.14441313085253993,
+            "profit_factor": 0.0494420623252484
+          }
+        },
+        "ev": {
+          "1x": {
+            "selections": 0,
+            "trades": 0,
+            "ambiguous": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          },
+          "2x": {
+            "selections": 0,
+            "trades": 0,
+            "ambiguous": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          }
+        }
+      }
+    },
+    "v23": {
+      "start": "2025-07-01",
+      "end": "2025-07-31",
+      "sessions": 23,
+      "candidates": 15410,
+      "matched": 15406,
+      "fo_rows": 4524,
+      "pcr_changes": 4524,
+      "proposals": 13794,
+      "up_rate": 0.4110736076853174,
+      "directional": 0.5245358951058029,
+      "balanced": 0.5223689080563082,
+      "recall": 0.8973630191062687,
+      "brier": 0.2150256131357462,
+      "mean_daily_ic": 0.05888061297819498,
+      "positive_ic_days": 18,
+      "gate_at_initial_cash": {
+        "no_variable_edge": 13798
+      },
+      "simulations": {
+        "primary": {
+          "1x": {
+            "selections": 22,
+            "trades": 22,
+            "ambiguous": 0,
+            "wins": 4,
+            "win_rate": 0.18181818181818182,
+            "net": -1319.92,
+            "expectancy": -59.99633967357306,
+            "drawdown": 0.08799463152124043,
+            "profit_factor": 0.20953458492565746
+          },
+          "2x": {
+            "selections": 22,
+            "trades": 22,
+            "ambiguous": 0,
+            "wins": 4,
+            "win_rate": 0.18181818181818182,
+            "net": -2092.95,
+            "expectancy": -95.13403971415546,
+            "drawdown": 0.13952992491409488,
+            "profit_factor": 0.09208355277763965
+          }
+        },
+        "ev": {
+          "1x": {
+            "selections": 0,
+            "trades": 0,
+            "ambiguous": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          },
+          "2x": {
+            "selections": 0,
+            "trades": 0,
+            "ambiguous": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          }
+        }
+      }
+    },
+    "delta_ic": {
+      "mean": 0.04543288369155091,
+      "interval": [
+        0.021005097705530183,
+        0.06737708598758771
+      ]
+    }
+  },
+  "later": {
+    "v22": {
+      "start": "2026-10-15",
+      "end": "2027-01-01",
+      "sessions": 54,
+      "candidates": 39965,
+      "matched": 39950,
+      "fo_rows": 10197,
+      "pcr_changes": 9619,
+      "proposals": 38927,
+      "up_rate": 0.4452816020025031,
+      "directional": 0.5542428035043805,
+      "balanced": 0.5000204719660656,
+      "recall": 0.9756591151835404,
+      "brier": 0.2235807685589728,
+      "mean_daily_ic": 0.022007926619577994,
+      "positive_ic_days": 37,
+      "gate_at_initial_cash": {
+        "no_variable_edge": 38672,
+        "below_one_share": 158,
+        "fees_or_margin": 109
+      },
+      "simulations": {
+        "primary": {
+          "1x": {
+            "selections": 54,
+            "trades": 54,
+            "ambiguous": 1,
+            "wins": 23,
+            "win_rate": 0.42592592592592593,
+            "net": -92.05,
+            "expectancy": -1.7045585691190672,
+            "drawdown": 0.03686660592442659,
+            "profit_factor": 0.9624490720346592
+          },
+          "2x": {
+            "selections": 54,
+            "trades": 54,
+            "ambiguous": 1,
+            "wins": 22,
+            "win_rate": 0.4074074074074074,
+            "net": -1594.24,
+            "expectancy": -29.523045069132202,
+            "drawdown": 0.11754038226607588,
+            "profit_factor": 0.5088865866622366
+          }
+        },
+        "ev": {
+          "1x": {
+            "selections": 0,
+            "trades": 0,
+            "ambiguous": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          },
+          "2x": {
+            "selections": 0,
+            "trades": 0,
+            "ambiguous": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          }
+        }
+      }
+    },
+    "v23": {
+      "start": "2026-10-15",
+      "end": "2027-01-01",
+      "sessions": 54,
+      "candidates": 39965,
+      "matched": 39950,
+      "fo_rows": 10197,
+      "pcr_changes": 9619,
+      "proposals": 31542,
+      "up_rate": 0.4452816020025031,
+      "directional": 0.5451564455569462,
+      "balanced": 0.5334297376365034,
+      "recall": 0.8094890100623982,
+      "brier": 0.22926842172696132,
+      "mean_daily_ic": 0.08367597417005367,
+      "positive_ic_days": 44,
+      "gate_at_initial_cash": {
+        "no_variable_edge": 31286,
+        "below_one_share": 166,
+        "fees_or_margin": 101
+      },
+      "simulations": {
+        "primary": {
+          "1x": {
+            "selections": 47,
+            "trades": 47,
+            "ambiguous": 0,
+            "wins": 18,
+            "win_rate": 0.3829787234042553,
+            "net": -1320.49,
+            "expectancy": -28.09555895893606,
+            "drawdown": 0.10227595482989438,
+            "profit_factor": 0.5121708825800777
+          },
+          "2x": {
+            "selections": 47,
+            "trades": 47,
+            "ambiguous": 0,
+            "wins": 14,
+            "win_rate": 0.2978723404255319,
+            "net": -2842.57,
+            "expectancy": -60.4802996426499,
+            "drawdown": 0.19157946697227524,
+            "profit_factor": 0.21865177078816775
+          }
+        },
+        "ev": {
+          "1x": {
+            "selections": 0,
+            "trades": 0,
+            "ambiguous": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          },
+          "2x": {
+            "selections": 0,
+            "trades": 0,
+            "ambiguous": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          }
+        }
+      }
+    },
+    "delta_ic": {
+      "mean": 0.061668047550475696,
+      "interval": [
+        0.03577334157770343,
+        0.08964259854692688
+      ]
+    }
+  }
+}

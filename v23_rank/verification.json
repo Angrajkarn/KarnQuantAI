@@ -1,0 +1,10 @@
+{
+  "verified_files": 544,
+  "verified_bytes": 309754605,
+  "sessions": 230,
+  "matched_v3": 217,
+  "fo_symbol_sessions": 50242,
+  "pcr_available": 50242,
+  "fo_symbols": 286,
+  "baseline_reproduced": true
+}
