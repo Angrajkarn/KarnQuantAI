@@ -44,7 +44,7 @@ def fit(x,y):
         z['train_end']=str(x.index[train][-1].date())
         for name,model in models().items():
             file=Path(f'models/{i}-{name}.joblib')
-            if os.getenv('RESUME')=='1' and file.exists():model=joblib.load(file)
+            if os.getenv('RESUME')=='1':raise ValueError('Retrain with dynamic labels in a clean working copy')
             else:
                 model.fit(x.loc[train],y.win[train])
                 joblib.dump(model,file.with_suffix('.tmp'))

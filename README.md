@@ -2,7 +2,9 @@
 
 Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capital only** · 1 January 2027
 
-**Can yesterday's market information identify a profitable trade after costs?** The latest daily experiment chose to abstain on every date under the 80% screen. The minute-level Transformer also failed to establish an advantage over a simple baseline. No model is approved for live execution.
+**The default daily runner now uses [v22 meta-labeling and expected value](v22_ev/).** A direction model proposes longs. A second model estimates the chance of covering costs. Conditional payoff and downside estimates determine position size and whether to stay in cash. The 80% goal applies to realized paper results only.
+
+In [July 2025 research](v22_ev/results.json), the primary model lost ₹1,475.31 on 22 trades. The downside gate took zero trades, leaving its win rate unknown. No model is approved for live execution.
 
 [v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
@@ -343,7 +345,7 @@ Use the [v16 preparation steps](v16_2026-12-30_Delivery_and_expiry/README.md) fo
 
 ## Research priorities
 
-**Repeat the v18 ranking experiment prospectively on fresh dates.** Freeze the current rules as controls. Compare a daily cross-sectional ranker against turnover and predicted mean net, with a cash option. Measure daily rank correlation, actual top-choice net returns, abstention, tail losses and performance at doubled costs. Do not lower the 80% threshold after seeing May.
+**Evaluate v22 prospectively on fresh dates with v18 as a frozen control.** Freeze the current rules as controls. Compare a daily cross-sectional ranker against turnover and predicted mean net, with a cash option. Measure daily rank correlation, actual top-choice net returns, abstention, tail losses and performance at doubled costs. Keep the old threshold confined to the historical control.
 
 | Proposed study | Mechanism | Evidence needed before adoption |
 |---|---|---|
@@ -361,7 +363,7 @@ The repository includes the original code and notebooks, experiment versions, mo
 
 | Path | Purpose |
 | --- | --- |
-| [README-v1.md](README-v1.md), [run.py](run.py) | Original RELIANCE minute-bar research and runner |
+| [README-v1.md](README-v1.md), [run_legacy.py](run_legacy.py) | Original RELIANCE minute-bar research and runner |
 | [market.py](market.py), [train.py](train.py), [replay.py](replay.py) | Original data preparation, training and backtest |
 | [backend/](backend/), [frontend/](frontend/), [tests/](tests/) | Local research API, frontend and test suite |
 | [v2_MultiMarket/](v2_MultiMarket/) | Multi-market research, checkpoint models and read-only feed prototypes |
@@ -403,7 +405,7 @@ python -m pip install -r requirements.txt
 
 The original versions use pinned dependencies and locally restored datasets. See the corresponding version README, Protocol or Results file for exact expected inputs and steps. Before running anything that needs data, copy the required inputs from an authorized copy of the Drive project and verify them against the catalog. Some old scripts expect particular scratch paths or Drive mounts; adapt them in a separate working copy. Historical run outputs are preserved as evidence and should not be overwritten.
 
-For the original runner, restore the verified RELIANCE source as described in [README-v1.md](README-v1.md). The runner regenerates reports in the working copy. Use `python run.py` only after reading its source and confirming data availability and usage rights.
+For the original runner, restore the verified RELIANCE source as described in [README-v1.md](README-v1.md). The runner regenerates reports in the working copy. Use `python run_legacy.py` in a clean working copy only after reading its source and confirming data availability and usage rights.
 
 The static historical dashboard is [KarnQuantAI.html](KarnQuantAI.html). For local replay, see the original README. Broker-read prototypes require user-provided access and are optional, disabled without credentials, and are not needed for offline analysis. Do not commit access tokens or connect an order-execution API.
 

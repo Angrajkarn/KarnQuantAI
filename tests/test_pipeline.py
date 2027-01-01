@@ -28,6 +28,6 @@ class Checks(unittest.TestCase):
         with self.assertRaises(ValueError):clean(pd.concat([self.b,self.b]))
     def test_stop_first(self):
         m=pd.DataFrame(dict(open=100,high=102,low=98,close=101),index=pd.date_range('2025-01-02 09:15',periods=40,freq='min'))
-        self.assertEqual(outcomes(m,m.index[:1]).reason.iloc[0],'stop')
+        self.assertEqual(outcomes(m,m.index[:1],sigma=.002).reason.iloc[0],'stop')
     def test_source(self):
         self.assertEqual(digest('reliance.csv'),HASH)

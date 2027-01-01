@@ -15,7 +15,7 @@ def replay(df,mask,cost=.002,delay=False):
         if week!=t.isocalendar()[:2]:week=t.isocalendar()[:2];monday=cash
         risk=min(cash*.01,cash-.97*start,cash-.94*monday)
         if count>=4 or losses>=2 or risk<=0:continue
-        qty=int(min(cash/(r.entry*(1+cost)),risk/(r.entry*(.0065+cost))))
+        qty=int(min(cash/(r.entry*(1+cost)),risk/(r.entry*(r.stop_fraction+cost))))
         if qty<1:continue
         ret=r.delayed if delay else r.exit/r.entry-1
         gross=qty*r.entry*ret

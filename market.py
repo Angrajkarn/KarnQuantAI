@@ -48,22 +48,70 @@ def features(b):
            wk=roll(z['upper']-z['lower'],n,'mean'),weighted=c/(roll(c*b.volume,n,'sum')/roll(b.volume,n,'sum'))-1).items():
             z[key+str(n)]=v
     return pd.DataFrame(z,index=b.index)
-def outcomes(m,idx,delay=1):
-    # Signals indexed by bar start. Enter one minute after bar completes.
-    k=m.index.get_indexer(idx)+5+delay
-    if delay<0 or (k<5).any() or not (m.index[k+14].normalize()==idx.normalize()).all():raise ValueError('Invalid horizon')
-    entry=m.open.values[k]
-    price=m.close.values[k+14].copy()
-    age=np.full(len(k),15)
+
+
+def widths(sigma,horizon=15,k1=1.5,k2=1.):
+    """Volatility per bar in fractional units. Horizon in matching bars."""
+    s=np.asarray(sigma,dtype=float)
+    if (not isinstance(horizon,(int,np.integer)) or horizon<1 or
+            not np.isfinite([k1,k2]).all() or min(k1,k2)<=0 or
+            not np.isfinite(s).all() or (s<=0).any()):
+        raise ValueError('Invalid volatility, horizon or multiplier')
+    scale=s*np.sqrt(horizon)
+    if (scale*max(k1,k2)>=1).any():
+        raise ValueError('Barrier outside price domain')
+    return k1*scale,k2*scale
+
+
+def outcomes(m,idx,delay=1,horizon=15,k1=1.5,k2=1.,side=1,sigma=None):
+    """Five-minute signals. Completed minute returns only. Adverse touch first."""
+    if not m.index.is_unique or not m.index.is_monotonic_increasing or not idx.is_unique:
+        raise ValueError('Ambiguous time index')
+    pos=m.index.get_indexer(idx)
+    k=pos+5+delay
+    if (not isinstance(delay,int) or delay<0 or not isinstance(horizon,int) or horizon<1 or
+            (pos<0).any() or (k+horizon>len(m)).any()):
+        raise ValueError('Invalid horizon')
+    end=m.index[k+horizon-1]
+    if not ((end-idx==pd.Timedelta(minutes=4+delay+horizon)) &
+            (end.normalize()==idx.normalize())).all():
+        raise ValueError('Gap or overnight horizon')
+    if sigma is None:
+        r=np.log(m.close/m.open)
+        sigma=r.groupby(m.index.normalize()).transform(
+            lambda z:z.ewm(span=30,min_periods=5,adjust=False).std()).values[pos+4]
+    if isinstance(sigma,pd.Series):
+        sigma=sigma.reindex(idx).values
+    if isinstance(side,pd.Series):
+        side=side.reindex(idx).values
+    sign=np.broadcast_to(side,len(idx))
+    if not np.isin(sign,[-1,1]).all():
+        raise ValueError('Invalid direction')
+    up,dn=widths(np.broadcast_to(sigma,len(idx)),horizon,k1,k2)
+    entry=m.open.values[k].astype(float)
+    price=m.close.values[k+horizon-1].astype(float)
+    age=np.full(len(k),horizon)
     reason=np.full(len(k),'time',dtype='U8')
-    stop=entry*.9935
-    target=entry*1.015
-    for j in range(15):
-        hit=(m.low.values[k+j]<=stop)&(reason=='time')
-        price[hit]=np.minimum(stop,m.open.values[k+j])[hit]
+    stop=entry*(1-sign*dn)
+    target=entry*(1+sign*up)
+    for j in range(horizon):
+        o,h,l,c=[m[col].values[k+j] for col in ('open','high','low','close')]
+        if not ((l>0)&(l<=np.minimum(o,c))&(h>=np.maximum(o,c))&np.isfinite(h)).all():
+            raise ValueError('Invalid execution bar')
+        # Opening gaps resolve before ambiguous intrabar highs/lows.
+        hit=(sign*(o-stop)<=0)&(reason=='time')
+        price[hit]=o[hit]
         reason[hit]='stop'
-        win=(m.high.values[k+j]>=target)&(reason=='time')
+        win=(sign*(o-target)>=0)&(reason=='time')
         price[win]=target[win]
         reason[win]='target'
-        age[hit|win]=j+1
-    return pd.DataFrame(dict(entry=entry,exit=price,reason=reason,minutes=age,entered=m.index[k]),index=idx)
+        loss=(np.where(sign==1,l<=stop,h>=stop))&(reason=='time')
+        price[loss]=stop[loss]
+        reason[loss]='stop'
+        gain=np.where(sign==1,h>=target,l<=target)&(reason=='time')
+        price[gain]=target[gain]
+        reason[gain]='target'
+        age[hit|win|loss|gain]=j+1
+    return pd.DataFrame(dict(entry=entry,exit=price,reason=reason,minutes=age,
+        entered=m.index[k],stop_fraction=dn,target_fraction=up,side=sign,
+        gross_return=sign*(price/entry-1)),index=idx)

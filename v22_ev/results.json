@@ -1,0 +1,81 @@
+{
+  "gate_at_initial_cash": {
+    "no_variable_edge": 15160,
+    "below_one_share": 22,
+    "fees_or_margin": 10
+  },
+  "stages": [
+    26101,
+    25287,
+    14466
+  ],
+  "dates": 23,
+  "candidates": 15410,
+  "matched": 15406,
+  "directional": 0.5886018434376217,
+  "balanced": 0.5000344156592624,
+  "always_up": 0.4110736076853174,
+  "non_up": 0.5889263923146826,
+  "proposals": 15188,
+  "proposal_recall": 0.9845255013421759,
+  "meta_brier": 0.2112217930720722,
+  "constant_brier": 0.21285916980888298,
+  "tail_breach": 0.0388914983560357,
+  "simulations": {
+    "primary": [
+      {
+        "selections": 22,
+        "trades": 22,
+        "ambiguous": 0,
+        "wins": 3,
+        "win_rate": 0.13636363636363635,
+        "net": -1475.31,
+        "expectancy": -67.05975755857393,
+        "drawdown": 0.1025387516783528,
+        "profit_factor": 0.11988824488306916
+      },
+      {
+        "selections": 22,
+        "trades": 22,
+        "ambiguous": 0,
+        "wins": 3,
+        "win_rate": 0.13636363636363635,
+        "net": -2128.69,
+        "expectancy": -96.75870569268628,
+        "drawdown": 0.14441313085253993,
+        "profit_factor": 0.0494420623252484
+      }
+    ],
+    "ev": [
+      {
+        "selections": 0,
+        "trades": 0,
+        "ambiguous": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "drawdown": 0.0,
+        "profit_factor": null
+      },
+      {
+        "selections": 0,
+        "trades": 0,
+        "ambiguous": 0,
+        "wins": 0,
+        "win_rate": null,
+        "net": 0.0,
+        "expectancy": null,
+        "drawdown": 0.0,
+        "profit_factor": null
+      }
+    ]
+  },
+  "dry_run": {
+    "vintage": "fb6ddf37f01a2d2fac650f4e4afc11d904bf4b85d5164fba4513d9d0e77d7866",
+    "session": "2027-01-01 00:00:00",
+    "eligible": 439,
+    "proposals": 435,
+    "gate_passed": false
+  }
+}
