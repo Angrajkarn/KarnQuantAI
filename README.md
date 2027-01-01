@@ -8,6 +8,12 @@ In [July 2025 research](v22_ev/results.json), the primary model lost ₹1,475.31
 
 [v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
+## Purged walk-forward portfolio study
+
+[v24 design and diagram](v24_alpha/) · [Results](v24_alpha/results.json) · [Depth coverage](v24_alpha/flow.json)
+
+Three expanding folds combine LightGBM LambdaRank, a Temporal Fusion Transformer, filtered HMM market states, conformal intervals and cost-aware whole-share allocation. The top-ranked control lost ₹3,327.77 across 75 trades. The optimizer stayed in cash. Simultaneous interval coverage was 68.83% against an 80% target. Unmapped depth tokens remain separate. V22 stays the default.
+
 ## Cross-sectional ranking experiment
 
 [v23 research and diagram](v23_rank/) · [Frozen comparison](v23_rank/protocol.md) · [Results](v23_rank/results.json)

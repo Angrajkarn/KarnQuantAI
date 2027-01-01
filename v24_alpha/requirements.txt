@@ -1,0 +1,6 @@
+-r ../v19_sequence/requirements.txt
+lightgbm==4.6.0
+hmmlearn==0.3.3
+scipy==1.17.0
+joblib==1.5.3
+orjson==3.13.0

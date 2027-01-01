@@ -1,0 +1,362 @@
+{
+  "0": {
+    "calibration": {
+      "complete_dates": 19,
+      "radius": 0.029867412050833764,
+      "offset": {
+        "1.0": -0.0037111612017454165,
+        "2.0": -0.004898336947054818,
+        "3.0": -0.001117811076578284,
+        "4.0": -0.006771959767624765,
+        "5.0": 0.005575616152462893
+      }
+    },
+    "metrics": {
+      "days": 23,
+      "ranked": 15410,
+      "ic": -0.047981823603079,
+      "shortlist": 115,
+      "matched": 115,
+      "directional": 0.6260869565217392,
+      "balanced": 0.5,
+      "always_nonpositive": 0.6260869565217392,
+      "positive_predictions": 0,
+      "interval_coverage": 0.9391304347826087,
+      "complete_days": 23,
+      "simultaneous_coverage": 0.7391304347826086,
+      "simulations": {
+        "rank_only": {
+          "1x": {
+            "selected": 22,
+            "trades": 22,
+            "active_days": 22,
+            "wins": 4,
+            "win_rate": 0.18181818181818182,
+            "net": -928.99,
+            "expectancy": -42.226604345242976,
+            "drawdown": 0.06822874505262788,
+            "profit_factor": 0.2671749783436023
+          },
+          "2x": {
+            "selected": 22,
+            "trades": 22,
+            "active_days": 22,
+            "wins": 3,
+            "win_rate": 0.13636363636363635,
+            "net": -1492.68,
+            "expectancy": -67.84910168824999,
+            "drawdown": 0.1041057420979673,
+            "profit_factor": 0.1375249535232768
+          }
+        },
+        "optimized": {
+          "1x": {
+            "selected": 0,
+            "trades": 0,
+            "active_days": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          },
+          "2x": {
+            "selected": 0,
+            "trades": 0,
+            "active_days": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          }
+        }
+      }
+    }
+  },
+  "1": {
+    "calibration": {
+      "complete_dates": 20,
+      "radius": 0.03094628689115276,
+      "offset": {
+        "1.0": -0.005943824544834173,
+        "2.0": 0.0020776022665877627,
+        "3.0": -0.009904634868135993,
+        "4.0": -0.006275838744015372,
+        "5.0": -0.010505332158600389
+      }
+    },
+    "metrics": {
+      "days": 31,
+      "ranked": 23268,
+      "ic": -0.083847169045626,
+      "shortlist": 155,
+      "matched": 155,
+      "directional": 0.6516129032258065,
+      "balanced": 0.5,
+      "always_nonpositive": 0.6516129032258065,
+      "positive_predictions": 0,
+      "interval_coverage": 0.9548387096774194,
+      "complete_days": 31,
+      "simultaneous_coverage": 0.8064516129032258,
+      "simulations": {
+        "rank_only": {
+          "1x": {
+            "selected": 31,
+            "trades": 31,
+            "active_days": 31,
+            "wins": 6,
+            "win_rate": 0.1935483870967742,
+            "net": -1676.23,
+            "expectancy": -54.07189348342607,
+            "drawdown": 0.11174857986574727,
+            "profit_factor": 0.1905944114484801
+          },
+          "2x": {
+            "selected": 31,
+            "trades": 31,
+            "active_days": 31,
+            "wins": 4,
+            "win_rate": 0.12903225806451613,
+            "net": -2469.78,
+            "expectancy": -79.67048045144348,
+            "drawdown": 0.16465232626631676,
+            "profit_factor": 0.09227790663524019
+          }
+        },
+        "optimized": {
+          "1x": {
+            "selected": 0,
+            "trades": 0,
+            "active_days": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          },
+          "2x": {
+            "selected": 0,
+            "trades": 0,
+            "active_days": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          }
+        }
+      }
+    }
+  },
+  "2": {
+    "calibration": {
+      "complete_dates": 20,
+      "radius": 0.02436315873991815,
+      "offset": {
+        "1.0": -0.0008387085934005837,
+        "2.0": -0.014282022985268369,
+        "3.0": -0.0027613012339037946,
+        "4.0": -0.0077654037086467755,
+        "5.0": -0.003468207878060016
+      }
+    },
+    "metrics": {
+      "days": 23,
+      "ranked": 16697,
+      "ic": -0.049078893661475324,
+      "shortlist": 115,
+      "matched": 115,
+      "directional": 0.6086956521739131,
+      "balanced": 0.5,
+      "always_nonpositive": 0.6086956521739131,
+      "positive_predictions": 0,
+      "interval_coverage": 0.8695652173913043,
+      "complete_days": 23,
+      "simultaneous_coverage": 0.4782608695652174,
+      "simulations": {
+        "rank_only": {
+          "1x": {
+            "selected": 22,
+            "trades": 22,
+            "active_days": 22,
+            "wins": 5,
+            "win_rate": 0.22727272727272727,
+            "net": -788.66,
+            "expectancy": -35.848377553119825,
+            "drawdown": 0.06176464112026381,
+            "profit_factor": 0.4564391130734861
+          },
+          "2x": {
+            "selected": 22,
+            "trades": 22,
+            "active_days": 22,
+            "wins": 5,
+            "win_rate": 0.22727272727272727,
+            "net": -1339.76,
+            "expectancy": -60.89824101970651,
+            "drawdown": 0.08931742016223587,
+            "profit_factor": 0.27648559585974813
+          }
+        },
+        "optimized": {
+          "1x": {
+            "selected": 0,
+            "trades": 0,
+            "active_days": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          },
+          "2x": {
+            "selected": 0,
+            "trades": 0,
+            "active_days": 0,
+            "wins": 0,
+            "win_rate": null,
+            "net": 0.0,
+            "expectancy": null,
+            "drawdown": 0.0,
+            "profit_factor": null
+          }
+        }
+      }
+    }
+  },
+  "pending_positions": 0,
+  "later": {
+    "days": 54,
+    "ranked": 39965,
+    "ic": -0.06903845915978403,
+    "shortlist": 270,
+    "matched": 270,
+    "directional": 0.6333333333333333,
+    "balanced": 0.5,
+    "always_nonpositive": 0.6333333333333333,
+    "positive_predictions": 0,
+    "interval_coverage": 0.9185185185185185,
+    "complete_days": 54,
+    "simultaneous_coverage": 0.6666666666666666,
+    "simulations": {
+      "rank_only": {
+        "1x": {
+          "selected": 53,
+          "trades": 53,
+          "active_days": 53,
+          "wins": 11,
+          "win_rate": 0.20754716981132076,
+          "net": -2413.31,
+          "expectancy": -45.53412948235982,
+          "drawdown": 0.1608872575043384,
+          "profit_factor": 0.28573766434479764
+        },
+        "2x": {
+          "selected": 53,
+          "trades": 53,
+          "active_days": 53,
+          "wins": 9,
+          "win_rate": 0.16981132075471697,
+          "net": -3727.08,
+          "expectancy": -70.3221994816212,
+          "drawdown": 0.24847177150172828,
+          "profit_factor": 0.14511959463835344
+        }
+      },
+      "optimized": {
+        "1x": {
+          "selected": 0,
+          "trades": 0,
+          "active_days": 0,
+          "wins": 0,
+          "win_rate": null,
+          "net": 0.0,
+          "expectancy": null,
+          "drawdown": 0.0,
+          "profit_factor": null
+        },
+        "2x": {
+          "selected": 0,
+          "trades": 0,
+          "active_days": 0,
+          "wins": 0,
+          "win_rate": null,
+          "net": 0.0,
+          "expectancy": null,
+          "drawdown": 0.0,
+          "profit_factor": null
+        }
+      }
+    }
+  },
+  "all": {
+    "days": 77,
+    "ranked": 55375,
+    "ic": -0.0627488147727163,
+    "shortlist": 385,
+    "matched": 385,
+    "directional": 0.6311688311688312,
+    "balanced": 0.5,
+    "always_nonpositive": 0.6311688311688312,
+    "positive_predictions": 0,
+    "interval_coverage": 0.9246753246753247,
+    "complete_days": 77,
+    "simultaneous_coverage": 0.6883116883116883,
+    "simulations": {
+      "rank_only": {
+        "1x": {
+          "selected": 75,
+          "trades": 75,
+          "active_days": 75,
+          "wins": 15,
+          "win_rate": 0.2,
+          "net": -3327.77,
+          "expectancy": -44.37029580384532,
+          "drawdown": 0.22185147901922708,
+          "profit_factor": 0.26097177319866227
+        },
+        "2x": {
+          "selected": 74,
+          "trades": 74,
+          "active_days": 74,
+          "wins": 12,
+          "win_rate": 0.16216216216216217,
+          "net": -4982.6,
+          "expectancy": -67.33239338746519,
+          "drawdown": 0.3321731407114956,
+          "profit_factor": 0.1265680452517252
+        }
+      },
+      "optimized": {
+        "1x": {
+          "selected": 0,
+          "trades": 0,
+          "active_days": 0,
+          "wins": 0,
+          "win_rate": null,
+          "net": 0.0,
+          "expectancy": null,
+          "drawdown": 0.0,
+          "profit_factor": null
+        },
+        "2x": {
+          "selected": 0,
+          "trades": 0,
+          "active_days": 0,
+          "wins": 0,
+          "win_rate": null,
+          "net": 0.0,
+          "expectancy": null,
+          "drawdown": 0.0,
+          "profit_factor": null
+        }
+      }
+    }
+  }
+}

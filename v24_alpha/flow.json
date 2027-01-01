@@ -1,0 +1,29 @@
+[
+  {
+    "day": "2026-10-08",
+    "sha256": "6222ffd40263df04f0d85fb934f835c45f3093dbd7af5fc7c56b9ddffbb83331",
+    "tokens": 120,
+    "minutes_by_token": 44959,
+    "read": 2589484,
+    "accepted": 2580024,
+    "transitions": 2574042
+  },
+  {
+    "day": "2026-11-19",
+    "sha256": "283efbd87b5e02e9106b26c4613594639a1b8b745b3ce3884da7ef4998a74afe",
+    "tokens": 120,
+    "minutes_by_token": 45000,
+    "read": 2654248,
+    "accepted": 2635614,
+    "transitions": 2633145
+  },
+  {
+    "day": "2026-12-17",
+    "sha256": "f2df3c87dd50b8bb7f117e272beb13308a53972317f27a0788bef8318febacf3",
+    "tokens": 120,
+    "minutes_by_token": 45000,
+    "read": 2658664,
+    "accepted": 2634114,
+    "transitions": 2631726
+  }
+]
