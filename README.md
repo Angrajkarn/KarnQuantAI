@@ -1,10 +1,10 @@
 # KarnQuantAI
 
-Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capital only** · 31 December 2026
+Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capital only** · 1 January 2027
 
 **Can yesterday's market information identify a profitable trade after costs?** The latest daily experiment chose to abstain on every date under the 80% screen. The minute-level Transformer also failed to establish an advantage over a simple baseline. No model is approved for live execution.
 
-[v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
+[v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
 ## System map
 
@@ -34,6 +34,23 @@ flowchart TD
 - **v2 and v8** learn ordered patterns directly from numeric sequences. Both predict a binary direction. A higher close can still lose money after costs.
 - **v16 and v17** study equity delivery and trading activity. v17 separately estimates direction, profitable-trade probability, expected rupees and downside. It does not consume Transformer scores.
 - **Forward evidence** requires a timestamped decision recorded before the outcome, followed by independent checks of price and liquidity. Historical scores never enter that ledger.
+
+## Cross-sectional factor store
+
+[v21 methods and usage](v21_factors/) · [Coverage](v21_factors/coverage.csv) · [Measured correlations](v21_factors/correlation.csv)
+
+The first shared snapshot matched 500 current constituents, including all NIFTY 50 and 100 members. It contains 497 stock residuals, 498 delivery z-scores, 223 futures and PCR changes, 221 skew estimates and 52 IV term spreads. The intraday overlay has fixture tests only. Historical membership remains unavailable. This is a feature dataset with no new strategy performance claim.
+
+```mermaid
+flowchart LR
+    A[Observed constituents and sectors] --> D[Versioned end-of-day panel]
+    B[Cash, delivery, NIFTY and VIX] --> D
+    C[Matched futures and options] --> D
+    D --> E[Select vintage available by decision]
+    F[Completed bars and volume buckets] --> G[Intraday overlay]
+    E --> G
+    G --> H[One row per security and cutoff]
+```
 
 ## Quantitative research
 
@@ -361,6 +378,7 @@ The repository includes the original code and notebooks, experiment versions, mo
 | [v18 stock ranking](v18_rank/) | LightGBM LambdaRank and Extra Trees walk-forward evaluation |
 | [v19 sequence study](v19_sequence/) | Chronos, PatchTST, temporal fusion, statistical inference |
 | [v20 quantitative studies](v20_quant/) | Risk, spreads, attribution, portfolios, options and validation |
+| [v21 factor store](v21_factors/) | Shared time-aware NIFTY panel and intraday adapter |
 | [05_Trained_Models/](05_Trained_Models/) | Original trained model checkpoints |
 | [data/](data/) | Source inventory, original hashes, and mapping of archive members |
 
