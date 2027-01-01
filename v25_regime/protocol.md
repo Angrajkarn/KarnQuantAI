@@ -1,0 +1,9 @@
+# v25 frozen research plan
+
+Primary hypothesis: allowing the slopes of the daily stock model to vary between stressed, advancing and mixed markets improves mean daily Spearman correlation with next open-to-close returns versus a pooled ridge regression. Secondary outcomes include net performance, direction, coverage, top-minus-bottom decile returns, and stability by regime. Keep all results regardless of sign.
+
+Use v23 liquid EQ data, engineered without hindsight membership. Exclude derivatives from this test so the exact forward inputs are 21 consecutive full cash/delivery and index reports. Eight cross-sectional percentiles use equal session weights. Use trailing India VIX percentile at least 0.8 to mark stress. Otherwise use positive breadth and positive NIFTY return to mark advancing dates. All others are mixed. Fit each local ridge only after 12 dates, shrinking its weight to n/(n+30) against a pooled ridge. No grid search. Separate targets are next-session open-to-close return and gross barrier payoff. Use v24 training cutoffs and the same 77 retrospective test sessions. Leave intervening dates out of fitting. Use paired five-day block bootstrap within blocks.
+
+Compare the top estimated gross return per rule against holding cash and a net EV screen requiring estimated gross barrier payoff above costs and 5 bp. At most one long, ₹15,000 initial virtual cash, ₹10,000 notional limit and 1% estimated loss budget. Compare doubled fees. Never replace an unresolved selection.
+
+Freeze separate model weights on all resolved rows available through 1 January 2027 before reporting test results. Record one prospective paper journal per session with a timestamp, hashes and a mandatory cash choice if no candidate clears costs. Also record the ungated control. Count only later observed fills, never historical replays or abstentions, toward forward validation. No live trading.

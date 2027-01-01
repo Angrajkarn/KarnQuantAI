@@ -8,6 +8,12 @@ In [July 2025 research](v22_ev/results.json), the primary model lost ₹1,475.31
 
 [v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
+## Frozen regime comparison and forward paper journal
+
+[v25 model, results and diagram](v25_regime/) · [Protocol](v25_regime/protocol.md) · [Forward evaluation](v25_regime/forward.py)
+
+The regime model did not reliably improve daily ranking over a single pooled model. Its ungated picks lost ₹2,908.67 across 77 historical sessions. Its EV screen stayed in cash. The frozen next-session series began on 1 January 2027 and is tracked separately.
+
 ## Purged walk-forward portfolio study
 
 [v24 design and diagram](v24_alpha/) · [Results](v24_alpha/results.json) · [Depth coverage](v24_alpha/flow.json)

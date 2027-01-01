@@ -1,0 +1,383 @@
+{
+  "all": {
+    "rows": 55375,
+    "metrics": {
+      "matched": 55356,
+      "days": 77,
+      "always_nonpositive": 0.5642387455741021,
+      "pooled": {
+        "directional": 0.5048052604957005,
+        "balanced": 0.5085956487957469,
+        "daily_ic": 0.04860370910924347,
+        "spread_bp": 19.632306661756623,
+        "positive_ic": 59
+      },
+      "regime": {
+        "directional": 0.5094118072115037,
+        "balanced": 0.49369010421437926,
+        "daily_ic": 0.04786013536595573,
+        "spread_bp": 22.13671122516951,
+        "positive_ic": 60
+      }
+    },
+    "paired_ic": {
+      "change": -0.0007435737432877343,
+      "interval": [
+        -0.005290180913902608,
+        0.0038260038019597804
+      ]
+    },
+    "paper": {
+      "pooled_1x": {
+        "trades": 77,
+        "wins": 20,
+        "net": -3022.85,
+        "unresolved": 0,
+        "cash_days": 0,
+        "unaffordable": 0,
+        "drawdown": 0.2023077199418416,
+        "win_rate": 0.2597402597402597,
+        "expectancy": -39.25782532663017,
+        "profit_factor": 0.3112106265762547,
+        "by_regime": {
+          "advance": {
+            "trades": 19,
+            "net": -1154.28
+          },
+          "mixed": {
+            "trades": 43,
+            "net": -1680.38
+          },
+          "stress": {
+            "trades": 15,
+            "net": -188.2
+          }
+        }
+      },
+      "pooled_2x": {
+        "trades": 77,
+        "wins": 13,
+        "net": -4907.25,
+        "unresolved": 0,
+        "cash_days": 0,
+        "unaffordable": 0,
+        "drawdown": 0.32714972888094607,
+        "win_rate": 0.16883116883116883,
+        "expectancy": -63.73046666511937,
+        "profit_factor": 0.13740252503371914,
+        "by_regime": {
+          "advance": {
+            "trades": 19,
+            "net": -1622.51
+          },
+          "mixed": {
+            "trades": 43,
+            "net": -2791.65
+          },
+          "stress": {
+            "trades": 15,
+            "net": -493.08
+          }
+        }
+      },
+      "regime_1x": {
+        "trades": 77,
+        "wins": 19,
+        "net": -2908.67,
+        "unresolved": 0,
+        "cash_days": 0,
+        "unaffordable": 0,
+        "drawdown": 0.1939110057930068,
+        "win_rate": 0.24675324675324675,
+        "expectancy": -37.77487125837793,
+        "profit_factor": 0.28708266078751543,
+        "by_regime": {
+          "advance": {
+            "trades": 19,
+            "net": -1075.22
+          },
+          "mixed": {
+            "trades": 43,
+            "net": -1353.79
+          },
+          "stress": {
+            "trades": 15,
+            "net": -479.65
+          }
+        }
+      },
+      "regime_2x": {
+        "trades": 77,
+        "wins": 10,
+        "net": -4946.46,
+        "unresolved": 0,
+        "cash_days": 0,
+        "unaffordable": 0,
+        "drawdown": 0.32976400191471333,
+        "win_rate": 0.12987012987012986,
+        "expectancy": -64.23974063273637,
+        "profit_factor": 0.11312795110044252,
+        "by_regime": {
+          "advance": {
+            "trades": 19,
+            "net": -1533.1
+          },
+          "mixed": {
+            "trades": 43,
+            "net": -2609.82
+          },
+          "stress": {
+            "trades": 15,
+            "net": -803.55
+          }
+        }
+      },
+      "ev_1x": {
+        "trades": 0,
+        "wins": 0,
+        "net": 0.0,
+        "unresolved": 0,
+        "cash_days": 77,
+        "unaffordable": 0,
+        "drawdown": 0.0,
+        "win_rate": null,
+        "expectancy": null,
+        "profit_factor": null,
+        "by_regime": {}
+      },
+      "ev_2x": {
+        "trades": 0,
+        "wins": 0,
+        "net": 0.0,
+        "unresolved": 0,
+        "cash_days": 77,
+        "unaffordable": 0,
+        "drawdown": 0.0,
+        "win_rate": null,
+        "expectancy": null,
+        "profit_factor": null,
+        "by_regime": {}
+      }
+    }
+  },
+  "later": {
+    "rows": 39965,
+    "metrics": {
+      "matched": 39950,
+      "days": 54,
+      "always_nonpositive": 0.5547183979974969,
+      "pooled": {
+        "directional": 0.5164705882352941,
+        "balanced": 0.5132905003134668,
+        "daily_ic": 0.05852849654662932,
+        "spread_bp": 27.254344430545846,
+        "positive_ic": 43
+      },
+      "regime": {
+        "directional": 0.49449311639549437,
+        "balanced": 0.4865994576371073,
+        "daily_ic": 0.05609011726805791,
+        "spread_bp": 28.568226031015165,
+        "positive_ic": 43
+      }
+    },
+    "paired_ic": {
+      "change": -0.0024383792785714013,
+      "interval": [
+        -0.008595374988896648,
+        0.003897481660133104
+      ]
+    },
+    "paper": {
+      "pooled_1x": {
+        "trades": 54,
+        "wins": 13,
+        "net": -2319.67,
+        "unresolved": 0,
+        "cash_days": 0,
+        "unaffordable": 0,
+        "drawdown": 0.1546448052665793,
+        "win_rate": 0.24074074074074073,
+        "expectancy": -42.956890351827816,
+        "profit_factor": 0.27168595774574916,
+        "by_regime": {
+          "advance": {
+            "trades": 15,
+            "net": -1182.08
+          },
+          "mixed": {
+            "trades": 24,
+            "net": -934.44
+          },
+          "stress": {
+            "trades": 15,
+            "net": -203.15
+          }
+        }
+      },
+      "pooled_2x": {
+        "trades": 54,
+        "wins": 9,
+        "net": -3780.98,
+        "unresolved": 0,
+        "cash_days": 0,
+        "unaffordable": 0,
+        "drawdown": 0.25206538081849095,
+        "win_rate": 0.16666666666666666,
+        "expectancy": -70.01816133846967,
+        "profit_factor": 0.11509927283334807,
+        "by_regime": {
+          "advance": {
+            "trades": 15,
+            "net": -1590.4
+          },
+          "mixed": {
+            "trades": 24,
+            "net": -1598.93
+          },
+          "stress": {
+            "trades": 15,
+            "net": -591.65
+          }
+        }
+      },
+      "regime_1x": {
+        "trades": 54,
+        "wins": 11,
+        "net": -2449.64,
+        "unresolved": 0,
+        "cash_days": 0,
+        "unaffordable": 0,
+        "drawdown": 0.16330902277511306,
+        "win_rate": 0.2037037037037037,
+        "expectancy": -45.36361743753144,
+        "profit_factor": 0.18935386679613767,
+        "by_regime": {
+          "advance": {
+            "trades": 15,
+            "net": -1151.34
+          },
+          "mixed": {
+            "trades": 24,
+            "net": -812.11
+          },
+          "stress": {
+            "trades": 15,
+            "net": -486.18
+          }
+        }
+      },
+      "regime_2x": {
+        "trades": 54,
+        "wins": 5,
+        "net": -3988.95,
+        "unresolved": 0,
+        "cash_days": 0,
+        "unaffordable": 0,
+        "drawdown": 0.26592977389923234,
+        "win_rate": 0.09259259259259259,
+        "expectancy": -73.86938163867559,
+        "profit_factor": 0.06974955415995929,
+        "by_regime": {
+          "advance": {
+            "trades": 15,
+            "net": -1577.04
+          },
+          "mixed": {
+            "trades": 24,
+            "net": -1551.68
+          },
+          "stress": {
+            "trades": 15,
+            "net": -860.23
+          }
+        }
+      },
+      "ev_1x": {
+        "trades": 0,
+        "wins": 0,
+        "net": 0.0,
+        "unresolved": 0,
+        "cash_days": 54,
+        "unaffordable": 0,
+        "drawdown": 0.0,
+        "win_rate": null,
+        "expectancy": null,
+        "profit_factor": null,
+        "by_regime": {}
+      },
+      "ev_2x": {
+        "trades": 0,
+        "wins": 0,
+        "net": 0.0,
+        "unresolved": 0,
+        "cash_days": 54,
+        "unaffordable": 0,
+        "drawdown": 0.0,
+        "win_rate": null,
+        "expectancy": null,
+        "profit_factor": null,
+        "by_regime": {}
+      }
+    }
+  },
+  "by_state": {
+    "advance": {
+      "matched": 13912,
+      "days": 19,
+      "always_nonpositive": 0.6025733179988499,
+      "pooled": {
+        "directional": 0.5027314548591144,
+        "balanced": 0.4990183843414249,
+        "daily_ic": 0.05883248488162517,
+        "spread_bp": 17.27295852601181,
+        "positive_ic": 15
+      },
+      "regime": {
+        "directional": 0.47282921219091434,
+        "balanced": 0.48947698736690476,
+        "daily_ic": 0.06586056914523272,
+        "spread_bp": 24.6763932397448,
+        "positive_ic": 16
+      }
+    },
+    "mixed": {
+      "matched": 30400,
+      "days": 43,
+      "always_nonpositive": 0.5512828947368421,
+      "pooled": {
+        "directional": 0.5050986842105263,
+        "balanced": 0.5067418321281714,
+        "daily_ic": 0.04413443690427818,
+        "spread_bp": 16.158565193299648,
+        "positive_ic": 33
+      },
+      "regime": {
+        "directional": 0.5444736842105263,
+        "balanced": 0.5010460522424703,
+        "daily_ic": 0.04207685247637547,
+        "spread_bp": 17.433474134646662,
+        "positive_ic": 33
+      }
+    },
+    "stress": {
+      "matched": 11044,
+      "days": 15,
+      "always_nonpositive": 0.5516117348786671,
+      "pooled": {
+        "directional": 0.5066099239406012,
+        "balanced": 0.5194821037044266,
+        "daily_ic": 0.04845917345179383,
+        "spread_bp": 32.57887317661004,
+        "positive_ic": 11
+      },
+      "regime": {
+        "directional": 0.458982252806954,
+        "balanced": 0.5056538170242603,
+        "daily_ic": 0.04163833019566831,
+        "spread_bp": 32.40239366620629,
+        "positive_ic": 11
+      }
+    }
+  }
+}
