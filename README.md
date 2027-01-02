@@ -1,12 +1,18 @@
 # KarnQuantAI
 
-Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capital only** · 1 January 2027
+Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capital only** · 2 January 2027
 
 **The default daily runner now uses [v22 meta-labeling and expected value](v22_ev/).** A direction model proposes longs. A second model estimates the chance of covering costs. Conditional payoff and downside estimates determine position size and whether to stay in cash. The 80% goal applies to realized paper results only.
 
 In [July 2025 research](v22_ev/results.json), the primary model lost ₹1,475.31 on 22 trades. The downside gate took zero trades, leaving its win rate unknown. No model is approved for live execution.
 
 [v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
+
+## Paper execution audit
+
+[v27 engineering prompt](v27_execution/PROMPT.md) · [Design and runbook](v27_execution/) · [Results](v27_execution/results.json)
+
+All 1,232 saved v26 control decisions reconciled. The ensemble's only gated historical trade earned ₹124.33 under the reference fill assumption, ₹7.91 with a stricter target rule and lost ₹37.73 under combined stress. The stricter risk rule rejected it. The separate depth simulator has only been tested on synthetic books.
 
 ## Optional open-source ensemble
 

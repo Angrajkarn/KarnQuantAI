@@ -1,0 +1,12 @@
+# V27 engineering brief · 2 January 2027
+
+Act as the engineer responsible for a reproducible, offline Indian equity paper-execution service in KarnQuantAI. Determine whether the saved v26 decisions survive stricter assumptions without retraining, optimizing thresholds or altering the frozen v25 series. Limit every separate simulation to ₹15,000 starting cash, whole shares and no leverage. Spend nothing. Include no broker, credentials or order endpoint.
+
+## Deliverables and acceptance criteria
+
+1. Build a typed Python package with an offline CLI and documented inputs. Separate signals, execution, fee accounting, risk controls and audit output. Maintain the existing default runner.
+2. Verify source hashes, chronological signal and settlement sessions, unique decisions, symbol and previous close, bar integrity, available cash and dates. Fail closed when identity or execution evidence is missing. Distinguish research-only symbol joins from strict dated instrument records. Include tradability, lot, tick and price-band checks in strict mode.
+3. Reproduce all v26 benchmark ledgers before interpreting scenarios. Use immutable v26 signals and costs for the control. Compare adverse execution costs, target penetration, no target fills, doubled costs and both possible orders of ambiguous barrier touches. Mark all assumptions explicitly. Isolate the 22 October 2026 CHOICEIN decision. Never infer queue priority or actual fills from daily highs.
+4. Add a separate timestamped quote simulation for spread, latency, depth, partial fills, stale data, impact and outstanding shares. Never join unmapped tokens. Use synthetic fixtures when evidence is unavailable. Provide configurable effective-dated fees without claiming verified broker rates.
+5. Report rejection reasons, exposure, gross and net P&L, cost breakdown, expectancy, profit factor, drawdown, coverage and stress. Preserve directional and balanced accuracy as separate upstream measures. Use deterministic artifacts, exclusive publication, integrity verification and machine-readable failures. Avoid publishing private raw data.
+6. Run regression, edge-case and failure-path tests. Document reproducible commands, scenario definitions, a deployment checklist, rollback and remaining evidence gaps. Publish tested code and aggregate results to the project repo and private evidence to its Drive folder. Do not claim production readiness without operational validation. No changes to live systems or scheduled jobs.

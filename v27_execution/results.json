@@ -1,0 +1,1434 @@
+{
+  "coverage": "EQ symbol/date/previous close only",
+  "reconciled": 1232,
+  "scenarios": {
+    "combined": {
+      "blend": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -37.72750000000019,
+          "exposure_days": 0.012987012987012988,
+          "fees": 74.18,
+          "friction": 8.55,
+          "gross": 45.0,
+          "max_drawdown": 0.002515166666666735,
+          "mean_entry_inr": 8523.0,
+          "net": -37.73,
+          "profit_factor": 0.0,
+          "reasons": {
+            "close": 1,
+            "no_signal": 76
+          },
+          "trades": 1,
+          "win_rate": 0.0,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -70.41393290363558,
+          "exposure_days": 0.922077922077922,
+          "fees": 4572.02,
+          "friction": 433.01,
+          "gross": 5.64,
+          "max_drawdown": 0.3383299178999293,
+          "mean_entry_inr": 6098.628732394366,
+          "net": -4999.39,
+          "profit_factor": 0.0893494447297479,
+          "reasons": {
+            "cash_limit": 6,
+            "close": 54,
+            "stop": 12,
+            "target": 5
+          },
+          "trades": 71,
+          "win_rate": 0.1267605633802817,
+          "wins": 9
+        }
+      },
+      "bolt": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -57.68154848277504,
+          "exposure_days": 1.0,
+          "fees": 3830.47,
+          "friction": 187.62,
+          "gross": -423.39,
+          "max_drawdown": 0.3011359177009656,
+          "mean_entry_inr": 2439.34987012987,
+          "net": -4441.48,
+          "profit_factor": 0.23939824904213025,
+          "reasons": {
+            "close": 45,
+            "stop": 20,
+            "target": 12
+          },
+          "trades": 77,
+          "win_rate": 0.2727272727272727,
+          "wins": 21
+        }
+      },
+      "catboost": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -91.32566291696627,
+          "exposure_days": 0.1038961038961039,
+          "fees": 635.08,
+          "friction": 78.77,
+          "gross": -16.76,
+          "max_drawdown": 0.05149815311933614,
+          "mean_entry_inr": 9847.14625,
+          "net": -730.61,
+          "profit_factor": 0.1348785881599738,
+          "reasons": {
+            "close": 3,
+            "no_signal": 69,
+            "stop": 3,
+            "target": 2
+          },
+          "trades": 8,
+          "win_rate": 0.25,
+          "wins": 2
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -78.70956246984812,
+          "exposure_days": 0.8571428571428571,
+          "fees": 4399.52,
+          "friction": 439.88,
+          "gross": -355.43,
+          "max_drawdown": 0.3463220748673317,
+          "mean_entry_inr": 6667.559242424241,
+          "net": -5194.83,
+          "profit_factor": 0.05233320821887474,
+          "reasons": {
+            "cash_limit": 11,
+            "close": 52,
+            "stop": 12,
+            "target": 2
+          },
+          "trades": 66,
+          "win_rate": 0.09090909090909091,
+          "wins": 6
+        }
+      },
+      "ridge25": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 1,
+          "days": 77,
+          "expectancy": -72.17736431381805,
+          "exposure_days": 0.948051948051948,
+          "fees": 4337.19,
+          "friction": 354.3,
+          "gross": -577.47,
+          "max_drawdown": 0.3512631729939145,
+          "mean_entry_inr": 4857.332191780822,
+          "net": -5268.95,
+          "profit_factor": 0.11282021336288604,
+          "reasons": {
+            "cash_limit": 4,
+            "close": 51,
+            "stop": 16,
+            "target": 6
+          },
+          "trades": 73,
+          "win_rate": 0.1506849315068493,
+          "wins": 11
+        }
+      }
+    },
+    "double": {
+      "blend": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": 87.12177240916948,
+          "exposure_days": 0.012987012987012988,
+          "fees": 74.42,
+          "friction": 0.0,
+          "gross": 161.54,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": 8523.0,
+          "net": 87.12,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 76,
+            "target": 1
+          },
+          "trades": 1,
+          "win_rate": 1.0,
+          "wins": 1
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -65.12777526512365,
+          "exposure_days": 1.0,
+          "fees": 5008.01,
+          "friction": 0.0,
+          "gross": -6.83,
+          "max_drawdown": 0.33786985392126245,
+          "mean_entry_inr": 6259.808571428571,
+          "net": -5014.84,
+          "profit_factor": 0.07740693856042795,
+          "reasons": {
+            "close": 52,
+            "stop": 17,
+            "target": 8
+          },
+          "trades": 77,
+          "win_rate": 0.1038961038961039,
+          "wins": 8
+        }
+      },
+      "bolt": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -53.36258785631517,
+          "exposure_days": 1.0,
+          "fees": 3784.01,
+          "friction": 0.0,
+          "gross": -324.91,
+          "max_drawdown": 0.2774752252227122,
+          "mean_entry_inr": 2287.840779220779,
+          "net": -4108.92,
+          "profit_factor": 0.24382211368678064,
+          "reasons": {
+            "close": 45,
+            "stop": 20,
+            "target": 12
+          },
+          "trades": 77,
+          "win_rate": 0.2597402597402597,
+          "wins": 20
+        }
+      },
+      "catboost": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -80.70011960403045,
+          "exposure_days": 0.1038961038961039,
+          "fees": 632.71,
+          "friction": 0.0,
+          "gross": -12.9,
+          "max_drawdown": 0.04648030855875129,
+          "mean_entry_inr": 9772.841250000001,
+          "net": -645.6,
+          "profit_factor": 0.17164138357420644,
+          "reasons": {
+            "close": 3,
+            "no_signal": 69,
+            "stop": 3,
+            "target": 2
+          },
+          "trades": 8,
+          "win_rate": 0.25,
+          "wins": 2
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -71.72869831627702,
+          "exposure_days": 0.935064935064935,
+          "fees": 4832.26,
+          "friction": 0.0,
+          "gross": -332.21,
+          "max_drawdown": 0.3442977519181294,
+          "mean_entry_inr": 6780.973472222222,
+          "net": -5164.47,
+          "profit_factor": 0.045569936491588706,
+          "reasons": {
+            "cash_limit": 5,
+            "close": 51,
+            "stop": 15,
+            "target": 6
+          },
+          "trades": 72,
+          "win_rate": 0.08333333333333333,
+          "wins": 6
+        }
+      },
+      "ridge25": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 1,
+          "days": 77,
+          "expectancy": -64.23974063273634,
+          "exposure_days": 1.0,
+          "fees": 4554.7,
+          "friction": 0.0,
+          "gross": -391.76,
+          "max_drawdown": 0.32976400191471333,
+          "mean_entry_inr": 4790.520129870129,
+          "net": -4946.46,
+          "profit_factor": 0.11312795110044237,
+          "reasons": {
+            "close": 51,
+            "stop": 20,
+            "target": 6
+          },
+          "trades": 77,
+          "win_rate": 0.12987012987012986,
+          "wins": 10
+        }
+      }
+    },
+    "friction_5bp": {
+      "blend": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": 115.72554083222018,
+          "exposure_days": 0.012987012987012988,
+          "fees": 37.21,
+          "friction": 8.6,
+          "gross": 161.54,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": 8523.0,
+          "net": 115.73,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 76,
+            "target": 1
+          },
+          "trades": 1,
+          "win_rate": 1.0,
+          "wins": 1
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -39.141518423627915,
+          "exposure_days": 1.0,
+          "fees": 2525.29,
+          "friction": 492.64,
+          "gross": 4.04,
+          "max_drawdown": 0.20742401131930477,
+          "mean_entry_inr": 6397.955064935064,
+          "net": -3013.9,
+          "profit_factor": 0.2043239601623604,
+          "reasons": {
+            "close": 52,
+            "stop": 17,
+            "target": 8
+          },
+          "trades": 77,
+          "win_rate": 0.16883116883116883,
+          "wins": 13
+        }
+      },
+      "bolt": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -32.80834728801116,
+          "exposure_days": 1.0,
+          "fees": 1915.24,
+          "friction": 187.62,
+          "gross": -423.39,
+          "max_drawdown": 0.1770182613870993,
+          "mean_entry_inr": 2439.34987012987,
+          "net": -2526.24,
+          "profit_factor": 0.43320678310859145,
+          "reasons": {
+            "close": 45,
+            "stop": 20,
+            "target": 12
+          },
+          "trades": 77,
+          "win_rate": 0.3116883116883117,
+          "wins": 24
+        }
+      },
+      "catboost": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -51.63346558655721,
+          "exposure_days": 0.1038961038961039,
+          "fees": 317.54,
+          "friction": 78.77,
+          "gross": -16.76,
+          "max_drawdown": 0.0329596030909185,
+          "mean_entry_inr": 9847.14625,
+          "net": -413.07,
+          "profit_factor": 0.319164098031634,
+          "reasons": {
+            "close": 3,
+            "no_signal": 69,
+            "stop": 3,
+            "target": 2
+          },
+          "trades": 8,
+          "win_rate": 0.25,
+          "wins": 2
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -46.11737255576059,
+          "exposure_days": 1.0,
+          "fees": 2639.02,
+          "friction": 549.51,
+          "gross": -362.51,
+          "max_drawdown": 0.23673584578623752,
+          "mean_entry_inr": 7138.81896103896,
+          "net": -3551.04,
+          "profit_factor": 0.11509662144684012,
+          "reasons": {
+            "close": 51,
+            "stop": 20,
+            "target": 6
+          },
+          "trades": 77,
+          "win_rate": 0.1038961038961039,
+          "wins": 8
+        }
+      },
+      "ridge25": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 1,
+          "days": 77,
+          "expectancy": -42.89117597161779,
+          "exposure_days": 1.0,
+          "fees": 2327.91,
+          "friction": 393.96,
+          "gross": -580.75,
+          "max_drawdown": 0.22017470332097033,
+          "mean_entry_inr": 5120.075844155844,
+          "net": -3302.62,
+          "profit_factor": 0.24693402077342141,
+          "reasons": {
+            "close": 51,
+            "stop": 20,
+            "target": 6
+          },
+          "trades": 77,
+          "win_rate": 0.24675324675324675,
+          "wins": 19
+        }
+      }
+    },
+    "no_target": {
+      "blend": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": 7.908999999999807,
+          "exposure_days": 0.012987012987012988,
+          "fees": 37.09,
+          "friction": 0.0,
+          "gross": 45.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": 8523.0,
+          "net": 7.91,
+          "profit_factor": null,
+          "reasons": {
+            "close": 1,
+            "no_signal": 76
+          },
+          "trades": 1,
+          "win_rate": 1.0,
+          "wins": 1
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -32.15675881935352,
+          "exposure_days": 1.0,
+          "fees": 2525.33,
+          "friction": 0.0,
+          "gross": 49.26,
+          "max_drawdown": 0.17423184527268154,
+          "mean_entry_inr": 6397.955064935064,
+          "net": -2476.07,
+          "profit_factor": 0.25679367243295387,
+          "reasons": {
+            "close": 60,
+            "stop": 17
+          },
+          "trades": 77,
+          "win_rate": 0.16883116883116883,
+          "wins": 13
+        }
+      },
+      "bolt": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -24.44340321166471,
+          "exposure_days": 1.0,
+          "fees": 1915.69,
+          "friction": 0.0,
+          "gross": 33.55,
+          "max_drawdown": 0.14066904497637833,
+          "mean_entry_inr": 2439.34987012987,
+          "net": -1882.14,
+          "profit_factor": 0.5672669272574601,
+          "reasons": {
+            "close": 57,
+            "stop": 20
+          },
+          "trades": 77,
+          "win_rate": 0.2987012987012987,
+          "wins": 23
+        }
+      },
+      "catboost": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -34.1746951118095,
+          "exposure_days": 0.1038961038961039,
+          "fees": 317.6,
+          "friction": 0.0,
+          "gross": 44.2,
+          "max_drawdown": 0.02563312140835028,
+          "mean_entry_inr": 9847.14625,
+          "net": -273.4,
+          "profit_factor": 0.5009209852512582,
+          "reasons": {
+            "close": 5,
+            "no_signal": 69,
+            "stop": 3
+          },
+          "trades": 8,
+          "win_rate": 0.25,
+          "wins": 2
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -38.28633816326976,
+          "exposure_days": 1.0,
+          "fees": 2639.07,
+          "friction": 0.0,
+          "gross": -308.98,
+          "max_drawdown": 0.1965365359047846,
+          "mean_entry_inr": 7138.81896103896,
+          "net": -2948.05,
+          "profit_factor": 0.15675382590083134,
+          "reasons": {
+            "close": 57,
+            "stop": 20
+          },
+          "trades": 77,
+          "win_rate": 0.1038961038961039,
+          "wins": 8
+        }
+      },
+      "ridge25": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -38.620717907541334,
+          "exposure_days": 1.0,
+          "fees": 2327.85,
+          "friction": 0.0,
+          "gross": -645.95,
+          "max_drawdown": 0.19825301859204536,
+          "mean_entry_inr": 5120.075844155844,
+          "net": -2973.8,
+          "profit_factor": 0.2711191717691472,
+          "reasons": {
+            "close": 57,
+            "stop": 20
+          },
+          "trades": 77,
+          "win_rate": 0.24675324675324675,
+          "wins": 19
+        }
+      }
+    },
+    "reference": {
+      "blend": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": 124.32930925527086,
+          "exposure_days": 0.012987012987012988,
+          "fees": 37.21,
+          "friction": 0.0,
+          "gross": 161.54,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": 8523.0,
+          "net": 124.33,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 76,
+            "target": 1
+          },
+          "trades": 1,
+          "win_rate": 1.0,
+          "wins": 1
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -32.74353714598821,
+          "exposure_days": 1.0,
+          "fees": 2525.29,
+          "friction": 0.0,
+          "gross": 4.04,
+          "max_drawdown": 0.17464449805506832,
+          "mean_entry_inr": 6397.955064935064,
+          "net": -2521.25,
+          "profit_factor": 0.2428122530620219,
+          "reasons": {
+            "close": 52,
+            "stop": 17,
+            "target": 8
+          },
+          "trades": 77,
+          "win_rate": 0.16883116883116883,
+          "wins": 13
+        }
+      },
+      "bolt": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -30.37174669062923,
+          "exposure_days": 1.0,
+          "fees": 1915.24,
+          "friction": 0.0,
+          "gross": -423.39,
+          "max_drawdown": 0.16507276961346595,
+          "mean_entry_inr": 2439.34987012987,
+          "net": -2338.62,
+          "profit_factor": 0.4591628918050292,
+          "reasons": {
+            "close": 45,
+            "stop": 20,
+            "target": 12
+          },
+          "trades": 77,
+          "win_rate": 0.3116883116883117,
+          "wins": 24
+        }
+      },
+      "catboost": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -41.787366921352685,
+          "exposure_days": 0.1038961038961039,
+          "fees": 317.54,
+          "friction": 0.0,
+          "gross": -16.76,
+          "max_drawdown": 0.028380411177270526,
+          "mean_entry_inr": 9847.14625,
+          "net": -334.3,
+          "profit_factor": 0.3897473600328894,
+          "reasons": {
+            "close": 3,
+            "no_signal": 69,
+            "stop": 3,
+            "target": 2
+          },
+          "trades": 8,
+          "win_rate": 0.25,
+          "wins": 2
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -38.98090758354118,
+          "exposure_days": 1.0,
+          "fees": 2639.02,
+          "friction": 0.0,
+          "gross": -362.51,
+          "max_drawdown": 0.20010199226217795,
+          "mean_entry_inr": 7138.81896103896,
+          "net": -3001.53,
+          "profit_factor": 0.14081532005951872,
+          "reasons": {
+            "close": 51,
+            "stop": 20,
+            "target": 6
+          },
+          "trades": 77,
+          "win_rate": 0.1038961038961039,
+          "wins": 8
+        }
+      },
+      "ridge25": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 1,
+          "days": 77,
+          "expectancy": -37.77487125837791,
+          "exposure_days": 1.0,
+          "fees": 2327.91,
+          "friction": 0.0,
+          "gross": -580.75,
+          "max_drawdown": 0.19391100579300624,
+          "mean_entry_inr": 5120.075844155844,
+          "net": -2908.67,
+          "profit_factor": 0.28708266078751543,
+          "reasons": {
+            "close": 51,
+            "stop": 20,
+            "target": 6
+          },
+          "trades": 77,
+          "win_rate": 0.24675324675324675,
+          "wins": 19
+        }
+      }
+    },
+    "strict_risk": {
+      "blend": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 76,
+            "risk_limit": 1
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -41.65695961367127,
+          "exposure_days": 0.8831168831168831,
+          "fees": 2266.79,
+          "friction": 453.39,
+          "gross": -112.49,
+          "max_drawdown": 0.19534243365999138,
+          "mean_entry_inr": 6668.372794117646,
+          "net": -2832.67,
+          "profit_factor": 0.15001181876584893,
+          "reasons": {
+            "close": 50,
+            "notional_limit": 1,
+            "risk_limit": 8,
+            "stop": 15,
+            "target": 3
+          },
+          "trades": 68,
+          "win_rate": 0.14705882352941177,
+          "wins": 10
+        }
+      },
+      "bolt": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -33.688979443710394,
+          "exposure_days": 0.8441558441558441,
+          "fees": 1600.42,
+          "friction": 150.21,
+          "gross": -439.16,
+          "max_drawdown": 0.1524831276674269,
+          "mean_entry_inr": 2314.2666153846158,
+          "net": -2189.78,
+          "profit_factor": 0.4005795785632193,
+          "reasons": {
+            "close": 39,
+            "risk_limit": 12,
+            "stop": 17,
+            "target": 9
+          },
+          "trades": 65,
+          "win_rate": 0.3076923076923077,
+          "wins": 20
+        }
+      },
+      "catboost": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -36.57430890543945,
+          "exposure_days": 0.05194805194805195,
+          "fees": 159.62,
+          "friction": 39.81,
+          "gross": 53.14,
+          "max_drawdown": 0.015274058607294694,
+          "mean_entry_inr": 9946.1,
+          "net": -146.3,
+          "profit_factor": 0.3650166799854646,
+          "reasons": {
+            "close": 2,
+            "no_signal": 69,
+            "risk_limit": 4,
+            "stop": 1,
+            "target": 1
+          },
+          "trades": 4,
+          "win_rate": 0.25,
+          "wins": 1
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -52.73557295735493,
+          "exposure_days": 0.7792207792207793,
+          "fees": 2137.28,
+          "friction": 468.64,
+          "gross": -558.22,
+          "max_drawdown": 0.2109422918294196,
+          "mean_entry_inr": 7815.297833333332,
+          "net": -3164.13,
+          "profit_factor": 0.044384408798272074,
+          "reasons": {
+            "close": 43,
+            "notional_limit": 2,
+            "risk_limit": 15,
+            "stop": 16,
+            "target": 1
+          },
+          "trades": 60,
+          "win_rate": 0.03333333333333333,
+          "wins": 2
+        }
+      },
+      "ridge25": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -42.04248277135895,
+          "exposure_days": 0.7012987012987013,
+          "fees": 1594.3,
+          "friction": 257.15,
+          "gross": -418.84,
+          "max_drawdown": 0.15135293797689175,
+          "mean_entry_inr": 4765.912222222222,
+          "net": -2270.29,
+          "profit_factor": 0.20154979004426907,
+          "reasons": {
+            "close": 36,
+            "risk_limit": 23,
+            "stop": 14,
+            "target": 4
+          },
+          "trades": 54,
+          "win_rate": 0.24074074074074073,
+          "wins": 13
+        }
+      }
+    },
+    "target_first": {
+      "blend": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": 124.32930925527086,
+          "exposure_days": 0.012987012987012988,
+          "fees": 37.21,
+          "friction": 0.0,
+          "gross": 161.54,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": 8523.0,
+          "net": 124.33,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 76,
+            "target": 1
+          },
+          "trades": 1,
+          "win_rate": 1.0,
+          "wins": 1
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -32.68158101775536,
+          "exposure_days": 1.0,
+          "fees": 2525.29,
+          "friction": 0.0,
+          "gross": 8.81,
+          "max_drawdown": 0.17432645659680635,
+          "mean_entry_inr": 6397.955064935064,
+          "net": -2516.48,
+          "profit_factor": 0.24316063491399667,
+          "reasons": {
+            "close": 52,
+            "stop": 15,
+            "target": 10
+          },
+          "trades": 77,
+          "win_rate": 0.16883116883116883,
+          "wins": 13
+        }
+      },
+      "bolt": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -30.37174669062923,
+          "exposure_days": 1.0,
+          "fees": 1915.24,
+          "friction": 0.0,
+          "gross": -423.39,
+          "max_drawdown": 0.16507276961346595,
+          "mean_entry_inr": 2439.34987012987,
+          "net": -2338.62,
+          "profit_factor": 0.4591628918050292,
+          "reasons": {
+            "close": 45,
+            "stop": 20,
+            "target": 12
+          },
+          "trades": 77,
+          "win_rate": 0.3116883116883117,
+          "wins": 24
+        }
+      },
+      "catboost": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -41.787366921352685,
+          "exposure_days": 0.1038961038961039,
+          "fees": 317.54,
+          "friction": 0.0,
+          "gross": -16.76,
+          "max_drawdown": 0.028380411177270526,
+          "mean_entry_inr": 9847.14625,
+          "net": -334.3,
+          "profit_factor": 0.3897473600328894,
+          "reasons": {
+            "close": 3,
+            "no_signal": 69,
+            "stop": 3,
+            "target": 2
+          },
+          "trades": 8,
+          "win_rate": 0.25,
+          "wins": 2
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -38.91895145530833,
+          "exposure_days": 1.0,
+          "fees": 2639.02,
+          "friction": 0.0,
+          "gross": -357.74,
+          "max_drawdown": 0.19978395080391598,
+          "mean_entry_inr": 7138.81896103896,
+          "net": -2996.76,
+          "profit_factor": 0.1410078783519978,
+          "reasons": {
+            "close": 51,
+            "stop": 18,
+            "target": 8
+          },
+          "trades": 77,
+          "win_rate": 0.1038961038961039,
+          "wins": 8
+        }
+      },
+      "ridge25": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 1,
+          "days": 77,
+          "expectancy": -34.129543495831776,
+          "exposure_days": 1.0,
+          "fees": 2328.19,
+          "friction": 0.0,
+          "gross": -299.78,
+          "max_drawdown": 0.18097344792840542,
+          "mean_entry_inr": 5120.075844155844,
+          "net": -2627.97,
+          "profit_factor": 0.33215363124174785,
+          "reasons": {
+            "close": 51,
+            "stop": 19,
+            "target": 7
+          },
+          "trades": 77,
+          "win_rate": 0.2597402597402597,
+          "wins": 20
+        }
+      }
+    },
+    "through_2bp": {
+      "blend": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": 7.908999999999807,
+          "exposure_days": 0.012987012987012988,
+          "fees": 37.09,
+          "friction": 0.0,
+          "gross": 45.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": 8523.0,
+          "net": 7.91,
+          "profit_factor": null,
+          "reasons": {
+            "close": 1,
+            "no_signal": 76
+          },
+          "trades": 1,
+          "win_rate": 1.0,
+          "wins": 1
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -32.767526206851876,
+          "exposure_days": 1.0,
+          "fees": 2525.29,
+          "friction": 0.0,
+          "gross": 2.19,
+          "max_drawdown": 0.17476764190083516,
+          "mean_entry_inr": 6397.955064935064,
+          "net": -2523.1,
+          "profit_factor": 0.2426776295316656,
+          "reasons": {
+            "close": 55,
+            "stop": 17,
+            "target": 5
+          },
+          "trades": 77,
+          "win_rate": 0.16883116883116883,
+          "wins": 13
+        }
+      },
+      "bolt": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -30.37174669062923,
+          "exposure_days": 1.0,
+          "fees": 1915.24,
+          "friction": 0.0,
+          "gross": -423.39,
+          "max_drawdown": 0.16507276961346595,
+          "mean_entry_inr": 2439.34987012987,
+          "net": -2338.62,
+          "profit_factor": 0.4591628918050292,
+          "reasons": {
+            "close": 45,
+            "stop": 20,
+            "target": 12
+          },
+          "trades": 77,
+          "win_rate": 0.3116883116883117,
+          "wins": 24
+        }
+      },
+      "catboost": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": -41.787366921352685,
+          "exposure_days": 0.1038961038961039,
+          "fees": 317.54,
+          "friction": 0.0,
+          "gross": -16.76,
+          "max_drawdown": 0.028380411177270526,
+          "mean_entry_inr": 9847.14625,
+          "net": -334.3,
+          "profit_factor": 0.3897473600328894,
+          "reasons": {
+            "close": 3,
+            "no_signal": 69,
+            "stop": 3,
+            "target": 2
+          },
+          "trades": 8,
+          "win_rate": 0.25,
+          "wins": 2
+        },
+        "regime": {
+          "ambiguous": 2,
+          "days": 77,
+          "expectancy": -39.01477076661707,
+          "exposure_days": 1.0,
+          "fees": 2639.01,
+          "friction": 0.0,
+          "gross": -365.12,
+          "max_drawdown": 0.20027582326863413,
+          "mean_entry_inr": 7138.81896103896,
+          "net": -3004.14,
+          "profit_factor": 0.14071029613723024,
+          "reasons": {
+            "close": 55,
+            "stop": 20,
+            "target": 2
+          },
+          "trades": 77,
+          "win_rate": 0.1038961038961039,
+          "wins": 8
+        }
+      },
+      "ridge25": {
+        "ev": {
+          "ambiguous": 0,
+          "days": 77,
+          "expectancy": null,
+          "exposure_days": 0.0,
+          "fees": 0.0,
+          "friction": 0.0,
+          "gross": 0.0,
+          "max_drawdown": 0.0,
+          "mean_entry_inr": null,
+          "net": 0.0,
+          "profit_factor": null,
+          "reasons": {
+            "no_signal": 77
+          },
+          "trades": 0,
+          "win_rate": null,
+          "wins": 0
+        },
+        "regime": {
+          "ambiguous": 1,
+          "days": 77,
+          "expectancy": -37.77487125837791,
+          "exposure_days": 1.0,
+          "fees": 2327.91,
+          "friction": 0.0,
+          "gross": -580.75,
+          "max_drawdown": 0.19391100579300624,
+          "mean_entry_inr": 5120.075844155844,
+          "net": -2908.67,
+          "profit_factor": 0.28708266078751543,
+          "reasons": {
+            "close": 51,
+            "stop": 20,
+            "target": 6
+          },
+          "trades": 77,
+          "win_rate": 0.24675324675324675,
+          "wins": 19
+        }
+      }
+    }
+  },
+  "upstream": {
+    "blend": {
+      "balanced": 0.5211964497964572,
+      "daily_ic": 0.029254761561699996,
+      "directional": 0.5345400679239829,
+      "positive_ic": 50,
+      "spread_bp": 8.483934745975295
+    },
+    "bolt": {
+      "balanced": 0.5094311409902694,
+      "daily_ic": -0.004492394270995154,
+      "directional": 0.5148132090468964,
+      "positive_ic": 39,
+      "spread_bp": -0.548757190713487
+    },
+    "catboost": {
+      "balanced": 0.528813982010095,
+      "daily_ic": 0.0381721600632232,
+      "directional": 0.5403027675410073,
+      "positive_ic": 56,
+      "spread_bp": 12.245074758667881
+    },
+    "ridge25": {
+      "balanced": 0.49369010421437926,
+      "daily_ic": 0.04786013536595573,
+      "directional": 0.5094118072115037,
+      "positive_ic": 60,
+      "spread_bp": 22.13671122516951
+    }
+  }
+}

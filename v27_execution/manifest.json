@@ -1,0 +1,99 @@
+{
+  "fees": [
+    {
+      "buy_bp": 10.0,
+      "end": "2027-01-01",
+      "fixed": 20.0,
+      "sell_bp": 10.0,
+      "start": "2025-01-01"
+    }
+  ],
+  "outputs": {
+    "events.csv": "9dffb90ba8aafbe9754863d48191fa603789a5df8e466f6e474008902910d389",
+    "pretrade.json": "561b5cd784f4efd261a44232cd04602fa71b0d8d4f6f036682bfefa98870a661",
+    "results.json": "a5e66a1fe733f6b875ad12afe9c60414cd0ea77f363f598913289aa5bbf7d6ba"
+  },
+  "reconciled": 1232,
+  "scenarios": [
+    {
+      "allow_target": true,
+      "friction_bp": 0.0,
+      "multiple": 1,
+      "name": "reference",
+      "penetration_bp": 0.0,
+      "risk_check": false,
+      "target_first": false
+    },
+    {
+      "allow_target": true,
+      "friction_bp": 0.0,
+      "multiple": 2,
+      "name": "double",
+      "penetration_bp": 0.0,
+      "risk_check": false,
+      "target_first": false
+    },
+    {
+      "allow_target": true,
+      "friction_bp": 0.0,
+      "multiple": 1,
+      "name": "target_first",
+      "penetration_bp": 0.0,
+      "risk_check": false,
+      "target_first": true
+    },
+    {
+      "allow_target": true,
+      "friction_bp": 0.0,
+      "multiple": 1,
+      "name": "through_2bp",
+      "penetration_bp": 2,
+      "risk_check": false,
+      "target_first": false
+    },
+    {
+      "allow_target": false,
+      "friction_bp": 0.0,
+      "multiple": 1,
+      "name": "no_target",
+      "penetration_bp": 0.0,
+      "risk_check": false,
+      "target_first": false
+    },
+    {
+      "allow_target": true,
+      "friction_bp": 5,
+      "multiple": 1,
+      "name": "friction_5bp",
+      "penetration_bp": 0.0,
+      "risk_check": false,
+      "target_first": false
+    },
+    {
+      "allow_target": true,
+      "friction_bp": 5,
+      "multiple": 1,
+      "name": "strict_risk",
+      "penetration_bp": 2,
+      "risk_check": true,
+      "target_first": false
+    },
+    {
+      "allow_target": true,
+      "friction_bp": 5,
+      "multiple": 2,
+      "name": "combined",
+      "penetration_bp": 2,
+      "risk_check": false,
+      "target_first": false
+    }
+  ],
+  "sources": {
+    "local_panel16.parquet": "95b1cf253c1b21634395ecd4bd34b8c3fb0c544d787daf0a42b2bf770c76bdbb",
+    "study26/ledger.csv": "76863ea1e7acac93b0cc3611c33fcf6ed9702d168d611883fabaf26820ab53db",
+    "study26/results.json": "f1f17af0213f18363379cfaaf9200ab9c4b5a9c2060157f6e9203fad1ddd0fea",
+    "study26/scores.parquet": "090d6d049a9798cda8ee8c1b27347793b8c581883c20647f8ad90988518aef2f",
+    "verified23/later.parquet": "2dde9f18e395170e50babe7bce44befaae56e5d826ee386fe74ac4c4353d8c61"
+  },
+  "version": 27
+}
