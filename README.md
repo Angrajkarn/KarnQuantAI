@@ -8,6 +8,12 @@ In [July 2025 research](v22_ev/results.json), the primary model lost ₹1,475.31
 
 [v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
+## Execution-aware sizing and forward check
+
+[v29 study and runbook](v29_paper/) · [Results](v29_paper/results.json) · [4 January commitment](v29_paper/commitment.sha256)
+
+Allowing for independent opening shocks reduced the historical loss from ₹605.77 to ₹502.27. The cost screen accepted zero baskets. The first prospective primary decision was cash. The independent outcome remains pending.
+
 ## Relative value and statistical arbitrage
 
 [v28 engineering prompt](v28_relative/PROMPT.md) · [Method and runbook](v28_relative/) · [Historical results](v28_relative/results.json)
