@@ -8,6 +8,12 @@ In [July 2025 research](v22_ev/results.json), the primary model lost ₹1,475.31
 
 [v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
+## Relative value and statistical arbitrage
+
+[v28 engineering prompt](v28_relative/PROMPT.md) · [Method and runbook](v28_relative/) · [Historical results](v28_relative/results.json)
+
+Over 65 test sessions neither pair cleared all statistical filters. The unfiltered Kalman control lost ₹605.77 across eight hypothetical baskets. The valuation module checked 92 matched futures and options observations. Closing marks alone cannot establish executable arbitrage.
+
 ## Paper execution audit
 
 [v27 engineering prompt](v27_execution/PROMPT.md) · [Design and runbook](v27_execution/) · [Results](v27_execution/results.json)

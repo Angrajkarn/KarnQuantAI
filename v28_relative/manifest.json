@@ -1,0 +1,13 @@
+{
+  "files": {
+    "ledger.csv": "e9f10472e42e1c121a5d7ebd2eca835706cc9efee71768bbe74d94dbe0498c0a",
+    "marks.csv": "b9a9fdc81bca613bcc0b29eec09c226aca8421a9ba05f2742927212781f7ccbd",
+    "results.json": "2b952b2b1a2638b30adcbc18846a3c4e2bdc908a1495af99ede641de44e2b739",
+    "signals.csv": "4686964f6109327fdd781fd0505e4b1d7a61a17a624960da510caccbe12f4743"
+  },
+  "inputs": {
+    "local_panel16.parquet": "95b1cf253c1b21634395ecd4bd34b8c3fb0c544d787daf0a42b2bf770c76bdbb",
+    "verified23/manifest.csv": "24c9b6f2072914307b4f6ae0a299dea09657dd1637694b463990e940c3db95b5"
+  },
+  "version": 28
+}

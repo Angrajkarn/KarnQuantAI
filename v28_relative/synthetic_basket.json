@@ -1,0 +1,11 @@
+{
+  "type": "basket", "currency": "INR",
+  "now": "2026-07-01T11:00:01+05:30", "known": "2026-07-01T08:00:00+05:30",
+  "holdings": {"SYNTH_A": 2, "SYNTH_B": 1},
+  "cash": 3, "liabilities": 1, "units": 10, "cost": 0.25,
+  "etf": {"symbol":"SYNTH_FUND","kind":"etf","bid":30,"ask":30.4,"observed":"2026-07-01T11:00:00+05:30","known":"2026-07-01T11:00:01+05:30"},
+  "quotes": {
+    "SYNTH_A":{"symbol":"SYNTH_A","kind":"spot","bid":99,"ask":101,"observed":"2026-07-01T11:00:00+05:30","known":"2026-07-01T11:00:01+05:30"},
+    "SYNTH_B":{"symbol":"SYNTH_B","kind":"spot","bid":99,"ask":101,"observed":"2026-07-01T11:00:00+05:30","known":"2026-07-01T11:00:01+05:30"}
+  }
+}

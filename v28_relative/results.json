@@ -1,0 +1,228 @@
+{
+  "cash_baseline_net": 0,
+  "days": 65,
+  "derivatives": {
+    "dates": 23,
+    "futures": 92,
+    "median_abs_carry_residual": 2.4589952634709107,
+    "median_abs_parity_residual": 0.4568511787924754,
+    "synthetic_pairs": 92
+  },
+  "end": "2025-07-31",
+  "execution_qualified": 0,
+  "signals": {
+    "HDFCBANK/ICICIBANK kalman": {
+      "always_positive": 0.49230769230769234,
+      "balanced": 0.5639204545454546,
+      "coverage90": 0.9230769230769231,
+      "directional": 0.5692307692307692,
+      "eligible": 0,
+      "holm_pass": 5,
+      "intraday_directional": 0.5384615384615384,
+      "n": 65,
+      "rank_one": 1,
+      "triggers": 7
+    },
+    "HDFCBANK/ICICIBANK static": {
+      "always_positive": 0.5076923076923077,
+      "balanced": 0.5260416666666666,
+      "coverage90": 0.9230769230769231,
+      "directional": 0.5230769230769231,
+      "eligible": 0,
+      "holm_pass": 5,
+      "intraday_directional": 0.6153846153846154,
+      "n": 65,
+      "rank_one": 1,
+      "triggers": 7
+    },
+    "TCS/INFY kalman": {
+      "always_positive": 0.36923076923076925,
+      "balanced": 0.49390243902439024,
+      "coverage90": 0.9076923076923077,
+      "directional": 0.49230769230769234,
+      "eligible": 0,
+      "holm_pass": 0,
+      "intraday_directional": 0.49230769230769234,
+      "n": 65,
+      "rank_one": 0,
+      "triggers": 18
+    },
+    "TCS/INFY static": {
+      "always_positive": 0.3384615384615385,
+      "balanced": 0.5264270613107822,
+      "coverage90": 0.9538461538461539,
+      "directional": 0.46153846153846156,
+      "eligible": 0,
+      "holm_pass": 0,
+      "intraday_directional": 0.4307692307692308,
+      "n": 65,
+      "rank_one": 0,
+      "triggers": 15
+    }
+  },
+  "start": "2025-05-02",
+  "tracks": {
+    "dollar_control_1x": {
+      "days": 65,
+      "drawdown": 0.07847880666666651,
+      "expectancy": -69.24600588235283,
+      "fees": 1101.08,
+      "gross": -76.1,
+      "net": -1177.18,
+      "profit_factor": 0.058760857257058874,
+      "status": {
+        "cash": 44,
+        "hypothetical": 17,
+        "sizing": 4
+      },
+      "trades": 17,
+      "win_rate": 0.17647058823529413,
+      "wins": 3
+    },
+    "dollar_control_2x": {
+      "days": 65,
+      "drawdown": 0.15188427999999987,
+      "expectancy": -134.0155411764705,
+      "fees": 2202.16,
+      "gross": -76.1,
+      "net": -2278.26,
+      "profit_factor": 0.0,
+      "status": {
+        "cash": 44,
+        "hypothetical": 17,
+        "sizing": 4
+      },
+      "trades": 17,
+      "win_rate": 0.0,
+      "wins": 0
+    },
+    "kalman_filtered_1x": {
+      "days": 65,
+      "drawdown": 0.0,
+      "expectancy": null,
+      "fees": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "profit_factor": null,
+      "status": {
+        "cash": 65
+      },
+      "trades": 0,
+      "win_rate": null,
+      "wins": 0
+    },
+    "kalman_filtered_2x": {
+      "days": 65,
+      "drawdown": 0.0,
+      "expectancy": null,
+      "fees": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "profit_factor": null,
+      "status": {
+        "cash": 65
+      },
+      "trades": 0,
+      "win_rate": null,
+      "wins": 0
+    },
+    "kalman_raw_1x": {
+      "days": 65,
+      "drawdown": 0.04170370264392731,
+      "expectancy": -75.72176249999984,
+      "fees": 504.67,
+      "gross": -101.1,
+      "net": -605.77,
+      "profit_factor": 0.03295300059193845,
+      "status": {
+        "cash": 41,
+        "hypothetical": 8,
+        "sizing": 16
+      },
+      "trades": 8,
+      "win_rate": 0.125,
+      "wins": 1
+    },
+    "kalman_raw_2x": {
+      "days": 65,
+      "drawdown": 0.07402987999999977,
+      "expectancy": -138.80602499999983,
+      "fees": 1009.35,
+      "gross": -101.1,
+      "net": -1110.45,
+      "profit_factor": 0.0,
+      "status": {
+        "cash": 41,
+        "hypothetical": 8,
+        "sizing": 16
+      },
+      "trades": 8,
+      "win_rate": 0.0,
+      "wins": 0
+    },
+    "static_filtered_1x": {
+      "days": 65,
+      "drawdown": 0.0,
+      "expectancy": null,
+      "fees": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "profit_factor": null,
+      "status": {
+        "cash": 65
+      },
+      "trades": 0,
+      "win_rate": null,
+      "wins": 0
+    },
+    "static_filtered_2x": {
+      "days": 65,
+      "drawdown": 0.0,
+      "expectancy": null,
+      "fees": 0.0,
+      "gross": 0.0,
+      "net": 0.0,
+      "profit_factor": null,
+      "status": {
+        "cash": 65
+      },
+      "trades": 0,
+      "win_rate": null,
+      "wins": 0
+    },
+    "static_raw_1x": {
+      "days": 65,
+      "drawdown": 0.034285326666666616,
+      "expectancy": -102.85598000000009,
+      "fees": 304.78,
+      "gross": -209.5,
+      "net": -514.28,
+      "profit_factor": 0.0,
+      "status": {
+        "cash": 44,
+        "hypothetical": 5,
+        "sizing": 16
+      },
+      "trades": 5,
+      "win_rate": 0.0,
+      "wins": 0
+    },
+    "static_raw_2x": {
+      "days": 65,
+      "drawdown": 0.05460398666666666,
+      "expectancy": -163.81196000000008,
+      "fees": 609.56,
+      "gross": -209.5,
+      "net": -819.06,
+      "profit_factor": 0.0,
+      "status": {
+        "cash": 44,
+        "hypothetical": 5,
+        "sizing": 16
+      },
+      "trades": 5,
+      "win_rate": 0.0,
+      "wins": 0
+    }
+  }
+}
