@@ -1,0 +1,4 @@
+-r ../v19_sequence/requirements.txt
+catboost==1.2.8
+six==1.17.0
+graphviz==0.21

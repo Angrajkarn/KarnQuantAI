@@ -8,6 +8,12 @@ In [July 2025 research](v22_ev/results.json), the primary model lost ₹1,475.31
 
 [v21 factor store](v21_factors/) · [v20 quantitative research](#quantitative-research) · [v19 benchmark](#sequence-model-benchmark) · [v18 ranking](#stock-ranking-with-open-source-models) · [System map](#system-map) · [Transformer internals](#inside-the-transformer) · [Transfer learning](#transfer-learning) · [Daily model](#daily-profit-and-downside) · [Ollama](#ask-about-results) · [Research priorities](#research-priorities) · [Files](#repository-structure)
 
+## Optional open-source ensemble
+
+[v26 architecture and commands](v26_ensemble/) · [Results](v26_ensemble/results.json)
+
+Run the Chronos-Bolt Tiny, CatBoost and regime ridge blend with `python run.py --ensemble`. The cost screen accepted only one of 77 historical sessions. That simulated trade earned ₹124.33, while the unscreened blend lost ₹2,521.25. V22 remains the default.
+
 ## Frozen regime comparison and forward paper journal
 
 [v25 model, results and diagram](v25_regime/) · [Protocol](v25_regime/protocol.md) · [Forward evaluation](v25_regime/forward.py)
