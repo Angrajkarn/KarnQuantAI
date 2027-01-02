@@ -1,4 +1,8 @@
-# KarnQuantAI
+<p align="center">
+  <img src="assets/karnquantai.svg" width="112" height="112" alt="KarnQuantAI logo">
+</p>
+
+<h1 align="center">KarnQuantAI</h1>
 
 Indian equity and derivatives research by Karn Kumar · **₹15,000 virtual capital only** · 2 January 2027
 
